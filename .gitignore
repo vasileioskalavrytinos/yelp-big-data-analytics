@@ -10,3 +10,17 @@ glove.6B*.txt
 acs_zcta.csv
 yelp_academic_dataset_*.json
 spark-warehouse/
+
+# Keep the private submission report and machine-local files out of Git.
+*.pdf
+*.bundle
+*.part
+.wslconfig*
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+.DS_Store
+Thumbs.db
