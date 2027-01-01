@@ -1,0 +1,701 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 20:26:53 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/31 20:26:53 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 20:26:54 INFO SparkContext: Running Spark version 4.2.1
+26/12/31 20:26:54 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/31 20:26:54 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+26/12/31 20:26:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 20:26:54 INFO ResourceUtils: ==============================================================
+26/12/31 20:26:54 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/31 20:26:54 INFO ResourceUtils: ==============================================================
+26/12/31 20:26:54 INFO SparkContext: Submitted application: Q3-df_broadcast_on_2
+26/12/31 20:26:54 INFO SecurityManager: Changing view acls to: user
+26/12/31 20:26:54 INFO SecurityManager: Changing modify acls to: user
+26/12/31 20:26:54 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 20:26:54 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 20:26:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 20:26:55 INFO Utils: Successfully started service 'sparkDriver' on port 41131.
+26/12/31 20:26:55 INFO SparkEnv: Registering MapOutputTracker
+26/12/31 20:26:55 INFO SparkEnv: Registering BlockManagerMaster
+26/12/31 20:26:55 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/31 20:26:55 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/31 20:26:55 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/31 20:26:55 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-445585cc-36b8-4530-b217-eeb6b8b5d0ed
+26/12/31 20:26:55 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/31 20:26:55 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/31 20:26:55 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/31 20:26:55 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/31 20:26:55 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/31 20:26:55 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/31 20:26:55 INFO SecurityManager: Changing view acls to: user
+26/12/31 20:26:55 INFO SecurityManager: Changing modify acls to: user
+26/12/31 20:26:55 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 20:26:55 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 20:26:55 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 20:26:55 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/31 20:26:55 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 26 ms (0 ms spent in bootstraps)
+26/12/31 20:26:56 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261231202656-0026
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231202656-0026/0 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 20:26:56 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231202656-0026/0 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231202656-0026/1 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 20:26:56 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231202656-0026/1 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231202656-0026/2 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 20:26:56 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231202656-0026/2 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231202656-0026/3 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 20:26:56 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231202656-0026/3 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 20:26:56 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40045.
+26/12/31 20:26:56 INFO NettyBlockTransferService: Server created on 10.255.255.254:40045
+26/12/31 20:26:56 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231202656-0026/2 is now RUNNING
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231202656-0026/0 is now RUNNING
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231202656-0026/3 is now RUNNING
+26/12/31 20:26:56 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231202656-0026/1 is now RUNNING
+26/12/31 20:26:56 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 40045, None)
+26/12/31 20:26:56 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:40045 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 40045, None)
+26/12/31 20:26:56 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 40045, None)
+26/12/31 20:26:56 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 40045, None)
+26/12/31 20:26:57 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20261231202656-0026/events_1_app-20261231202656-0026.zstd
+26/12/31 20:27:03 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:49604) with ID 0, ResourceProfileId 0
+26/12/31 20:27:03 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:49594) with ID 3, ResourceProfileId 0
+26/12/31 20:27:03 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:49614) with ID 2, ResourceProfileId 0
+26/12/31 20:27:03 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:49616) with ID 1, ResourceProfileId 0
+26/12/31 20:27:03 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:42133 with 1048.8 MiB RAM, BlockManagerId(0, 10.255.255.254, 42133, None)
+26/12/31 20:27:03 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:34327 with 1048.8 MiB RAM, BlockManagerId(3, 10.255.255.254, 34327, None)
+26/12/31 20:27:03 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/31 20:27:03 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:40831 with 1048.8 MiB RAM, BlockManagerId(2, 10.255.255.254, 40831, None)
+26/12/31 20:27:04 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:44585 with 1048.8 MiB RAM, BlockManagerId(1, 10.255.255.254, 44585, None)
+
+=== Q3 INITIAL FORMATTED PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (40)
++- Sort (39)
+   +- Exchange (38)
+      +- Project (37)
+         +- SortMergeJoin FullOuter (36)
+            :- Sort (19)
+            :  +- Exchange (18)
+            :     +- HashAggregate (17)
+            :        +- Exchange (16)
+            :           +- HashAggregate (15)
+            :              +- Project (14)
+            :                 +- BroadcastHashJoin LeftOuter BuildRight (13)
+            :                    :- Project (8)
+            :                    :  +- BroadcastHashJoin Inner BuildRight (7)
+            :                    :     :- Filter (2)
+            :                    :     :  +- Scan parquet  (1)
+            :                    :     +- BroadcastExchange (6)
+            :                    :        +- Project (5)
+            :                    :           +- Filter (4)
+            :                    :              +- Scan parquet  (3)
+            :                    +- BroadcastExchange (12)
+            :                       +- Project (11)
+            :                          +- Filter (10)
+            :                             +- Scan parquet  (9)
+            +- Sort (35)
+               +- Exchange (34)
+                  +- HashAggregate (33)
+                     +- Exchange (32)
+                        +- HashAggregate (31)
+                           +- Project (30)
+                              +- SortMergeJoin LeftAnti (29)
+                                 :- Sort (23)
+                                 :  +- Exchange (22)
+                                 :     +- Project (21)
+                                 :        +- Scan parquet  (20)
+                                 +- Sort (28)
+                                    +- Exchange (27)
+                                       +- Project (26)
+                                          +- Filter (25)
+                                             +- Scan parquet  (24)
+
+
+(1) Scan parquet 
+Output [4]: [user_id#24, business_id#25, stars#26, year#32]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PushedFilters: [IsNotNull(user_id)]
+ReadSchema: struct<user_id:string,business_id:string,stars:double>
+
+(2) Filter
+Input [4]: [user_id#24, business_id#25, stars#26, year#32]
+Condition : isnotnull(user_id#24)
+
+(3) Scan parquet 
+Output [3]: [user_id#0, yelping_since#3, elite#7]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/user]
+PushedFilters: [IsNotNull(user_id)]
+ReadSchema: struct<user_id:string,yelping_since:string,elite:string>
+
+(4) Filter
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+Condition : isnotnull(user_id#0)
+
+(5) Project
+Output [3]: [user_id#0, year(cast(cast(yelping_since#3 as timestamp) as date)) AS signup_year#49, transform(split(regexp_replace(coalesce(elite#7, ), (?<![0-9])20\s*,\s*20(?![0-9]), 2020, 1), ,, -1), lambdafunction(trim(lambda x_1#51, None), lambda x_1#51, false)) AS elite_years#50]
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+
+(6) BroadcastExchange
+Input [3]: [user_id#0, signup_year#49, elite_years#50]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=97]
+
+(7) BroadcastHashJoin
+Left keys [1]: [user_id#24]
+Right keys [1]: [user_id#0]
+Join type: Inner
+Join condition: None
+
+(8) Project
+Output [5]: [business_id#25, stars#26, year#32, signup_year#49, elite_years#50]
+Input [7]: [user_id#24, business_id#25, stars#26, year#32, user_id#0, signup_year#49, elite_years#50]
+
+(9) Scan parquet 
+Output [2]: [business_id#34, stars#42]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,stars:double>
+
+(10) Filter
+Input [2]: [business_id#34, stars#42]
+Condition : isnotnull(business_id#34)
+
+(11) Project
+Output [2]: [business_id#34, stars#42 AS business_stars#52]
+Input [2]: [business_id#34, stars#42]
+
+(12) BroadcastExchange
+Input [2]: [business_id#34, business_stars#52]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=101]
+
+(13) BroadcastHashJoin
+Left keys [1]: [business_id#25]
+Right keys [1]: [business_id#34]
+Join type: LeftOuter
+Join condition: None
+
+(14) Project
+Output [5]: [stars#26, year#32, signup_year#49, elite_years#50, business_stars#52]
+Input [7]: [business_id#25, stars#26, year#32, signup_year#49, elite_years#50, business_id#34, business_stars#52]
+
+(15) HashAggregate
+Input [5]: [stars#26, year#32, signup_year#49, elite_years#50, business_stars#52]
+Keys [1]: [signup_year#49]
+Functions [4]: [partial_count(1), partial_avg(stars#26), partial_avg((stars#26 - business_stars#52)), partial_avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [7]: [count#113L, sum#114, count#115L, sum#116, count#117L, sum#118, count#119L]
+Results [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+
+(16) Exchange
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Arguments: hashpartitioning(signup_year#49, 200), ENSURE_REQUIREMENTS, [plan_id=106]
+
+(17) HashAggregate
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Keys [1]: [signup_year#49]
+Functions [4]: [count(1), avg(stars#26), avg((stars#26 - business_stars#52)), avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [4]: [count(1)#64L, avg(stars#26)#65, avg((stars#26 - business_stars#52))#66, avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)#67]
+Results [5]: [signup_year#49, count(1)#64L AS review_count#53L, avg(stars#26)#65 AS avg_review_stars#54, avg((stars#26 - business_stars#52))#66 AS avg_strictness#55, (avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)#67 * 100.0) AS pct_elite_reviews#56]
+
+(18) Exchange
+Input [5]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56]
+Arguments: hashpartitioning(coalesce(signup_year#49, 0), isnull(signup_year#49), 200), ENSURE_REQUIREMENTS, [plan_id=121]
+
+(19) Sort
+Input [5]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56]
+Arguments: [coalesce(signup_year#49, 0) ASC NULLS FIRST, isnull(signup_year#49) ASC NULLS FIRST], false, 0
+
+(20) Scan parquet 
+Output [2]: [user_id#72, yelping_since#75]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/user]
+ReadSchema: struct<user_id:string,yelping_since:string>
+
+(21) Project
+Output [2]: [user_id#72, year(cast(cast(yelping_since#75 as timestamp) as date)) AS signup_year#94]
+Input [2]: [user_id#72, yelping_since#75]
+
+(22) Exchange
+Input [2]: [user_id#72, signup_year#94]
+Arguments: hashpartitioning(user_id#72, 200), ENSURE_REQUIREMENTS, [plan_id=109]
+
+(23) Sort
+Input [2]: [user_id#72, signup_year#94]
+Arguments: [user_id#72 ASC NULLS FIRST], false, 0
+
+(24) Scan parquet 
+Output [2]: [user_id#97, year#105]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PushedFilters: [IsNotNull(user_id)]
+ReadSchema: struct<user_id:string>
+
+(25) Filter
+Input [2]: [user_id#97, year#105]
+Condition : isnotnull(user_id#97)
+
+(26) Project
+Output [1]: [user_id#97]
+Input [2]: [user_id#97, year#105]
+
+(27) Exchange
+Input [1]: [user_id#97]
+Arguments: hashpartitioning(user_id#97, 200), ENSURE_REQUIREMENTS, [plan_id=110]
+
+(28) Sort
+Input [1]: [user_id#97]
+Arguments: [user_id#97 ASC NULLS FIRST], false, 0
+
+(29) SortMergeJoin
+Left keys [1]: [user_id#72]
+Right keys [1]: [user_id#97]
+Join type: LeftAnti
+Join condition: None
+
+(30) Project
+Output [1]: [signup_year#94]
+Input [2]: [user_id#72, signup_year#94]
+
+(31) HashAggregate
+Input [1]: [signup_year#94]
+Keys [1]: [signup_year#94]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#127L]
+Results [2]: [signup_year#94, count#128L]
+
+(32) Exchange
+Input [2]: [signup_year#94, count#128L]
+Arguments: hashpartitioning(signup_year#94, 200), ENSURE_REQUIREMENTS, [plan_id=117]
+
+(33) HashAggregate
+Input [2]: [signup_year#94, count#128L]
+Keys [1]: [signup_year#94]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#71L]
+Results [2]: [signup_year#94, count(1)#71L AS users_without_reviews#68L]
+
+(34) Exchange
+Input [2]: [signup_year#94, users_without_reviews#68L]
+Arguments: hashpartitioning(coalesce(signup_year#94, 0), isnull(signup_year#94), 200), ENSURE_REQUIREMENTS, [plan_id=122]
+
+(35) Sort
+Input [2]: [signup_year#94, users_without_reviews#68L]
+Arguments: [coalesce(signup_year#94, 0) ASC NULLS FIRST, isnull(signup_year#94) ASC NULLS FIRST], false, 0
+
+(36) SortMergeJoin
+Left keys [2]: [coalesce(signup_year#49, 0), isnull(signup_year#49)]
+Right keys [2]: [coalesce(signup_year#94, 0), isnull(signup_year#94)]
+Join type: FullOuter
+Join condition: None
+
+(37) Project
+Output [6]: [coalesce(signup_year#49, signup_year#94) AS signup_year#108, coalesce(review_count#53L, 0) AS review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, coalesce(users_without_reviews#68L, 0) AS users_without_reviews#110L]
+Input [7]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, signup_year#94, users_without_reviews#68L]
+
+(38) Exchange
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: rangepartitioning(signup_year#108 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=128]
+
+(39) Sort
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: [signup_year#108 ASC NULLS FIRST], true, 0
+
+(40) AdaptiveSparkPlan
+Output [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: isFinalPlan=false
+
+
+
+=== Q3 FINAL FORMATTED PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (68)
++- == Final Plan ==
+   ResultQueryStage (31)
+   +- * Sort (30)
+      +- AQEShuffleRead (29), coalesced
+         +- ShuffleQueryStage (28), Statistics(sizeInBytes=1064.0 B, rowCount=19)
+            +- Exchange (27)
+               +- * Project (26)
+                  +- * Project (25)
+                     +- * HashAggregate (24)
+                        +- AQEShuffleRead (23), coalesced
+                           +- ShuffleQueryStage (22), Statistics(sizeInBytes=52.1 KiB, rowCount=741)
+                              +- Exchange (21)
+                                 +- * HashAggregate (20)
+                                    +- * Project (19)
+                                       +- * BroadcastHashJoin LeftOuter BuildRight (18)
+                                          :- * Project (11)
+                                          :  +- * BroadcastHashJoin Inner BuildRight (10)
+                                          :     :- * Filter (3)
+                                          :     :  +- * ColumnarToRow (2)
+                                          :     :     +- Scan parquet  (1)
+                                          :     +- BroadcastQueryStage (9), Statistics(sizeInBytes=328.0 MiB, rowCount=1.99E+6)
+                                          :        +- BroadcastExchange (8)
+                                          :           +- Project (7)
+                                          :              +- * Filter (6)
+                                          :                 +- * ColumnarToRow (5)
+                                          :                    +- Scan parquet  (4)
+                                          +- BroadcastQueryStage (17), Statistics(sizeInBytes=24.0 MiB, rowCount=1.50E+5)
+                                             +- BroadcastExchange (16)
+                                                +- * Project (15)
+                                                   +- * Filter (14)
+                                                      +- * ColumnarToRow (13)
+                                                         +- Scan parquet  (12)
++- == Initial Plan ==
+   Sort (67)
+   +- Exchange (66)
+      +- Project (65)
+         +- SortMergeJoin FullOuter (64)
+            :- Sort (47)
+            :  +- Exchange (46)
+            :     +- HashAggregate (45)
+            :        +- Exchange (44)
+            :           +- HashAggregate (43)
+            :              +- Project (42)
+            :                 +- BroadcastHashJoin LeftOuter BuildRight (41)
+            :                    :- Project (37)
+            :                    :  +- BroadcastHashJoin Inner BuildRight (36)
+            :                    :     :- Filter (32)
+            :                    :     :  +- Scan parquet  (1)
+            :                    :     +- BroadcastExchange (35)
+            :                    :        +- Project (34)
+            :                    :           +- Filter (33)
+            :                    :              +- Scan parquet  (4)
+            :                    +- BroadcastExchange (40)
+            :                       +- Project (39)
+            :                          +- Filter (38)
+            :                             +- Scan parquet  (12)
+            +- Sort (63)
+               +- Exchange (62)
+                  +- HashAggregate (61)
+                     +- Exchange (60)
+                        +- HashAggregate (59)
+                           +- Project (58)
+                              +- SortMergeJoin LeftAnti (57)
+                                 :- Sort (51)
+                                 :  +- Exchange (50)
+                                 :     +- Project (49)
+                                 :        +- Scan parquet  (48)
+                                 +- Sort (56)
+                                    +- Exchange (55)
+                                       +- Project (54)
+                                          +- Filter (53)
+                                             +- Scan parquet  (52)
+
+
+(1) Scan parquet 
+Output [4]: [user_id#24, business_id#25, stars#26, year#32]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PushedFilters: [IsNotNull(user_id)]
+ReadSchema: struct<user_id:string,business_id:string,stars:double>
+
+(2) ColumnarToRow [codegen id : 8]
+Input [4]: [user_id#24, business_id#25, stars#26, year#32]
+
+(3) Filter [codegen id : 8]
+Input [4]: [user_id#24, business_id#25, stars#26, year#32]
+Condition : isnotnull(user_id#24)
+
+(4) Scan parquet 
+Output [3]: [user_id#0, yelping_since#3, elite#7]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/user]
+PushedFilters: [IsNotNull(user_id)]
+ReadSchema: struct<user_id:string,yelping_since:string,elite:string>
+
+(5) ColumnarToRow [codegen id : 1]
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+
+(6) Filter [codegen id : 1]
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+Condition : isnotnull(user_id#0)
+
+(7) Project
+Output [3]: [user_id#0, year(cast(cast(yelping_since#3 as timestamp) as date)) AS signup_year#49, transform(split(regexp_replace(coalesce(elite#7, ), (?<![0-9])20\s*,\s*20(?![0-9]), 2020, 1), ,, -1), lambdafunction(trim(lambda x_1#51, None), lambda x_1#51, false)) AS elite_years#50]
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+
+(8) BroadcastExchange
+Input [3]: [user_id#0, signup_year#49, elite_years#50]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=208]
+
+(9) BroadcastQueryStage
+Output [3]: [user_id#0, signup_year#49, elite_years#50]
+Arguments: 0
+
+(10) BroadcastHashJoin [codegen id : 8]
+Left keys [1]: [user_id#24]
+Right keys [1]: [user_id#0]
+Join type: Inner
+Join condition: None
+
+(11) Project [codegen id : 8]
+Output [5]: [business_id#25, stars#26, year#32, signup_year#49, elite_years#50]
+Input [7]: [user_id#24, business_id#25, stars#26, year#32, user_id#0, signup_year#49, elite_years#50]
+
+(12) Scan parquet 
+Output [2]: [business_id#34, stars#42]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,stars:double>
+
+(13) ColumnarToRow [codegen id : 2]
+Input [2]: [business_id#34, stars#42]
+
+(14) Filter [codegen id : 2]
+Input [2]: [business_id#34, stars#42]
+Condition : isnotnull(business_id#34)
+
+(15) Project [codegen id : 2]
+Output [2]: [business_id#34, stars#42 AS business_stars#52]
+Input [2]: [business_id#34, stars#42]
+
+(16) BroadcastExchange
+Input [2]: [business_id#34, business_stars#52]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=229]
+
+(17) BroadcastQueryStage
+Output [2]: [business_id#34, business_stars#52]
+Arguments: 1
+
+(18) BroadcastHashJoin [codegen id : 8]
+Left keys [1]: [business_id#25]
+Right keys [1]: [business_id#34]
+Join type: LeftOuter
+Join condition: None
+
+(19) Project [codegen id : 8]
+Output [5]: [stars#26, year#32, signup_year#49, elite_years#50, business_stars#52]
+Input [7]: [business_id#25, stars#26, year#32, signup_year#49, elite_years#50, business_id#34, business_stars#52]
+
+(20) HashAggregate [codegen id : 8]
+Input [5]: [stars#26, year#32, signup_year#49, elite_years#50, business_stars#52]
+Keys [1]: [signup_year#49]
+Functions [4]: [partial_count(1), partial_avg(stars#26), partial_avg((stars#26 - business_stars#52)), partial_avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [7]: [count#113L, sum#114, count#115L, sum#116, count#117L, sum#118, count#119L]
+Results [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+
+(21) Exchange
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Arguments: hashpartitioning(signup_year#49, 200), ENSURE_REQUIREMENTS, [plan_id=694]
+
+(22) ShuffleQueryStage
+Output [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Arguments: 5
+
+(23) AQEShuffleRead
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Arguments: coalesced
+
+(24) HashAggregate [codegen id : 9]
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Keys [1]: [signup_year#49]
+Functions [4]: [count(1), avg(stars#26), avg((stars#26 - business_stars#52)), avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [4]: [count(1)#64L, avg(stars#26)#65, avg((stars#26 - business_stars#52))#66, avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)#67]
+Results [5]: [signup_year#49, count(1)#64L AS review_count#53L, avg(stars#26)#65 AS avg_review_stars#54, avg((stars#26 - business_stars#52))#66 AS avg_strictness#55, (avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)#67 * 100.0) AS pct_elite_reviews#56]
+
+(25) Project [codegen id : 9]
+Output [7]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, cast(null as int) AS signup_year#94, cast(null as bigint) AS users_without_reviews#68L]
+Input [5]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56]
+
+(26) Project [codegen id : 9]
+Output [6]: [coalesce(signup_year#49, signup_year#94) AS signup_year#108, coalesce(review_count#53L, 0) AS review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, coalesce(users_without_reviews#68L, 0) AS users_without_reviews#110L]
+Input [7]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, signup_year#94, users_without_reviews#68L]
+
+(27) Exchange
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: rangepartitioning(signup_year#108 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=764]
+
+(28) ShuffleQueryStage
+Output [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: 6
+
+(29) AQEShuffleRead
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: coalesced
+
+(30) Sort [codegen id : 10]
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: [signup_year#108 ASC NULLS FIRST], true, 0
+
+(31) ResultQueryStage
+Output [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: 7
+
+(32) Filter
+Input [4]: [user_id#24, business_id#25, stars#26, year#32]
+Condition : isnotnull(user_id#24)
+
+(33) Filter
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+Condition : isnotnull(user_id#0)
+
+(34) Project
+Output [3]: [user_id#0, year(cast(cast(yelping_since#3 as timestamp) as date)) AS signup_year#49, transform(split(regexp_replace(coalesce(elite#7, ), (?<![0-9])20\s*,\s*20(?![0-9]), 2020, 1), ,, -1), lambdafunction(trim(lambda x_1#51, None), lambda x_1#51, false)) AS elite_years#50]
+Input [3]: [user_id#0, yelping_since#3, elite#7]
+
+(35) BroadcastExchange
+Input [3]: [user_id#0, signup_year#49, elite_years#50]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=97]
+
+(36) BroadcastHashJoin
+Left keys [1]: [user_id#24]
+Right keys [1]: [user_id#0]
+Join type: Inner
+Join condition: None
+
+(37) Project
+Output [5]: [business_id#25, stars#26, year#32, signup_year#49, elite_years#50]
+Input [7]: [user_id#24, business_id#25, stars#26, year#32, user_id#0, signup_year#49, elite_years#50]
+
+(38) Filter
+Input [2]: [business_id#34, stars#42]
+Condition : isnotnull(business_id#34)
+
+(39) Project
+Output [2]: [business_id#34, stars#42 AS business_stars#52]
+Input [2]: [business_id#34, stars#42]
+
+(40) BroadcastExchange
+Input [2]: [business_id#34, business_stars#52]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=101]
+
+(41) BroadcastHashJoin
+Left keys [1]: [business_id#25]
+Right keys [1]: [business_id#34]
+Join type: LeftOuter
+Join condition: None
+
+(42) Project
+Output [5]: [stars#26, year#32, signup_year#49, elite_years#50, business_stars#52]
+Input [7]: [business_id#25, stars#26, year#32, signup_year#49, elite_years#50, business_id#34, business_stars#52]
+
+(43) HashAggregate
+Input [5]: [stars#26, year#32, signup_year#49, elite_years#50, business_stars#52]
+Keys [1]: [signup_year#49]
+Functions [4]: [partial_count(1), partial_avg(stars#26), partial_avg((stars#26 - business_stars#52)), partial_avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [7]: [count#113L, sum#114, count#115L, sum#116, count#117L, sum#118, count#119L]
+Results [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+
+(44) Exchange
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Arguments: hashpartitioning(signup_year#49, 200), ENSURE_REQUIREMENTS, [plan_id=106]
+
+(45) HashAggregate
+Input [8]: [signup_year#49, count#120L, sum#121, count#122L, sum#123, count#124L, sum#125, count#126L]
+Keys [1]: [signup_year#49]
+Functions [4]: [count(1), avg(stars#26), avg((stars#26 - business_stars#52)), avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [4]: [count(1)#64L, avg(stars#26)#65, avg((stars#26 - business_stars#52))#66, avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)#67]
+Results [5]: [signup_year#49, count(1)#64L AS review_count#53L, avg(stars#26)#65 AS avg_review_stars#54, avg((stars#26 - business_stars#52))#66 AS avg_strictness#55, (avg(CASE WHEN array_contains(elite_years#50, cast(year#32 as string)) THEN 1.0 ELSE 0.0 END)#67 * 100.0) AS pct_elite_reviews#56]
+
+(46) Exchange
+Input [5]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56]
+Arguments: hashpartitioning(coalesce(signup_year#49, 0), isnull(signup_year#49), 200), ENSURE_REQUIREMENTS, [plan_id=121]
+
+(47) Sort
+Input [5]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56]
+Arguments: [coalesce(signup_year#49, 0) ASC NULLS FIRST, isnull(signup_year#49) ASC NULLS FIRST], false, 0
+
+(48) Scan parquet 
+Output [2]: [user_id#72, yelping_since#75]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/user]
+ReadSchema: struct<user_id:string,yelping_since:string>
+
+(49) Project
+Output [2]: [user_id#72, year(cast(cast(yelping_since#75 as timestamp) as date)) AS signup_year#94]
+Input [2]: [user_id#72, yelping_since#75]
+
+(50) Exchange
+Input [2]: [user_id#72, signup_year#94]
+Arguments: hashpartitioning(user_id#72, 200), ENSURE_REQUIREMENTS, [plan_id=109]
+
+(51) Sort
+Input [2]: [user_id#72, signup_year#94]
+Arguments: [user_id#72 ASC NULLS FIRST], false, 0
+
+(52) Scan parquet 
+Output [2]: [user_id#97, year#105]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PushedFilters: [IsNotNull(user_id)]
+ReadSchema: struct<user_id:string>
+
+(53) Filter
+Input [2]: [user_id#97, year#105]
+Condition : isnotnull(user_id#97)
+
+(54) Project
+Output [1]: [user_id#97]
+Input [2]: [user_id#97, year#105]
+
+(55) Exchange
+Input [1]: [user_id#97]
+Arguments: hashpartitioning(user_id#97, 200), ENSURE_REQUIREMENTS, [plan_id=110]
+
+(56) Sort
+Input [1]: [user_id#97]
+Arguments: [user_id#97 ASC NULLS FIRST], false, 0
+
+(57) SortMergeJoin
+Left keys [1]: [user_id#72]
+Right keys [1]: [user_id#97]
+Join type: LeftAnti
+Join condition: None
+
+(58) Project
+Output [1]: [signup_year#94]
+Input [2]: [user_id#72, signup_year#94]
+
+(59) HashAggregate
+Input [1]: [signup_year#94]
+Keys [1]: [signup_year#94]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#127L]
+Results [2]: [signup_year#94, count#128L]
+
+(60) Exchange
+Input [2]: [signup_year#94, count#128L]
+Arguments: hashpartitioning(signup_year#94, 200), ENSURE_REQUIREMENTS, [plan_id=117]
+
+(61) HashAggregate
+Input [2]: [signup_year#94, count#128L]
+Keys [1]: [signup_year#94]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#71L]
+Results [2]: [signup_year#94, count(1)#71L AS users_without_reviews#68L]
+
+(62) Exchange
+Input [2]: [signup_year#94, users_without_reviews#68L]
+Arguments: hashpartitioning(coalesce(signup_year#94, 0), isnull(signup_year#94), 200), ENSURE_REQUIREMENTS, [plan_id=122]
+
+(63) Sort
+Input [2]: [signup_year#94, users_without_reviews#68L]
+Arguments: [coalesce(signup_year#94, 0) ASC NULLS FIRST, isnull(signup_year#94) ASC NULLS FIRST], false, 0
+
+(64) SortMergeJoin
+Left keys [2]: [coalesce(signup_year#49, 0), isnull(signup_year#49)]
+Right keys [2]: [coalesce(signup_year#94, 0), isnull(signup_year#94)]
+Join type: FullOuter
+Join condition: None
+
+(65) Project
+Output [6]: [coalesce(signup_year#49, signup_year#94) AS signup_year#108, coalesce(review_count#53L, 0) AS review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, coalesce(users_without_reviews#68L, 0) AS users_without_reviews#110L]
+Input [7]: [signup_year#49, review_count#53L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, signup_year#94, users_without_reviews#68L]
+
+(66) Exchange
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: rangepartitioning(signup_year#108 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=128]
+
+(67) Sort
+Input [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: [signup_year#108 ASC NULLS FIRST], true, 0
+
+(68) AdaptiveSparkPlan
+Output [6]: [signup_year#108, review_count#109L, avg_review_stars#54, avg_strictness#55, pct_elite_reviews#56, users_without_reviews#110L]
+Arguments: isFinalPlan=true
+
+
+Q3 df_broadcast_on_2: 34.973s, 19 rows

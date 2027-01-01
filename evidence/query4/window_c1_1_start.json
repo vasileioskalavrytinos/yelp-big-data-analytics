@@ -1,0 +1,6 @@
+{
+  "method": "window",
+  "cores_per_executor": 1,
+  "repeat": 1,
+  "application_id": "app-20261231210037-0045"
+}

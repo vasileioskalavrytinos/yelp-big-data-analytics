@@ -1,0 +1,8 @@
+{
+  "mode": "nearest",
+  "repeat": 3,
+  "application_id": "app-20270101011213-0066",
+  "executor_count": 4,
+  "cores_per_executor": 1,
+  "memory_gib_per_executor": 2
+}

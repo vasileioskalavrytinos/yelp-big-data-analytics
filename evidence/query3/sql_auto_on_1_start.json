@@ -1,0 +1,7 @@
+{
+  "api": "sql",
+  "strategy": "auto",
+  "aqe": "on",
+  "repeat": 1,
+  "application_id": "app-20261231202057-0020"
+}

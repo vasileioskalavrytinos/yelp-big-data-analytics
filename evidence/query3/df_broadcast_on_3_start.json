@@ -1,0 +1,7 @@
+{
+  "api": "df",
+  "strategy": "broadcast",
+  "aqe": "on",
+  "repeat": 3,
+  "application_id": "app-20261231203346-0033"
+}

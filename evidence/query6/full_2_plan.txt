@@ -1,0 +1,119 @@
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 7
+   +- Union
+      :- *(11) Project [word AS kind#46, word#0 AS word#47, word#55 AS neighbor#48, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#56, vector_cosine_similarity)) AS similarity#49, null AS business_count#50L]
+      :  +- *(11) Generate inline(__nearest_matches__#81), [word#0, vec#1], false, [word#55, vec#56]
+      :     +- *(11) Filter ((size(__nearest_matches__#81, false) > 0) AND isnotnull(__nearest_matches__#81))
+      :        +- SortAggregate(key=[__qid#79], functions=[first(word#0, false), first(vec#1, false), max_by(named_struct(word, word#55, vec, vec#56), named_struct(nonself, CASE WHEN NOT (word#0 = word#55) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#56, vector_cosine_similarity)), tie_word, word#55), 10, false, 0, 0)], output=[word#0, vec#1, __nearest_matches__#81])
+      :           +- *(10) Sort [__qid#79 ASC NULLS FIRST], false, 0
+      :              +- AQEShuffleRead coalesced
+      :                 +- ShuffleQueryStage 0
+      :                    +- Exchange hashpartitioning(__qid#79, 200), ENSURE_REQUIREMENTS, [plan_id=233]
+      :                       +- SortAggregate(key=[__qid#79], functions=[partial_first(word#0, false), partial_first(vec#1, false), partial_max_by(named_struct(word, word#55, vec, vec#56), named_struct(nonself, CASE WHEN NOT (word#0 = word#55) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#56, vector_cosine_similarity)), tie_word, word#55), 10, false, 0, 0)], output=[__qid#79, first#116, valueSet#117, first#118, valueSet#119, values#120, orderings#121, heapIndices#122])
+      :                          +- *(3) Sort [__qid#79 ASC NULLS FIRST], false, 0
+      :                             +- CartesianProduct
+      :                                :- *(1) Project [word#0, vec#1, uuid(Some(2286418923881946336)) AS __qid#79]
+      :                                :  +- *(1) Filter word#0 IN (pizza,sushi,coffee,vegan,museum)
+      :                                :     +- *(1) ColumnarToRow
+      :                                :        +- FileScan parquet [word#0,vec#1] Batched: true, DataFilters: [word#0 IN (pizza,sushi,coffee,vegan,museum)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [In(word, [coffee,museum,pizza,sushi,vegan])], ReadSchema: struct<word:string,vec:array<float>>
+      :                                +- *(2) ColumnarToRow
+      :                                   +- FileScan parquet [word#55,vec#56] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<word:string,vec:array<float>>
+      +- *(13) Project [category AS kind#51, word#57, category#24 AS neighbor#53, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#58, vec#21, vector_cosine_similarity)) AS similarity#54, business_count#25L]
+         +- *(13) Generate inline(__nearest_matches__#86), [word#57, vec#58], false, [category#24, business_count#25L, known_tokens#20L, vec#21]
+            +- *(13) Filter ((size(__nearest_matches__#86, false) > 0) AND isnotnull(__nearest_matches__#86))
+               +- SortAggregate(key=[__qid#84], functions=[first(word#57, false), first(vec#58, false), max_by(named_struct(category, category#104, business_count, business_count#105L, known_tokens, known_tokens#20L, vec, vec#21), named_struct(similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#58, vec#21, vector_cosine_similarity)), tie_category, category#104), 5, false, 0, 0)], output=[word#57, vec#58, __nearest_matches__#86])
+                  +- *(12) Sort [__qid#84 ASC NULLS FIRST], false, 0
+                     +- AQEShuffleRead coalesced
+                        +- ShuffleQueryStage 6
+                           +- Exchange hashpartitioning(__qid#84, 200), ENSURE_REQUIREMENTS, [plan_id=1089]
+                              +- SortAggregate(key=[__qid#84], functions=[partial_first(word#57, false), partial_first(vec#58, false), partial_max_by(named_struct(category, category#104, business_count, business_count#105L, known_tokens, known_tokens#20L, vec, vec#21), named_struct(similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#58, vec#21, vector_cosine_similarity)), tie_category, category#104), 5, false, 0, 0)], output=[__qid#84, first#130, valueSet#131, first#132, valueSet#133, values#134, orderings#135, heapIndices#136])
+                                 +- *(9) Sort [__qid#84 ASC NULLS FIRST], false, 0
+                                    +- *(9) BroadcastNestedLoopJoin BuildRight, Inner
+                                       :- *(9) Project [word#57, vec#58, uuid(Some(-7433651329363161501)) AS __qid#84]
+                                       :  +- *(9) Filter word#57 IN (pizza,sushi,coffee,vegan,museum)
+                                       :     +- *(9) ColumnarToRow
+                                       :        +- FileScan parquet [word#57,vec#58] Batched: true, DataFilters: [word#57 IN (pizza,sushi,coffee,vegan,museum)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [In(word, [coffee,museum,pizza,sushi,vegan])], ReadSchema: struct<word:string,vec:array<float>>
+                                       +- BroadcastQueryStage 5
+                                          +- BroadcastExchange IdentityBroadcastMode, [plan_id=999]
+                                             +- SortAggregate(key=[category#104, business_count#105L], functions=[count(1), vector_avg(vec#60, 0, 0)], output=[category#104, business_count#105L, known_tokens#20L, vec#21])
+                                                +- *(8) Sort [category#104 ASC NULLS FIRST, business_count#105L ASC NULLS FIRST], false, 0
+                                                   +- AQEShuffleRead coalesced
+                                                      +- ShuffleQueryStage 4
+                                                         +- Exchange hashpartitioning(category#104, business_count#105L, 200), ENSURE_REQUIREMENTS, [plan_id=894]
+                                                            +- SortAggregate(key=[category#104, business_count#105L], functions=[partial_count(1), partial_vector_avg(vec#60, 0, 0)], output=[category#104, business_count#105L, count#140L, acc#141, count#142L])
+                                                               +- *(7) Sort [category#104 ASC NULLS FIRST, business_count#105L ASC NULLS FIRST], false, 0
+                                                                  +- *(7) Project [category#104, business_count#105L, vec#60]
+                                                                     +- *(7) BroadcastHashJoin [token#106], [word#59], Inner, BuildLeft, false, false
+                                                                        :- BroadcastQueryStage 3
+                                                                        :  +- BroadcastExchange HashedRelationBroadcastMode(List(input[2, string, false]),false), [plan_id=664]
+                                                                        :     +- *(6) Filter NOT (token#106 = )
+                                                                        :        +- *(6) Generate explode(split(lower(category#104), [^\p{L}]+, -1)), [category#104, business_count#105L], false, [token#106]
+                                                                        :           +- *(6) HashAggregate(keys=[category#104], functions=[count(distinct business_id#89)], output=[category#104, business_count#105L])
+                                                                        :              +- AQEShuffleRead coalesced
+                                                                        :                 +- ShuffleQueryStage 2
+                                                                        :                    +- Exchange hashpartitioning(category#104, 200), ENSURE_REQUIREMENTS, [plan_id=502]
+                                                                        :                       +- *(5) HashAggregate(keys=[category#104], functions=[partial_count(distinct business_id#89)], output=[category#104, count#145L])
+                                                                        :                          +- *(5) HashAggregate(keys=[category#104, business_id#89], functions=[], output=[category#104, business_id#89])
+                                                                        :                             +- AQEShuffleRead coalesced
+                                                                        :                                +- ShuffleQueryStage 1
+                                                                        :                                   +- Exchange hashpartitioning(category#104, business_id#89, 200), ENSURE_REQUIREMENTS, [plan_id=325]
+                                                                        :                                      +- *(4) HashAggregate(keys=[category#104, business_id#89], functions=[], output=[category#104, business_id#89])
+                                                                        :                                         +- *(4) Project [business_id#89, trim(k#103, None) AS category#104]
+                                                                        :                                            +- *(4) Filter NOT (trim(k#103, None) = )
+                                                                        :                                               +- *(4) Generate explode(split(categories#101, ,, -1)), [business_id#89], false, [k#103]
+                                                                        :                                                  +- *(4) ColumnarToRow
+                                                                        :                                                     +- FileScan parquet [business_id#89,categories#101] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<business_id:string,categories:string>
+                                                                        +- *(7) Filter (NOT (word#59 = ) AND isnotnull(word#59))
+                                                                           +- *(7) ColumnarToRow
+                                                                              +- FileScan parquet [word#59,vec#60] Batched: true, DataFilters: [NOT (word#59 = ), isnotnull(word#59)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [Not(EqualTo(word,)), IsNotNull(word)], ReadSchema: struct<word:string,vec:array<float>>
++- == Initial Plan ==
+   Union
+   :- Project [word AS kind#46, word#0 AS word#47, word#55 AS neighbor#48, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#56, vector_cosine_similarity)) AS similarity#49, null AS business_count#50L]
+   :  +- Generate inline(__nearest_matches__#81), [word#0, vec#1], false, [word#55, vec#56]
+   :     +- Filter ((size(__nearest_matches__#81, false) > 0) AND isnotnull(__nearest_matches__#81))
+   :        +- SortAggregate(key=[__qid#79], functions=[first(word#0, false), first(vec#1, false), max_by(named_struct(word, word#55, vec, vec#56), named_struct(nonself, CASE WHEN NOT (word#0 = word#55) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#56, vector_cosine_similarity)), tie_word, word#55), 10, false, 0, 0)], output=[word#0, vec#1, __nearest_matches__#81])
+   :           +- Sort [__qid#79 ASC NULLS FIRST], false, 0
+   :              +- Exchange hashpartitioning(__qid#79, 200), ENSURE_REQUIREMENTS, [plan_id=162]
+   :                 +- SortAggregate(key=[__qid#79], functions=[partial_first(word#0, false), partial_first(vec#1, false), partial_max_by(named_struct(word, word#55, vec, vec#56), named_struct(nonself, CASE WHEN NOT (word#0 = word#55) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#56, vector_cosine_similarity)), tie_word, word#55), 10, false, 0, 0)], output=[__qid#79, first#116, valueSet#117, first#118, valueSet#119, values#120, orderings#121, heapIndices#122])
+   :                    +- Sort [__qid#79 ASC NULLS FIRST], false, 0
+   :                       +- CartesianProduct
+   :                          :- Project [word#0, vec#1, uuid(Some(2286418923881946336)) AS __qid#79]
+   :                          :  +- Filter word#0 IN (pizza,sushi,coffee,vegan,museum)
+   :                          :     +- FileScan parquet [word#0,vec#1] Batched: true, DataFilters: [word#0 IN (pizza,sushi,coffee,vegan,museum)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [In(word, [coffee,museum,pizza,sushi,vegan])], ReadSchema: struct<word:string,vec:array<float>>
+   :                          +- FileScan parquet [word#55,vec#56] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<word:string,vec:array<float>>
+   +- Project [category AS kind#51, word#57, category#24 AS neighbor#53, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#58, vec#21, vector_cosine_similarity)) AS similarity#54, business_count#25L]
+      +- Generate inline(__nearest_matches__#86), [word#57, vec#58], false, [category#24, business_count#25L, known_tokens#20L, vec#21]
+         +- Filter ((size(__nearest_matches__#86, false) > 0) AND isnotnull(__nearest_matches__#86))
+            +- SortAggregate(key=[__qid#84], functions=[first(word#57, false), first(vec#58, false), max_by(named_struct(category, category#104, business_count, business_count#105L, known_tokens, known_tokens#20L, vec, vec#21), named_struct(similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#58, vec#21, vector_cosine_similarity)), tie_category, category#104), 5, false, 0, 0)], output=[word#57, vec#58, __nearest_matches__#86])
+               +- Sort [__qid#84 ASC NULLS FIRST], false, 0
+                  +- Exchange hashpartitioning(__qid#84, 200), ENSURE_REQUIREMENTS, [plan_id=192]
+                     +- SortAggregate(key=[__qid#84], functions=[partial_first(word#57, false), partial_first(vec#58, false), partial_max_by(named_struct(category, category#104, business_count, business_count#105L, known_tokens, known_tokens#20L, vec, vec#21), named_struct(similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#58, vec#21, vector_cosine_similarity)), tie_category, category#104), 5, false, 0, 0)], output=[__qid#84, first#130, valueSet#131, first#132, valueSet#133, values#134, orderings#135, heapIndices#136])
+                        +- Sort [__qid#84 ASC NULLS FIRST], false, 0
+                           +- CartesianProduct
+                              :- Project [word#57, vec#58, uuid(Some(-7433651329363161501)) AS __qid#84]
+                              :  +- Filter word#57 IN (pizza,sushi,coffee,vegan,museum)
+                              :     +- FileScan parquet [word#57,vec#58] Batched: true, DataFilters: [word#57 IN (pizza,sushi,coffee,vegan,museum)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [In(word, [coffee,museum,pizza,sushi,vegan])], ReadSchema: struct<word:string,vec:array<float>>
+                              +- SortAggregate(key=[category#104, business_count#105L], functions=[count(1), vector_avg(vec#60, 0, 0)], output=[category#104, business_count#105L, known_tokens#20L, vec#21])
+                                 +- Sort [category#104 ASC NULLS FIRST, business_count#105L ASC NULLS FIRST], false, 0
+                                    +- Exchange hashpartitioning(category#104, business_count#105L, 200), ENSURE_REQUIREMENTS, [plan_id=184]
+                                       +- SortAggregate(key=[category#104, business_count#105L], functions=[partial_count(1), partial_vector_avg(vec#60, 0, 0)], output=[category#104, business_count#105L, count#140L, acc#141, count#142L])
+                                          +- Sort [category#104 ASC NULLS FIRST, business_count#105L ASC NULLS FIRST], false, 0
+                                             +- Project [category#104, business_count#105L, vec#60]
+                                                +- BroadcastHashJoin [token#106], [word#59], Inner, BuildLeft, false, false
+                                                   :- BroadcastExchange HashedRelationBroadcastMode(List(input[2, string, false]),false), [plan_id=177]
+                                                   :  +- Filter NOT (token#106 = )
+                                                   :     +- Generate explode(split(lower(category#104), [^\p{L}]+, -1)), [category#104, business_count#105L], false, [token#106]
+                                                   :        +- HashAggregate(keys=[category#104], functions=[count(distinct business_id#89)], output=[category#104, business_count#105L])
+                                                   :           +- Exchange hashpartitioning(category#104, 200), ENSURE_REQUIREMENTS, [plan_id=172]
+                                                   :              +- HashAggregate(keys=[category#104], functions=[partial_count(distinct business_id#89)], output=[category#104, count#145L])
+                                                   :                 +- HashAggregate(keys=[category#104, business_id#89], functions=[], output=[category#104, business_id#89])
+                                                   :                    +- Exchange hashpartitioning(category#104, business_id#89, 200), ENSURE_REQUIREMENTS, [plan_id=168]
+                                                   :                       +- HashAggregate(keys=[category#104, business_id#89], functions=[], output=[category#104, business_id#89])
+                                                   :                          +- Project [business_id#89, trim(k#103, None) AS category#104]
+                                                   :                             +- Filter NOT (trim(k#103, None) = )
+                                                   :                                +- Generate explode(split(categories#101, ,, -1)), [business_id#89], false, [k#103]
+                                                   :                                   +- FileScan parquet [business_id#89,categories#101] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<business_id:string,categories:string>
+                                                   +- Filter (NOT (word#59 = ) AND isnotnull(word#59))
+                                                      +- FileScan parquet [word#59,vec#60] Batched: true, DataFilters: [NOT (word#59 = ), isnotnull(word#59)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [Not(EqualTo(word,)), IsNotNull(word)], ReadSchema: struct<word:string,vec:array<float>>
+

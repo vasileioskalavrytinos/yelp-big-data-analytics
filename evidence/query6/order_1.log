@@ -1,0 +1,177 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+27/01/01 01:10:07 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+27/01/01 01:10:07 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+27/01/01 01:10:08 INFO SparkContext: Running Spark version 4.2.1
+27/01/01 01:10:08 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+27/01/01 01:10:08 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+27/01/01 01:10:08 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+27/01/01 01:10:08 INFO ResourceUtils: ==============================================================
+27/01/01 01:10:08 INFO ResourceUtils: No custom resources configured for spark.driver.
+27/01/01 01:10:08 INFO ResourceUtils: ==============================================================
+27/01/01 01:10:08 INFO SparkContext: Submitted application: Q6-order_1
+27/01/01 01:10:08 INFO SecurityManager: Changing view acls to: user
+27/01/01 01:10:08 INFO SecurityManager: Changing modify acls to: user
+27/01/01 01:10:08 INFO SecurityManager: Changing view acls groups to: user
+27/01/01 01:10:08 INFO SecurityManager: Changing modify acls groups to: user
+27/01/01 01:10:08 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+27/01/01 01:10:09 INFO Utils: Successfully started service 'sparkDriver' on port 44885.
+27/01/01 01:10:09 INFO SparkEnv: Registering MapOutputTracker
+27/01/01 01:10:09 INFO SparkEnv: Registering BlockManagerMaster
+27/01/01 01:10:09 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+27/01/01 01:10:09 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+27/01/01 01:10:09 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+27/01/01 01:10:09 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-5de5cf3b-a15a-40c1-8743-faf8094f141d
+27/01/01 01:10:09 INFO SparkEnv: Registering OutputCommitCoordinator
+27/01/01 01:10:09 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+27/01/01 01:10:09 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+27/01/01 01:10:09 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+27/01/01 01:10:09 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+27/01/01 01:10:09 INFO ResourceProfileManager: Added ResourceProfile id: 0
+27/01/01 01:10:09 INFO SecurityManager: Changing view acls to: user
+27/01/01 01:10:09 INFO SecurityManager: Changing modify acls to: user
+27/01/01 01:10:09 INFO SecurityManager: Changing view acls groups to: user
+27/01/01 01:10:09 INFO SecurityManager: Changing modify acls groups to: user
+27/01/01 01:10:09 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+27/01/01 01:10:09 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+27/01/01 01:10:09 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 19 ms (0 ms spent in bootstraps)
+27/01/01 01:10:10 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20270101011009-0062
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20270101011009-0062/0 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+27/01/01 01:10:10 INFO StandaloneSchedulerBackend: Granted executor ID app-20270101011009-0062/0 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20270101011009-0062/1 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+27/01/01 01:10:10 INFO StandaloneSchedulerBackend: Granted executor ID app-20270101011009-0062/1 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20270101011009-0062/2 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+27/01/01 01:10:10 INFO StandaloneSchedulerBackend: Granted executor ID app-20270101011009-0062/2 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20270101011009-0062/3 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+27/01/01 01:10:10 INFO StandaloneSchedulerBackend: Granted executor ID app-20270101011009-0062/3 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+27/01/01 01:10:10 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40099.
+27/01/01 01:10:10 INFO NettyBlockTransferService: Server created on 10.255.255.254:40099
+27/01/01 01:10:10 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20270101011009-0062/0 is now RUNNING
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20270101011009-0062/2 is now RUNNING
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20270101011009-0062/1 is now RUNNING
+27/01/01 01:10:10 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20270101011009-0062/3 is now RUNNING
+27/01/01 01:10:10 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 40099, None)
+27/01/01 01:10:10 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:40099 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 40099, None)
+27/01/01 01:10:10 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 40099, None)
+27/01/01 01:10:10 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 40099, None)
+27/01/01 01:10:10 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20270101011009-0062/events_1_app-20270101011009-0062.zstd
+27/01/01 01:10:15 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:51798) with ID 3, ResourceProfileId 0
+27/01/01 01:10:15 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:51812) with ID 2, ResourceProfileId 0
+27/01/01 01:10:15 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:51836) with ID 0, ResourceProfileId 0
+27/01/01 01:10:16 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:51822) with ID 1, ResourceProfileId 0
+27/01/01 01:10:16 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:42501 with 1048.8 MiB RAM, BlockManagerId(3, 10.255.255.254, 42501, None)
+27/01/01 01:10:16 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+27/01/01 01:10:16 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:36961 with 1048.8 MiB RAM, BlockManagerId(2, 10.255.255.254, 36961, None)
+27/01/01 01:10:16 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:37553 with 1048.8 MiB RAM, BlockManagerId(1, 10.255.255.254, 37553, None)
+27/01/01 01:10:16 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:46525 with 1048.8 MiB RAM, BlockManagerId(0, 10.255.255.254, 46525, None)
+=== INITIAL FORMATTED PLAN ===
+== Physical Plan ==
+TakeOrderedAndProject (9)
++- * Project (8)
+   +- CartesianProduct Inner (7)
+      :- * Filter (3)
+      :  +- * ColumnarToRow (2)
+      :     +- Scan parquet  (1)
+      +- * Filter (6)
+         +- * ColumnarToRow (5)
+            +- Scan parquet  (4)
+
+
+(1) Scan parquet 
+Output [2]: [word#0, vec#1]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/glove]
+PushedFilters: [IsNotNull(word), EqualTo(word,pizza)]
+ReadSchema: struct<word:string,vec:array<float>>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [2]: [word#0, vec#1]
+
+(3) Filter [codegen id : 1]
+Input [2]: [word#0, vec#1]
+Condition : (isnotnull(word#0) AND (word#0 = pizza))
+
+(4) Scan parquet 
+Output [2]: [word#7, vec#8]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/glove]
+PushedFilters: [IsNotNull(word)]
+ReadSchema: struct<word:string,vec:array<float>>
+
+(5) ColumnarToRow [codegen id : 2]
+Input [2]: [word#7, vec#8]
+
+(6) Filter [codegen id : 2]
+Input [2]: [word#7, vec#8]
+Condition : isnotnull(word#7)
+
+(7) CartesianProduct
+Join type: Inner
+Join condition: NOT (word#0 = word#7)
+
+(8) Project [codegen id : 3]
+Output [5]: [word AS kind#2, word#0, word#7 AS neighbor#4, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)) AS similarity#5, null AS business_count#6L]
+Input [4]: [word#0, vec#1, word#7, vec#8]
+
+(9) TakeOrderedAndProject
+Input [5]: [kind#2, word#0, neighbor#4, similarity#5, business_count#6L]
+Arguments: 10, [similarity#5 DESC NULLS LAST, neighbor#4 DESC NULLS LAST], [kind#2, word#0, neighbor#4, similarity#5, business_count#6L]
+
+
+=== FINAL FORMATTED PLAN ===
+== Physical Plan ==
+TakeOrderedAndProject (9)
++- * Project (8)
+   +- CartesianProduct Inner (7)
+      :- * Filter (3)
+      :  +- * ColumnarToRow (2)
+      :     +- Scan parquet  (1)
+      +- * Filter (6)
+         +- * ColumnarToRow (5)
+            +- Scan parquet  (4)
+
+
+(1) Scan parquet 
+Output [2]: [word#0, vec#1]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/glove]
+PushedFilters: [IsNotNull(word), EqualTo(word,pizza)]
+ReadSchema: struct<word:string,vec:array<float>>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [2]: [word#0, vec#1]
+
+(3) Filter [codegen id : 1]
+Input [2]: [word#0, vec#1]
+Condition : (isnotnull(word#0) AND (word#0 = pizza))
+
+(4) Scan parquet 
+Output [2]: [word#7, vec#8]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/glove]
+PushedFilters: [IsNotNull(word)]
+ReadSchema: struct<word:string,vec:array<float>>
+
+(5) ColumnarToRow [codegen id : 2]
+Input [2]: [word#7, vec#8]
+
+(6) Filter [codegen id : 2]
+Input [2]: [word#7, vec#8]
+Condition : isnotnull(word#7)
+
+(7) CartesianProduct
+Join type: Inner
+Join condition: NOT (word#0 = word#7)
+
+(8) Project [codegen id : 3]
+Output [5]: [word AS kind#2, word#0, word#7 AS neighbor#4, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)) AS similarity#5, null AS business_count#6L]
+Input [4]: [word#0, vec#1, word#7, vec#8]
+
+(9) TakeOrderedAndProject
+Input [5]: [kind#2, word#0, neighbor#4, similarity#5, business_count#6L]
+Arguments: 10, [similarity#5 DESC NULLS LAST, neighbor#4 DESC NULLS LAST], [kind#2, word#0, neighbor#4, similarity#5, business_count#6L]
+
+
+Q6 order_1: 8.680s; 10 rows

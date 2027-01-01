@@ -1,0 +1,6 @@
+{
+  "method": "nearest",
+  "cores_per_executor": 2,
+  "repeat": 3,
+  "application_id": "app-20261231205828-0044"
+}

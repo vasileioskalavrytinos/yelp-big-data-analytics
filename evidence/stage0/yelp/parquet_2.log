@@ -1,0 +1,217 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 18:01:49 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/31 18:01:49 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 18:01:51 INFO SparkContext: Running Spark version 4.2.1
+26/12/31 18:01:51 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/31 18:01:51 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+26/12/31 18:01:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 18:01:51 INFO ResourceUtils: ==============================================================
+26/12/31 18:01:51 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/31 18:01:51 INFO ResourceUtils: ==============================================================
+26/12/31 18:01:51 INFO SparkContext: Submitted application: Stage0-AvgStars-parquet-2
+26/12/31 18:01:51 INFO SecurityManager: Changing view acls to: user
+26/12/31 18:01:51 INFO SecurityManager: Changing modify acls to: user
+26/12/31 18:01:51 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 18:01:51 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 18:01:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 18:01:51 INFO Utils: Successfully started service 'sparkDriver' on port 46773.
+26/12/31 18:01:51 INFO SparkEnv: Registering MapOutputTracker
+26/12/31 18:01:51 INFO SparkEnv: Registering BlockManagerMaster
+26/12/31 18:01:51 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/31 18:01:51 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/31 18:01:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/31 18:01:51 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-06f2dd3e-905f-47e2-aaee-727aea816666
+26/12/31 18:01:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/31 18:01:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/31 18:01:52 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/31 18:01:52 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/31 18:01:52 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/31 18:01:52 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/31 18:01:52 INFO SecurityManager: Changing view acls to: user
+26/12/31 18:01:52 INFO SecurityManager: Changing modify acls to: user
+26/12/31 18:01:52 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 18:01:52 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 18:01:52 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 18:01:52 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/31 18:01:52 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 26 ms (0 ms spent in bootstraps)
+26/12/31 18:01:52 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261231180152-0006
+26/12/31 18:01:52 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231180152-0006/0 on worker-20261231163756-10.255.255.254-43335 (10.255.255.254:43335) with 2 core(s)
+26/12/31 18:01:52 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231180152-0006/0 on hostPort 10.255.255.254:43335 with 2 core(s), 2.0 GiB RAM
+26/12/31 18:01:52 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 41399.
+26/12/31 18:01:52 INFO NettyBlockTransferService: Server created on 10.255.255.254:41399
+26/12/31 18:01:52 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/31 18:01:52 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 41399, None)
+26/12/31 18:01:52 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:41399 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 41399, None)
+26/12/31 18:01:52 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 41399, None)
+26/12/31 18:01:52 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 41399, None)
+26/12/31 18:01:52 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231180152-0006/0 is now RUNNING
+26/12/31 18:01:52 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20261231180152-0006/events_1_app-20261231180152-0006.zstd
+26/12/31 18:01:53 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/31 18:01:55 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:40792) with ID 0, ResourceProfileId 0
+26/12/31 18:01:55 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:39945 with 1048.8 MiB RAM, BlockManagerId(0, 10.255.255.254, 39945, None)
+BENCHMARK_RESULT {"method": "parquet", "repeat": 2, "application_id": "app-20261231180152-0006", "read_and_plan_s": 3.68463827100004, "collect_s": 6.091106521999791, "total_s": 9.77574479299983, "stage_tasks": {"0": {"name": "parquet at NativeMethodAccessorImpl.java:0", "num_tasks": 1}, "1": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 44}, "2": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 44}, "3": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 1}, "4": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 44}, "5": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 1}, "6": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 44}, "7": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 1}, "8": {"name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37", "num_tasks": 1}}, "rows": [{"year": 2005, "avg_stars": 3.9004683840749412}, {"year": 2006, "avg_stars": 3.995068777575915}, {"year": 2007, "avg_stars": 3.864414502375838}, {"year": 2008, "avg_stars": 3.7988636834902336}, {"year": 2009, "avg_stars": 3.71945366797962}, {"year": 2010, "avg_stars": 3.7214745971844403}, {"year": 2011, "avg_stars": 3.7046310216495604}, {"year": 2012, "avg_stars": 3.678842865617476}, {"year": 2013, "avg_stars": 3.6836437036072405}, {"year": 2014, "avg_stars": 3.7229639557704273}, {"year": 2015, "avg_stars": 3.741978312500454}, {"year": 2016, "avg_stars": 3.765536671050308}, {"year": 2017, "avg_stars": 3.778583692661893}, {"year": 2018, "avg_stars": 3.7810841584267654}, {"year": 2019, "avg_stars": 3.7665769483425255}, {"year": 2020, "avg_stars": 3.7826409187874286}, {"year": 2021, "avg_stars": 3.7047343126454853}, {"year": 2022, "avg_stars": 3.7045002368545714}]}
+
+AVG BY YEAR - PHYSICAL PLAN
+== Physical Plan ==
+AdaptiveSparkPlan (18)
++- == Final Plan ==
+   ResultQueryStage (12)
+   +- * Sort (11)
+      +- AQEShuffleRead (10), coalesced
+         +- ShuffleQueryStage (9), Statistics(sizeInBytes=432.0 B, rowCount=18)
+            +- Exchange (8)
+               +- * HashAggregate (7)
+                  +- AQEShuffleRead (6), coalesced
+                     +- ShuffleQueryStage (5), Statistics(sizeInBytes=6.4 KiB, rowCount=206)
+                        +- Exchange (4)
+                           +- * HashAggregate (3)
+                              +- * ColumnarToRow (2)
+                                 +- Scan parquet  (1)
++- == Initial Plan ==
+   Sort (17)
+   +- Exchange (16)
+      +- HashAggregate (15)
+         +- Exchange (14)
+            +- HashAggregate (13)
+               +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [2]: [stars#3, year#9]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+ReadSchema: struct<stars:double>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [2]: [stars#3, year#9]
+
+(3) HashAggregate [codegen id : 1]
+Input [2]: [stars#3, year#9]
+Keys [1]: [year#9]
+Functions [1]: [partial_avg(stars#3)]
+Aggregate Attributes [2]: [sum#12, count#13L]
+Results [3]: [year#9, sum#14, count#15L]
+
+(4) Exchange
+Input [3]: [year#9, sum#14, count#15L]
+Arguments: hashpartitioning(year#9, 200), ENSURE_REQUIREMENTS, [plan_id=39]
+
+(5) ShuffleQueryStage
+Output [3]: [year#9, sum#14, count#15L]
+Arguments: 0
+
+(6) AQEShuffleRead
+Input [3]: [year#9, sum#14, count#15L]
+Arguments: coalesced
+
+(7) HashAggregate [codegen id : 2]
+Input [3]: [year#9, sum#14, count#15L]
+Keys [1]: [year#9]
+Functions [1]: [avg(stars#3)]
+Aggregate Attributes [1]: [avg(stars#3)#11]
+Results [2]: [year#9, avg(stars#3)#11 AS avg_stars#10]
+
+(8) Exchange
+Input [2]: [year#9, avg_stars#10]
+Arguments: rangepartitioning(year#9 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=67]
+
+(9) ShuffleQueryStage
+Output [2]: [year#9, avg_stars#10]
+Arguments: 1
+
+(10) AQEShuffleRead
+Input [2]: [year#9, avg_stars#10]
+Arguments: coalesced
+
+(11) Sort [codegen id : 3]
+Input [2]: [year#9, avg_stars#10]
+Arguments: [year#9 ASC NULLS FIRST], true, 0
+
+(12) ResultQueryStage
+Output [2]: [year#9, avg_stars#10]
+Arguments: 2
+
+(13) HashAggregate
+Input [2]: [stars#3, year#9]
+Keys [1]: [year#9]
+Functions [1]: [partial_avg(stars#3)]
+Aggregate Attributes [2]: [sum#12, count#13L]
+Results [3]: [year#9, sum#14, count#15L]
+
+(14) Exchange
+Input [3]: [year#9, sum#14, count#15L]
+Arguments: hashpartitioning(year#9, 200), ENSURE_REQUIREMENTS, [plan_id=18]
+
+(15) HashAggregate
+Input [3]: [year#9, sum#14, count#15L]
+Keys [1]: [year#9]
+Functions [1]: [avg(stars#3)]
+Aggregate Attributes [1]: [avg(stars#3)#11]
+Results [2]: [year#9, avg(stars#3)#11 AS avg_stars#10]
+
+(16) Exchange
+Input [2]: [year#9, avg_stars#10]
+Arguments: rangepartitioning(year#9 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=21]
+
+(17) Sort
+Input [2]: [year#9, avg_stars#10]
+Arguments: [year#9 ASC NULLS FIRST], true, 0
+
+(18) AdaptiveSparkPlan
+Output [2]: [year#9, avg_stars#10]
+Arguments: isFinalPlan=true
+
+
+
+FILTERED EXAMPLE - PHYSICAL PLAN (year=2020, useful>=1)
+== Physical Plan ==
+AdaptiveSparkPlan (7)
++- HashAggregate (6)
+   +- Exchange (5)
+      +- HashAggregate (4)
+         +- Project (3)
+            +- Filter (2)
+               +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [3]: [stars#3, useful#4L, year#9]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PartitionFilters: [isnotnull(year#9), (year#9 = 2020)]
+PushedFilters: [IsNotNull(useful), GreaterThanOrEqual(useful,1)]
+ReadSchema: struct<stars:double,useful:bigint>
+
+(2) Filter
+Input [3]: [stars#3, useful#4L, year#9]
+Condition : (isnotnull(useful#4L) AND (useful#4L >= 1))
+
+(3) Project
+Output [1]: [stars#3]
+Input [3]: [stars#3, useful#4L, year#9]
+
+(4) HashAggregate
+Input [1]: [stars#3]
+Keys: []
+Functions [1]: [partial_avg(stars#3)]
+Aggregate Attributes [2]: [sum#26, count#27L]
+Results [2]: [sum#28, count#29L]
+
+(5) Exchange
+Input [2]: [sum#28, count#29L]
+Arguments: SinglePartition, ENSURE_REQUIREMENTS, [plan_id=102]
+
+(6) HashAggregate
+Input [2]: [sum#28, count#29L]
+Keys: []
+Functions [1]: [avg(stars#3)]
+Aggregate Attributes [1]: [avg(stars#3)#25]
+Results [1]: [avg(stars#3)#25 AS avg_stars#24]
+
+(7) AdaptiveSparkPlan
+Output [1]: [avg_stars#24]
+Arguments: isFinalPlan=false
+
+

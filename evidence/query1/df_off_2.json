@@ -1,0 +1,700 @@
+{
+  "api": "df",
+  "cache": "off",
+  "repeat": 2,
+  "application_id": "app-20261231193054-0007",
+  "executors": [
+    {
+      "id": "3",
+      "hostPort": "10.255.255.254:44539",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:31:00.334GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=3&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=3&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "2",
+      "hostPort": "10.255.255.254:40319",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:31:00.317GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=2&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=2&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "1",
+      "hostPort": "10.255.255.254:44087",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:31:00.459GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=1&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=1&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "0",
+      "hostPort": "10.255.255.254:40613",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:31:00.547GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=0&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193054-0007&executorId=0&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    }
+  ],
+  "all_parquet_bytes": 3004075029,
+  "selected_year_parquet_bytes": 2141916716,
+  "a": [
+    {
+      "length_category": "very_long",
+      "review_count": 83489,
+      "avg_stars": 2.8480039286612606,
+      "avg_useful": 5.093904586232917
+    },
+    {
+      "length_category": "long",
+      "review_count": 611265,
+      "avg_stars": 3.354425658266055,
+      "avg_useful": 3.3743008351533295
+    },
+    {
+      "length_category": "medium",
+      "review_count": 1069445,
+      "avg_stars": 3.643748860390202,
+      "avg_useful": 2.1634913436408603
+    },
+    {
+      "length_category": "short",
+      "review_count": 412217,
+      "avg_stars": 3.863076971595058,
+      "avg_useful": 1.6437677242811433
+    }
+  ],
+  "b": [
+    {
+      "year": 2015,
+      "length_category": "long",
+      "review_count": 96338,
+      "year_total": 332274,
+      "percentage": 28.993541474806936
+    },
+    {
+      "year": 2015,
+      "length_category": "medium",
+      "review_count": 158736,
+      "year_total": 332274,
+      "percentage": 47.772621390779896
+    },
+    {
+      "year": 2015,
+      "length_category": "short",
+      "review_count": 62461,
+      "year_total": 332274,
+      "percentage": 18.79804017166555
+    },
+    {
+      "year": 2015,
+      "length_category": "very_long",
+      "review_count": 14739,
+      "year_total": 332274,
+      "percentage": 4.435796962747612
+    },
+    {
+      "year": 2016,
+      "length_category": "long",
+      "review_count": 97621,
+      "year_total": 339902,
+      "percentage": 28.72033703832281
+    },
+    {
+      "year": 2016,
+      "length_category": "medium",
+      "review_count": 164958,
+      "year_total": 339902,
+      "percentage": 48.53104718418838
+    },
+    {
+      "year": 2016,
+      "length_category": "short",
+      "review_count": 62808,
+      "year_total": 339902,
+      "percentage": 18.478267265270578
+    },
+    {
+      "year": 2016,
+      "length_category": "very_long",
+      "review_count": 14515,
+      "year_total": 339902,
+      "percentage": 4.270348512218227
+    },
+    {
+      "year": 2017,
+      "length_category": "long",
+      "review_count": 97304,
+      "year_total": 337482,
+      "percentage": 28.83235254028363
+    },
+    {
+      "year": 2017,
+      "length_category": "medium",
+      "review_count": 163927,
+      "year_total": 337482,
+      "percentage": 48.57355355248576
+    },
+    {
+      "year": 2017,
+      "length_category": "short",
+      "review_count": 62611,
+      "year_total": 337482,
+      "percentage": 18.55239686857373
+    },
+    {
+      "year": 2017,
+      "length_category": "very_long",
+      "review_count": 13640,
+      "year_total": 337482,
+      "percentage": 4.041697038656877
+    },
+    {
+      "year": 2018,
+      "length_category": "long",
+      "review_count": 104085,
+      "year_total": 364323,
+      "percentage": 28.569428776113504
+    },
+    {
+      "year": 2018,
+      "length_category": "medium",
+      "review_count": 179314,
+      "year_total": 364323,
+      "percentage": 49.21841333102768
+    },
+    {
+      "year": 2018,
+      "length_category": "short",
+      "review_count": 67113,
+      "year_total": 364323,
+      "percentage": 18.421290997274397
+    },
+    {
+      "year": 2018,
+      "length_category": "very_long",
+      "review_count": 13811,
+      "year_total": 364323,
+      "percentage": 3.7908668955844127
+    },
+    {
+      "year": 2019,
+      "length_category": "long",
+      "review_count": 100363,
+      "year_total": 357279,
+      "percentage": 28.090931736821922
+    },
+    {
+      "year": 2019,
+      "length_category": "medium",
+      "review_count": 177833,
+      "year_total": 357279,
+      "percentage": 49.77426604978182
+    },
+    {
+      "year": 2019,
+      "length_category": "short",
+      "review_count": 66427,
+      "year_total": 357279,
+      "percentage": 18.592472549464144
+    },
+    {
+      "year": 2019,
+      "length_category": "very_long",
+      "review_count": 12656,
+      "year_total": 357279,
+      "percentage": 3.542329663932109
+    },
+    {
+      "year": 2020,
+      "length_category": "long",
+      "review_count": 58965,
+      "year_total": 224598,
+      "percentage": 26.253573050516923
+    },
+    {
+      "year": 2020,
+      "length_category": "medium",
+      "review_count": 113991,
+      "year_total": 224598,
+      "percentage": 50.75334597814762
+    },
+    {
+      "year": 2020,
+      "length_category": "short",
+      "review_count": 44589,
+      "year_total": 224598,
+      "percentage": 19.852803675900944
+    },
+    {
+      "year": 2020,
+      "length_category": "very_long",
+      "review_count": 7053,
+      "year_total": 224598,
+      "percentage": 3.1402772954345095
+    },
+    {
+      "year": 2021,
+      "length_category": "long",
+      "review_count": 56589,
+      "year_total": 220558,
+      "percentage": 25.657196746434046
+    },
+    {
+      "year": 2021,
+      "length_category": "medium",
+      "review_count": 110686,
+      "year_total": 220558,
+      "percentage": 50.1845319598473
+    },
+    {
+      "year": 2021,
+      "length_category": "short",
+      "review_count": 46208,
+      "year_total": 220558,
+      "percentage": 20.950498281631134
+    },
+    {
+      "year": 2021,
+      "length_category": "very_long",
+      "review_count": 7075,
+      "year_total": 220558,
+      "percentage": 3.2077730120875234
+    }
+  ],
+  "a_s": 14.498418470000047,
+  "b_s": 7.685238955999921,
+  "total_s": 22.183657425999968,
+  "stages": [
+    {
+      "stageId": 21,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 2651,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 20,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 19,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 18,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 17,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 1078,
+      "shuffleWriteBytes": 2651,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 16,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 15,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 14,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 1078,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 13,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 12,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 11,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 30896,
+      "shuffleWriteBytes": 1078,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 10,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 9,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 25,
+      "numFailedTasks": 0,
+      "inputBytes": 21859833,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 30896,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 8,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 368,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 7,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 6,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 5,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 8994,
+      "shuffleWriteBytes": 368,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 4,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 3,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 8994,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 2,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 1,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query1/query1.py:108",
+      "numTasks": 25,
+      "numCompleteTasks": 25,
+      "numFailedTasks": 0,
+      "inputBytes": 21865509,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 8994,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 0,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    }
+  ],
+  "status": "ok"
+}

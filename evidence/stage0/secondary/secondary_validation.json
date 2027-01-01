@@ -1,0 +1,23 @@
+{
+  "application_id": "app-20261231191107-0011",
+  "glove": {
+    "rows": 400001,
+    "distinct_words": 400001,
+    "invalid_vectors": 0
+  },
+  "acs": {
+    "rows": 33774,
+    "distinct_zcta": 33774,
+    "malformed_zcta": 0,
+    "negative_estimates": 3153,
+    "population_zero": 587,
+    "income_250001": 70,
+    "null_estimates": 0
+  },
+  "schemas": {
+    "glove": "struct<word:string,vec:array<float>>",
+    "acs": "struct<zcta:string,median_household_income:bigint,population:bigint>"
+  },
+  "glove_raw_rows": 400001,
+  "acs_raw_rows": 33774
+}

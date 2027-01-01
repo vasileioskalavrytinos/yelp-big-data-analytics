@@ -1,0 +1,4 @@
+method,run_1_s,run_2_s,run_3_s,median_total_s,min_total_s,max_total_s,median_collect_s
+json_inferred,31.242,26.951,26.072,26.951,26.072,31.242,11.395
+json_explicit,17.43,15.313,15.168,15.313,15.168,17.43,13.395
+parquet,9.659,9.776,8.997,9.659,8.997,9.776,6.091

@@ -1,0 +1,10 @@
+{
+  "restaurants": 8069,
+  "postal_groups": 226,
+  "pearson": 0.29856196910067795,
+  "total_ordered_pairs": 65108761,
+  "nonself_ordered_pairs": 65100692,
+  "nearest_candidates": 48414,
+  "retained_neighbors": 40345,
+  "best_method": "window"
+}

@@ -1,0 +1,81 @@
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 8
+   +- *(13) Sort [signup_year#49 ASC NULLS FIRST], true, 0
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 7
+            +- Exchange rangepartitioning(signup_year#49 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=901]
+               +- *(12) Project [coalesce(signup_year#256, signup_year#298) AS signup_year#49, coalesce(review_count#80L, 0) AS review_count#50L, avg_review_stars#81, avg_strictness#82, pct_elite_reviews#83, coalesce(users_without_reviews#85L, 0) AS users_without_reviews#51L]
+                  +- *(12) Project [signup_year#256, review_count#80L, avg_review_stars#81, avg_strictness#82, pct_elite_reviews#83, cast(null as int) AS signup_year#298, cast(null as bigint) AS users_without_reviews#85L]
+                     +- *(12) HashAggregate(keys=[signup_year#256], functions=[count(1), avg(stars#227), avg((stars#227 - stars#266)), avg(CASE WHEN array_contains(elite_years#257, cast(year#233 as string)) THEN 1.0 ELSE 0.0 END)], output=[signup_year#256, review_count#80L, avg_review_stars#81, avg_strictness#82, pct_elite_reviews#83])
+                        +- AQEShuffleRead coalesced
+                           +- ShuffleQueryStage 6
+                              +- Exchange hashpartitioning(signup_year#256, 200), ENSURE_REQUIREMENTS, [plan_id=824]
+                                 +- *(11) HashAggregate(keys=[signup_year#256], functions=[partial_count(1), partial_avg(stars#227), partial_avg((stars#227 - stars#266)), partial_avg(CASE WHEN array_contains(elite_years#257, cast(year#233 as string)) THEN 1.0 ELSE 0.0 END)], output=[signup_year#256, count#323L, sum#324, count#325L, sum#326, count#327L, sum#328, count#329L])
+                                    +- *(11) Project [stars#227, year#233, signup_year#256, elite_years#257, stars#266]
+                                       +- *(11) BroadcastHashJoin [business_id#226], [business_id#258], LeftOuter, BuildRight, false, false
+                                          :- *(11) Project [business_id#226, stars#227, year#233, signup_year#256, elite_years#257]
+                                          :  +- *(11) SortMergeJoin [user_id#225], [user_id#234], Inner
+                                          :     :- *(9) Sort [user_id#225 ASC NULLS FIRST], false, 0
+                                          :     :  +- AQEShuffleRead coalesced
+                                          :     :     +- ShuffleQueryStage 0
+                                          :     :        +- Exchange hashpartitioning(user_id#225, 200), ENSURE_REQUIREMENTS, [plan_id=224]
+                                          :     :           +- *(1) Filter isnotnull(user_id#225)
+                                          :     :              +- *(1) ColumnarToRow
+                                          :     :                 +- FileScan parquet [user_id#225,business_id#226,stars#227,year#233] Batched: true, DataFilters: [isnotnull(user_id#225)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/review], PartitionFilters: [], PushedFilters: [IsNotNull(user_id)], ReadSchema: struct<user_id:string,business_id:string,stars:double>
+                                          :     +- *(10) Sort [user_id#234 ASC NULLS FIRST], false, 0
+                                          :        +- AQEShuffleRead coalesced
+                                          :           +- ShuffleQueryStage 1
+                                          :              +- Exchange hashpartitioning(user_id#234, 200), ENSURE_REQUIREMENTS, [plan_id=243]
+                                          :                 +- Project [user_id#234, year(cast(cast(yelping_since#237 as timestamp) as date)) AS signup_year#256, transform(split(regexp_replace(coalesce(elite#241, ), (?<![0-9])20\s*,\s*20(?![0-9]), 2020, 1), ,, -1), lambdafunction(trim(lambda x#71, None), lambda x#71, false)) AS elite_years#257]
+                                          :                    +- *(2) Filter isnotnull(user_id#234)
+                                          :                       +- *(2) ColumnarToRow
+                                          :                          +- FileScan parquet [user_id#234,yelping_since#237,elite#241] Batched: true, DataFilters: [isnotnull(user_id#234)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/user], PartitionFilters: [], PushedFilters: [IsNotNull(user_id)], ReadSchema: struct<user_id:string,yelping_since:string,elite:string>
+                                          +- BroadcastQueryStage 2
+                                             +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=264]
+                                                +- *(3) Filter isnotnull(business_id#258)
+                                                   +- *(3) ColumnarToRow
+                                                      +- FileScan parquet [business_id#258,stars#266] Batched: true, DataFilters: [isnotnull(business_id#258)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [IsNotNull(business_id)], ReadSchema: struct<business_id:string,stars:double>
++- == Initial Plan ==
+   Sort [signup_year#49 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(signup_year#49 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=141]
+      +- Project [coalesce(signup_year#256, signup_year#298) AS signup_year#49, coalesce(review_count#80L, 0) AS review_count#50L, avg_review_stars#81, avg_strictness#82, pct_elite_reviews#83, coalesce(users_without_reviews#85L, 0) AS users_without_reviews#51L]
+         +- SortMergeJoin [coalesce(signup_year#256, 0), isnull(signup_year#256)], [coalesce(signup_year#298, 0), isnull(signup_year#298)], FullOuter
+            :- Sort [coalesce(signup_year#256, 0) ASC NULLS FIRST, isnull(signup_year#256) ASC NULLS FIRST], false, 0
+            :  +- Exchange hashpartitioning(coalesce(signup_year#256, 0), isnull(signup_year#256), 200), ENSURE_REQUIREMENTS, [plan_id=134]
+            :     +- HashAggregate(keys=[signup_year#256], functions=[count(1), avg(stars#227), avg((stars#227 - stars#266)), avg(CASE WHEN array_contains(elite_years#257, cast(year#233 as string)) THEN 1.0 ELSE 0.0 END)], output=[signup_year#256, review_count#80L, avg_review_stars#81, avg_strictness#82, pct_elite_reviews#83])
+            :        +- Exchange hashpartitioning(signup_year#256, 200), ENSURE_REQUIREMENTS, [plan_id=119]
+            :           +- HashAggregate(keys=[signup_year#256], functions=[partial_count(1), partial_avg(stars#227), partial_avg((stars#227 - stars#266)), partial_avg(CASE WHEN array_contains(elite_years#257, cast(year#233 as string)) THEN 1.0 ELSE 0.0 END)], output=[signup_year#256, count#323L, sum#324, count#325L, sum#326, count#327L, sum#328, count#329L])
+            :              +- Project [stars#227, year#233, signup_year#256, elite_years#257, stars#266]
+            :                 +- BroadcastHashJoin [business_id#226], [business_id#258], LeftOuter, BuildRight, false, false
+            :                    :- Project [business_id#226, stars#227, year#233, signup_year#256, elite_years#257]
+            :                    :  +- SortMergeJoin [user_id#225], [user_id#234], Inner
+            :                    :     :- Sort [user_id#225 ASC NULLS FIRST], false, 0
+            :                    :     :  +- Exchange hashpartitioning(user_id#225, 200), ENSURE_REQUIREMENTS, [plan_id=107]
+            :                    :     :     +- Filter isnotnull(user_id#225)
+            :                    :     :        +- FileScan parquet [user_id#225,business_id#226,stars#227,year#233] Batched: true, DataFilters: [isnotnull(user_id#225)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/review], PartitionFilters: [], PushedFilters: [IsNotNull(user_id)], ReadSchema: struct<user_id:string,business_id:string,stars:double>
+            :                    :     +- Sort [user_id#234 ASC NULLS FIRST], false, 0
+            :                    :        +- Exchange hashpartitioning(user_id#234, 200), ENSURE_REQUIREMENTS, [plan_id=108]
+            :                    :           +- Project [user_id#234, year(cast(cast(yelping_since#237 as timestamp) as date)) AS signup_year#256, transform(split(regexp_replace(coalesce(elite#241, ), (?<![0-9])20\s*,\s*20(?![0-9]), 2020, 1), ,, -1), lambdafunction(trim(lambda x#71, None), lambda x#71, false)) AS elite_years#257]
+            :                    :              +- Filter isnotnull(user_id#234)
+            :                    :                 +- FileScan parquet [user_id#234,yelping_since#237,elite#241] Batched: true, DataFilters: [isnotnull(user_id#234)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/user], PartitionFilters: [], PushedFilters: [IsNotNull(user_id)], ReadSchema: struct<user_id:string,yelping_since:string,elite:string>
+            :                    +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=114]
+            :                       +- Filter isnotnull(business_id#258)
+            :                          +- FileScan parquet [business_id#258,stars#266] Batched: true, DataFilters: [isnotnull(business_id#258)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [IsNotNull(business_id)], ReadSchema: struct<business_id:string,stars:double>
+            +- Sort [coalesce(signup_year#298, 0) ASC NULLS FIRST, isnull(signup_year#298) ASC NULLS FIRST], false, 0
+               +- Exchange hashpartitioning(coalesce(signup_year#298, 0), isnull(signup_year#298), 200), ENSURE_REQUIREMENTS, [plan_id=135]
+                  +- HashAggregate(keys=[signup_year#298], functions=[count(1)], output=[signup_year#298, users_without_reviews#85L])
+                     +- Exchange hashpartitioning(signup_year#298, 200), ENSURE_REQUIREMENTS, [plan_id=130]
+                        +- HashAggregate(keys=[signup_year#298], functions=[partial_count(1)], output=[signup_year#298, count#331L])
+                           +- Project [signup_year#298]
+                              +- SortMergeJoin [user_id#276], [user_id#304], LeftAnti
+                                 :- Sort [user_id#276 ASC NULLS FIRST], false, 0
+                                 :  +- Exchange hashpartitioning(user_id#276, 200), ENSURE_REQUIREMENTS, [plan_id=122]
+                                 :     +- Project [user_id#276, year(cast(cast(yelping_since#279 as timestamp) as date)) AS signup_year#298]
+                                 :        +- FileScan parquet [user_id#276,yelping_since#279] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/user], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<user_id:string,yelping_since:string>
+                                 +- Sort [user_id#304 ASC NULLS FIRST], false, 0
+                                    +- Exchange hashpartitioning(user_id#304, 200), ENSURE_REQUIREMENTS, [plan_id=123]
+                                       +- Project [user_id#304]
+                                          +- Filter isnotnull(user_id#304)
+                                             +- FileScan parquet [user_id#304,year#312] Batched: true, DataFilters: [isnotnull(user_id#304)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/review], PartitionFilters: [], PushedFilters: [IsNotNull(user_id)], ReadSchema: struct<user_id:string>
+

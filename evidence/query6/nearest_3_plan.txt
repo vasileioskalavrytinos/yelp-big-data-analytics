@@ -1,0 +1,35 @@
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 1
+   +- *(5) Project [word AS kind#2, word#0, word#7 AS neighbor#4, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)) AS similarity#5, null AS business_count#6L]
+      +- *(5) Generate inline(__nearest_matches__#11), [word#0, vec#1], false, [word#7, vec#8]
+         +- *(5) Filter ((size(__nearest_matches__#11, false) > 0) AND isnotnull(__nearest_matches__#11))
+            +- SortAggregate(key=[__qid#9], functions=[first(word#0, false), first(vec#1, false), max_by(named_struct(word, word#7, vec, vec#8), named_struct(nonself, CASE WHEN NOT (word#0 = word#7) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)), tie_word, word#7), 10, false, 0, 0)], output=[word#0, vec#1, __nearest_matches__#11])
+               +- *(4) Sort [__qid#9 ASC NULLS FIRST], false, 0
+                  +- AQEShuffleRead coalesced
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(__qid#9, 200), ENSURE_REQUIREMENTS, [plan_id=87]
+                           +- SortAggregate(key=[__qid#9], functions=[partial_first(word#0, false), partial_first(vec#1, false), partial_max_by(named_struct(word, word#7, vec, vec#8), named_struct(nonself, CASE WHEN NOT (word#0 = word#7) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)), tie_word, word#7), 10, false, 0, 0)], output=[__qid#9, first#21, valueSet#22, first#23, valueSet#24, values#25, orderings#26, heapIndices#27])
+                              +- *(3) Sort [__qid#9 ASC NULLS FIRST], false, 0
+                                 +- CartesianProduct
+                                    :- *(1) Project [word#0, vec#1, uuid(Some(-4279788971281896043)) AS __qid#9]
+                                    :  +- *(1) Filter (isnotnull(word#0) AND (word#0 = pizza))
+                                    :     +- *(1) ColumnarToRow
+                                    :        +- FileScan parquet [word#0,vec#1] Batched: true, DataFilters: [isnotnull(word#0), (word#0 = pizza)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [IsNotNull(word), EqualTo(word,pizza)], ReadSchema: struct<word:string,vec:array<float>>
+                                    +- *(2) ColumnarToRow
+                                       +- FileScan parquet [word#7,vec#8] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<word:string,vec:array<float>>
++- == Initial Plan ==
+   Project [word AS kind#2, word#0, word#7 AS neighbor#4, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)) AS similarity#5, null AS business_count#6L]
+   +- Generate inline(__nearest_matches__#11), [word#0, vec#1], false, [word#7, vec#8]
+      +- Filter ((size(__nearest_matches__#11, false) > 0) AND isnotnull(__nearest_matches__#11))
+         +- SortAggregate(key=[__qid#9], functions=[first(word#0, false), first(vec#1, false), max_by(named_struct(word, word#7, vec, vec#8), named_struct(nonself, CASE WHEN NOT (word#0 = word#7) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)), tie_word, word#7), 10, false, 0, 0)], output=[word#0, vec#1, __nearest_matches__#11])
+            +- Sort [__qid#9 ASC NULLS FIRST], false, 0
+               +- Exchange hashpartitioning(__qid#9, 200), ENSURE_REQUIREMENTS, [plan_id=47]
+                  +- SortAggregate(key=[__qid#9], functions=[partial_first(word#0, false), partial_first(vec#1, false), partial_max_by(named_struct(word, word#7, vec, vec#8), named_struct(nonself, CASE WHEN NOT (word#0 = word#7) THEN 1 ELSE 0 END, similarity, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)), tie_word, word#7), 10, false, 0, 0)], output=[__qid#9, first#21, valueSet#22, first#23, valueSet#24, values#25, orderings#26, heapIndices#27])
+                     +- Sort [__qid#9 ASC NULLS FIRST], false, 0
+                        +- CartesianProduct
+                           :- Project [word#0, vec#1, uuid(Some(-4279788971281896043)) AS __qid#9]
+                           :  +- Filter (isnotnull(word#0) AND (word#0 = pizza))
+                           :     +- FileScan parquet [word#0,vec#1] Batched: true, DataFilters: [isnotnull(word#0), (word#0 = pizza)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [IsNotNull(word), EqualTo(word,pizza)], ReadSchema: struct<word:string,vec:array<float>>
+                           +- FileScan parquet [word#7,vec#8] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<word:string,vec:array<float>>
+

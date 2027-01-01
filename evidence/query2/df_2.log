@@ -1,0 +1,520 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 19:52:16 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/31 19:52:16 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 19:52:17 INFO SparkContext: Running Spark version 4.2.1
+26/12/31 19:52:17 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/31 19:52:17 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+26/12/31 19:52:17 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 19:52:17 INFO ResourceUtils: ==============================================================
+26/12/31 19:52:17 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/31 19:52:17 INFO ResourceUtils: ==============================================================
+26/12/31 19:52:17 INFO SparkContext: Submitted application: Q2-df_2
+26/12/31 19:52:17 INFO SecurityManager: Changing view acls to: user
+26/12/31 19:52:17 INFO SecurityManager: Changing modify acls to: user
+26/12/31 19:52:17 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 19:52:17 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 19:52:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 19:52:17 INFO Utils: Successfully started service 'sparkDriver' on port 46817.
+26/12/31 19:52:17 INFO SparkEnv: Registering MapOutputTracker
+26/12/31 19:52:17 INFO SparkEnv: Registering BlockManagerMaster
+26/12/31 19:52:17 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/31 19:52:17 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/31 19:52:17 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/31 19:52:17 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-e325b5f0-3a58-4b3f-ab5f-a2ed5f1a2cec
+26/12/31 19:52:17 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/31 19:52:17 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/31 19:52:17 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/31 19:52:17 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/31 19:52:17 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/31 19:52:17 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/31 19:52:17 INFO SecurityManager: Changing view acls to: user
+26/12/31 19:52:17 INFO SecurityManager: Changing modify acls to: user
+26/12/31 19:52:17 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 19:52:17 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 19:52:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 19:52:17 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/31 19:52:17 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 20 ms (0 ms spent in bootstraps)
+26/12/31 19:52:18 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261231195218-0016
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231195218-0016/0 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:52:18 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 36377.
+26/12/31 19:52:18 INFO NettyBlockTransferService: Server created on 10.255.255.254:36377
+26/12/31 19:52:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231195218-0016/0 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231195218-0016/1 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:52:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231195218-0016/1 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231195218-0016/2 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:52:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231195218-0016/2 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231195218-0016/3 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:52:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231195218-0016/3 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:52:18 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231195218-0016/1 is now RUNNING
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231195218-0016/0 is now RUNNING
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231195218-0016/3 is now RUNNING
+26/12/31 19:52:18 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 36377, None)
+26/12/31 19:52:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231195218-0016/2 is now RUNNING
+26/12/31 19:52:18 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:36377 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 36377, None)
+26/12/31 19:52:18 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 36377, None)
+26/12/31 19:52:18 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 36377, None)
+26/12/31 19:52:18 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20261231195218-0016/events_1_app-20261231195218-0016.zstd
+26/12/31 19:52:23 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:42598) with ID 2, ResourceProfileId 0
+26/12/31 19:52:24 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:42612) with ID 0, ResourceProfileId 0
+26/12/31 19:52:24 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:53578) with ID 1, ResourceProfileId 0
+26/12/31 19:52:24 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:53594) with ID 3, ResourceProfileId 0
+26/12/31 19:52:24 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/31 19:52:24 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:35535 with 1048.8 MiB RAM, BlockManagerId(2, 10.255.255.254, 35535, None)
+26/12/31 19:52:24 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:44789 with 1048.8 MiB RAM, BlockManagerId(0, 10.255.255.254, 44789, None)
+26/12/31 19:52:24 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:41763 with 1048.8 MiB RAM, BlockManagerId(3, 10.255.255.254, 41763, None)
+26/12/31 19:52:24 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:38539 with 1048.8 MiB RAM, BlockManagerId(1, 10.255.255.254, 38539, None)
+
+=== Q2 PHYSICAL PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (80)
++- == Final Plan ==
+   ResultQueryStage (48)
+   +- * Sort (47)
+      +- AQEShuffleRead (46), coalesced
+         +- ShuffleQueryStage (45), Statistics(sizeInBytes=3.3 KiB, rowCount=42)
+            +- Exchange (44)
+               +- * Filter (43)
+                  +- Window (42)
+                     +- WindowGroupLimit (41)
+                        +- * Sort (40)
+                           +- AQEShuffleRead (39), coalesced
+                              +- ShuffleQueryStage (38), Statistics(sizeInBytes=11.7 KiB, rowCount=168)
+                                 +- Exchange (37)
+                                    +- WindowGroupLimit (36)
+                                       +- * Sort (35)
+                                          +- * Filter (34)
+                                             +- * HashAggregate (33)
+                                                +- AQEShuffleRead (32), coalesced
+                                                   +- ShuffleQueryStage (31), Statistics(sizeInBytes=32.1 MiB, rowCount=3.80E+5)
+                                                      +- Exchange (30)
+                                                         +- * HashAggregate (29)
+                                                            +- * Project (28)
+                                                               +- * BroadcastHashJoin Inner BuildRight (27)
+                                                                  :- * Project (4)
+                                                                  :  +- * Filter (3)
+                                                                  :     +- * ColumnarToRow (2)
+                                                                  :        +- Scan parquet  (1)
+                                                                  +- BroadcastQueryStage (26), Statistics(sizeInBytes=104.0 MiB, rowCount=6.68E+5)
+                                                                     +- BroadcastExchange (25)
+                                                                        +- * Project (24)
+                                                                           +- * Filter (23)
+                                                                              +- Generate (22)
+                                                                                 +- * Project (21)
+                                                                                    +- * BroadcastHashJoin Inner BuildRight (20)
+                                                                                       :- * Filter (7)
+                                                                                       :  +- * ColumnarToRow (6)
+                                                                                       :     +- Scan parquet  (5)
+                                                                                       +- BroadcastQueryStage (19), Statistics(sizeInBytes=8.0 MiB, rowCount=14)
+                                                                                          +- BroadcastExchange (18)
+                                                                                             +- * Project (17)
+                                                                                                +- * Filter (16)
+                                                                                                   +- * HashAggregate (15)
+                                                                                                      +- AQEShuffleRead (14), coalesced
+                                                                                                         +- ShuffleQueryStage (13), Statistics(sizeInBytes=1344.0 B, rowCount=42)
+                                                                                                            +- Exchange (12)
+                                                                                                               +- * HashAggregate (11)
+                                                                                                                  +- * Filter (10)
+                                                                                                                     +- * ColumnarToRow (9)
+                                                                                                                        +- Scan parquet  (8)
++- == Initial Plan ==
+   Sort (79)
+   +- Exchange (78)
+      +- Filter (77)
+         +- Window (76)
+            +- WindowGroupLimit (75)
+               +- Sort (74)
+                  +- Exchange (73)
+                     +- WindowGroupLimit (72)
+                        +- Sort (71)
+                           +- Filter (70)
+                              +- HashAggregate (69)
+                                 +- Exchange (68)
+                                    +- HashAggregate (67)
+                                       +- Project (66)
+                                          +- BroadcastHashJoin Inner BuildRight (65)
+                                             :- Project (50)
+                                             :  +- Filter (49)
+                                             :     +- Scan parquet  (1)
+                                             +- BroadcastExchange (64)
+                                                +- Project (63)
+                                                   +- Filter (62)
+                                                      +- Generate (61)
+                                                         +- Project (60)
+                                                            +- BroadcastHashJoin Inner BuildRight (59)
+                                                               :- Filter (51)
+                                                               :  +- Scan parquet  (5)
+                                                               +- BroadcastExchange (58)
+                                                                  +- Project (57)
+                                                                     +- Filter (56)
+                                                                        +- HashAggregate (55)
+                                                                           +- Exchange (54)
+                                                                              +- HashAggregate (53)
+                                                                                 +- Filter (52)
+                                                                                    +- Scan parquet  (8)
+
+
+(1) Scan parquet 
+Output [3]: [business_id#16, stars#17, year#23]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PushedFilters: [IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,stars:double>
+
+(2) ColumnarToRow [codegen id : 5]
+Input [3]: [business_id#16, stars#17, year#23]
+
+(3) Filter [codegen id : 5]
+Input [3]: [business_id#16, stars#17, year#23]
+Condition : isnotnull(business_id#16)
+
+(4) Project [codegen id : 5]
+Output [2]: [business_id#16, stars#17]
+Input [3]: [business_id#16, stars#17, year#23]
+
+(5) Scan parquet 
+Output [3]: [business_id#0, state#4, categories#12]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(state), IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,state:string,categories:string>
+
+(6) ColumnarToRow [codegen id : 3]
+Input [3]: [business_id#0, state#4, categories#12]
+
+(7) Filter [codegen id : 3]
+Input [3]: [business_id#0, state#4, categories#12]
+Condition : (isnotnull(state#4) AND isnotnull(business_id#0))
+
+(8) Scan parquet 
+Output [1]: [state#45]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(state)]
+ReadSchema: struct<state:string>
+
+(9) ColumnarToRow [codegen id : 1]
+Input [1]: [state#45]
+
+(10) Filter [codegen id : 1]
+Input [1]: [state#45]
+Condition : isnotnull(state#45)
+
+(11) HashAggregate [codegen id : 1]
+Input [1]: [state#45]
+Keys [1]: [state#45]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#86L]
+Results [2]: [state#45, count#87L]
+
+(12) Exchange
+Input [2]: [state#45, count#87L]
+Arguments: hashpartitioning(state#45, 200), ENSURE_REQUIREMENTS, [plan_id=218]
+
+(13) ShuffleQueryStage
+Output [2]: [state#45, count#87L]
+Arguments: 0
+
+(14) AQEShuffleRead
+Input [2]: [state#45, count#87L]
+Arguments: coalesced
+
+(15) HashAggregate [codegen id : 2]
+Input [2]: [state#45, count#87L]
+Keys [1]: [state#45]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#39L]
+Results [2]: [state#45, count(1)#39L AS count#24L]
+
+(16) Filter [codegen id : 2]
+Input [2]: [state#45, count#24L]
+Condition : (count#24L >= 1000)
+
+(17) Project [codegen id : 2]
+Output [1]: [state#45]
+Input [2]: [state#45, count#24L]
+
+(18) BroadcastExchange
+Input [1]: [state#45]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=416]
+
+(19) BroadcastQueryStage
+Output [1]: [state#45]
+Arguments: 1
+
+(20) BroadcastHashJoin [codegen id : 3]
+Left keys [1]: [state#4]
+Right keys [1]: [state#45]
+Join type: Inner
+Join condition: None
+
+(21) Project [codegen id : 3]
+Output [3]: [state#4, business_id#0, categories#12]
+Input [4]: [business_id#0, state#4, categories#12, state#45]
+
+(22) Generate
+Input [3]: [state#4, business_id#0, categories#12]
+Arguments: explode(array_distinct(transform(split(categories#12, , , -1), lambdafunction(trim(lambda x_1#57, None), lambda x_1#57, false)))), [state#4, business_id#0], false, [category#58]
+
+(23) Filter [codegen id : 4]
+Input [3]: [state#4, business_id#0, category#58]
+Condition : NOT (category#58 = )
+
+(24) Project [codegen id : 4]
+Output [3]: [business_id#0, state#4, category#58]
+Input [3]: [state#4, business_id#0, category#58]
+
+(25) BroadcastExchange
+Input [3]: [business_id#0, state#4, category#58]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=601]
+
+(26) BroadcastQueryStage
+Output [3]: [business_id#0, state#4, category#58]
+Arguments: 2
+
+(27) BroadcastHashJoin [codegen id : 5]
+Left keys [1]: [business_id#16]
+Right keys [1]: [business_id#0]
+Join type: Inner
+Join condition: None
+
+(28) Project [codegen id : 5]
+Output [3]: [stars#17, state#4, category#58]
+Input [5]: [business_id#16, stars#17, business_id#0, state#4, category#58]
+
+(29) HashAggregate [codegen id : 5]
+Input [3]: [stars#17, state#4, category#58]
+Keys [2]: [state#4, category#58]
+Functions [3]: [partial_count(1), partial_avg(stars#17), partial_avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [5]: [count#76L, sum#77, count#78L, sum#79, count#80L]
+Results [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+
+(30) Exchange
+Input [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+Arguments: hashpartitioning(state#4, category#58, 200), ENSURE_REQUIREMENTS, [plan_id=730]
+
+(31) ShuffleQueryStage
+Output [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+Arguments: 3
+
+(32) AQEShuffleRead
+Input [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+Arguments: coalesced
+
+(33) HashAggregate [codegen id : 6]
+Input [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+Keys [2]: [state#4, category#58]
+Functions [3]: [count(1), avg(stars#17), avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [3]: [count(1)#67L, avg(stars#17)#68, avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)#69]
+Results [5]: [state#4, category#58, count(1)#67L AS review_count#60L, avg(stars#17)#68 AS avg_stars#61, (avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)#69 * 100.0) AS pct_5_stars#62]
+
+(34) Filter [codegen id : 6]
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Condition : (review_count#60L >= 500)
+
+(35) Sort [codegen id : 6]
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4 ASC NULLS FIRST, avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], false, 0
+
+(36) WindowGroupLimit
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4], [avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], row_number(), 3, Partial
+
+(37) Exchange
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: hashpartitioning(state#4, 200), ENSURE_REQUIREMENTS, [plan_id=820]
+
+(38) ShuffleQueryStage
+Output [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: 4
+
+(39) AQEShuffleRead
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: coalesced
+
+(40) Sort [codegen id : 7]
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4 ASC NULLS FIRST, avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], false, 0
+
+(41) WindowGroupLimit
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4], [avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], row_number(), 3, Final
+
+(42) Window
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [row_number() windowspecdefinition(state#4, avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rank#70], [state#4], [avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST]
+
+(43) Filter [codegen id : 8]
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Condition : (rank#70 <= 3)
+
+(44) Exchange
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: rangepartitioning(state#4 ASC NULLS FIRST, rank#70 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=877]
+
+(45) ShuffleQueryStage
+Output [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: 5
+
+(46) AQEShuffleRead
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: coalesced
+
+(47) Sort [codegen id : 9]
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: [state#4 ASC NULLS FIRST, rank#70 ASC NULLS FIRST], true, 0
+
+(48) ResultQueryStage
+Output [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: 6
+
+(49) Filter
+Input [3]: [business_id#16, stars#17, year#23]
+Condition : isnotnull(business_id#16)
+
+(50) Project
+Output [2]: [business_id#16, stars#17]
+Input [3]: [business_id#16, stars#17, year#23]
+
+(51) Filter
+Input [3]: [business_id#0, state#4, categories#12]
+Condition : (isnotnull(state#4) AND isnotnull(business_id#0))
+
+(52) Filter
+Input [1]: [state#45]
+Condition : isnotnull(state#45)
+
+(53) HashAggregate
+Input [1]: [state#45]
+Keys [1]: [state#45]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#86L]
+Results [2]: [state#45, count#87L]
+
+(54) Exchange
+Input [2]: [state#45, count#87L]
+Arguments: hashpartitioning(state#45, 200), ENSURE_REQUIREMENTS, [plan_id=116]
+
+(55) HashAggregate
+Input [2]: [state#45, count#87L]
+Keys [1]: [state#45]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#39L]
+Results [2]: [state#45, count(1)#39L AS count#24L]
+
+(56) Filter
+Input [2]: [state#45, count#24L]
+Condition : (count#24L >= 1000)
+
+(57) Project
+Output [1]: [state#45]
+Input [2]: [state#45, count#24L]
+
+(58) BroadcastExchange
+Input [1]: [state#45]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=121]
+
+(59) BroadcastHashJoin
+Left keys [1]: [state#4]
+Right keys [1]: [state#45]
+Join type: Inner
+Join condition: None
+
+(60) Project
+Output [3]: [state#4, business_id#0, categories#12]
+Input [4]: [business_id#0, state#4, categories#12, state#45]
+
+(61) Generate
+Input [3]: [state#4, business_id#0, categories#12]
+Arguments: explode(array_distinct(transform(split(categories#12, , , -1), lambdafunction(trim(lambda x_1#57, None), lambda x_1#57, false)))), [state#4, business_id#0], false, [category#58]
+
+(62) Filter
+Input [3]: [state#4, business_id#0, category#58]
+Condition : NOT (category#58 = )
+
+(63) Project
+Output [3]: [business_id#0, state#4, category#58]
+Input [3]: [state#4, business_id#0, category#58]
+
+(64) BroadcastExchange
+Input [3]: [business_id#0, state#4, category#58]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=128]
+
+(65) BroadcastHashJoin
+Left keys [1]: [business_id#16]
+Right keys [1]: [business_id#0]
+Join type: Inner
+Join condition: None
+
+(66) Project
+Output [3]: [stars#17, state#4, category#58]
+Input [5]: [business_id#16, stars#17, business_id#0, state#4, category#58]
+
+(67) HashAggregate
+Input [3]: [stars#17, state#4, category#58]
+Keys [2]: [state#4, category#58]
+Functions [3]: [partial_count(1), partial_avg(stars#17), partial_avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [5]: [count#76L, sum#77, count#78L, sum#79, count#80L]
+Results [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+
+(68) Exchange
+Input [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+Arguments: hashpartitioning(state#4, category#58, 200), ENSURE_REQUIREMENTS, [plan_id=133]
+
+(69) HashAggregate
+Input [7]: [state#4, category#58, count#81L, sum#82, count#83L, sum#84, count#85L]
+Keys [2]: [state#4, category#58]
+Functions [3]: [count(1), avg(stars#17), avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)]
+Aggregate Attributes [3]: [count(1)#67L, avg(stars#17)#68, avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)#69]
+Results [5]: [state#4, category#58, count(1)#67L AS review_count#60L, avg(stars#17)#68 AS avg_stars#61, (avg(CASE WHEN (stars#17 = 5.0) THEN 1.0 ELSE 0.0 END)#69 * 100.0) AS pct_5_stars#62]
+
+(70) Filter
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Condition : (review_count#60L >= 500)
+
+(71) Sort
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4 ASC NULLS FIRST, avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], false, 0
+
+(72) WindowGroupLimit
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4], [avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], row_number(), 3, Partial
+
+(73) Exchange
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: hashpartitioning(state#4, 200), ENSURE_REQUIREMENTS, [plan_id=140]
+
+(74) Sort
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4 ASC NULLS FIRST, avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], false, 0
+
+(75) WindowGroupLimit
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [state#4], [avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST], row_number(), 3, Final
+
+(76) Window
+Input [5]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62]
+Arguments: [row_number() windowspecdefinition(state#4, avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rank#70], [state#4], [avg_stars#61 DESC NULLS LAST, review_count#60L DESC NULLS LAST, category#58 ASC NULLS FIRST]
+
+(77) Filter
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Condition : (rank#70 <= 3)
+
+(78) Exchange
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: rangepartitioning(state#4 ASC NULLS FIRST, rank#70 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=146]
+
+(79) Sort
+Input [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: [state#4 ASC NULLS FIRST, rank#70 ASC NULLS FIRST], true, 0
+
+(80) AdaptiveSparkPlan
+Output [6]: [state#4, category#58, review_count#60L, avg_stars#61, pct_5_stars#62, rank#70]
+Arguments: isFinalPlan=true
+
+
+
+=== Q2 RESULT ===
+Q2 df_2: 19.967s, 42 rows

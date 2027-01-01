@@ -1,0 +1,10 @@
+TakeOrderedAndProject(limit=10, orderBy=[similarity#5 DESC NULLS LAST,neighbor#4 DESC NULLS LAST], output=[kind#2,word#0,neighbor#4,similarity#5,business_count#6L])
++- *(3) Project [word AS kind#2, word#0, word#7 AS neighbor#4, static_invoke(VectorFunctionImplUtils.vectorCosineSimilarity(vec#1, vec#8, vector_cosine_similarity)) AS similarity#5, null AS business_count#6L]
+   +- CartesianProduct NOT (word#0 = word#7)
+      :- *(1) Filter (isnotnull(word#0) AND (word#0 = pizza))
+      :  +- *(1) ColumnarToRow
+      :     +- FileScan parquet [word#0,vec#1] Batched: true, DataFilters: [isnotnull(word#0), (word#0 = pizza)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [IsNotNull(word), EqualTo(word,pizza)], ReadSchema: struct<word:string,vec:array<float>>
+      +- *(2) Filter isnotnull(word#7)
+         +- *(2) ColumnarToRow
+            +- FileScan parquet [word#7,vec#8] Batched: true, DataFilters: [isnotnull(word#7)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/glove], PartitionFilters: [], PushedFilters: [IsNotNull(word)], ReadSchema: struct<word:string,vec:array<float>>
+

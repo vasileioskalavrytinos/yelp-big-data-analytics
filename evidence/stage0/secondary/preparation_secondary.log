@@ -1,0 +1,66 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 19:11:03 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/31 19:11:03 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 19:11:05 INFO SparkContext: Running Spark version 4.2.1
+26/12/31 19:11:05 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/31 19:11:05 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+26/12/31 19:11:05 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 19:11:05 INFO ResourceUtils: ==============================================================
+26/12/31 19:11:05 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/31 19:11:05 INFO ResourceUtils: ==============================================================
+26/12/31 19:11:05 INFO SparkContext: Submitted application: Stage0-GloVe-ACS
+26/12/31 19:11:05 INFO SecurityManager: Changing view acls to: user
+26/12/31 19:11:05 INFO SecurityManager: Changing modify acls to: user
+26/12/31 19:11:05 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 19:11:05 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 19:11:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 19:11:06 INFO Utils: Successfully started service 'sparkDriver' on port 38211.
+26/12/31 19:11:06 INFO SparkEnv: Registering MapOutputTracker
+26/12/31 19:11:06 INFO SparkEnv: Registering BlockManagerMaster
+26/12/31 19:11:06 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/31 19:11:06 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/31 19:11:06 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/31 19:11:06 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-2b819637-b7c5-454a-8927-22813059ba49
+26/12/31 19:11:06 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/31 19:11:06 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/31 19:11:06 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/31 19:11:06 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/31 19:11:06 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/31 19:11:06 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/31 19:11:06 INFO SecurityManager: Changing view acls to: user
+26/12/31 19:11:06 INFO SecurityManager: Changing modify acls to: user
+26/12/31 19:11:06 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 19:11:06 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 19:11:06 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 19:11:06 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/31 19:11:06 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 28 ms (0 ms spent in bootstraps)
+26/12/31 19:11:07 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261231191107-0011
+26/12/31 19:11:07 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231191107-0011/0 on worker-20261231163756-10.255.255.254-43335 (10.255.255.254:43335) with 2 core(s)
+26/12/31 19:11:07 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33657.
+26/12/31 19:11:07 INFO NettyBlockTransferService: Server created on 10.255.255.254:33657
+26/12/31 19:11:07 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231191107-0011/0 on hostPort 10.255.255.254:43335 with 2 core(s), 2.0 GiB RAM
+26/12/31 19:11:07 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/31 19:11:07 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 33657, None)
+26/12/31 19:11:07 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:33657 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 33657, None)
+26/12/31 19:11:07 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 33657, None)
+26/12/31 19:11:07 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 33657, None)
+26/12/31 19:11:07 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231191107-0011/0 is now RUNNING
+26/12/31 19:11:07 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20261231191107-0011/events_1_app-20261231191107-0011.zstd
+26/12/31 19:11:07 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/31 19:11:10 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:44264) with ID 0, ResourceProfileId 0
+26/12/31 19:11:10 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:39999 with 1048.8 MiB RAM, BlockManagerId(0, 10.255.255.254, 39999, None)
+GLOVE_VALIDATION {"rows": 400001, "distinct_words": 400001, "invalid_vectors": 0}
+root
+ |-- word: string (nullable = true)
+ |-- vec: array (nullable = true)
+ |    |-- element: float (containsNull = true)
+
+ACS_VALIDATION {"rows": 33774, "distinct_zcta": 33774, "malformed_zcta": 0, "negative_estimates": 3153, "population_zero": 587, "income_250001": 70, "null_estimates": 0}
+root
+ |-- zcta: string (nullable = true)
+ |-- median_household_income: long (nullable = true)
+ |-- population: long (nullable = true)
+
+GloVe and ACS conversion COMPLETE.

@@ -1,0 +1,116 @@
+{
+  "method": "json_explicit",
+  "repeat": 3,
+  "application_id": "app-20261231180340-0010",
+  "read_and_plan_s": 1.888701893999496,
+  "collect_s": 13.27935526500005,
+  "total_s": 15.168057158999545,
+  "stage_tasks": {
+    "0": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 40
+    },
+    "1": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 40
+    },
+    "2": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 1
+    },
+    "3": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 40
+    },
+    "4": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 1
+    },
+    "5": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 40
+    },
+    "6": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 1
+    },
+    "7": {
+      "name": "collect at /home/user/stage0_yelp/benchmark_yelp.py:37",
+      "num_tasks": 1
+    }
+  },
+  "rows": [
+    {
+      "year": 2005,
+      "avg_stars": 3.9004683840749412
+    },
+    {
+      "year": 2006,
+      "avg_stars": 3.995068777575915
+    },
+    {
+      "year": 2007,
+      "avg_stars": 3.864414502375838
+    },
+    {
+      "year": 2008,
+      "avg_stars": 3.7988636834902336
+    },
+    {
+      "year": 2009,
+      "avg_stars": 3.71945366797962
+    },
+    {
+      "year": 2010,
+      "avg_stars": 3.7214745971844403
+    },
+    {
+      "year": 2011,
+      "avg_stars": 3.7046310216495604
+    },
+    {
+      "year": 2012,
+      "avg_stars": 3.678842865617476
+    },
+    {
+      "year": 2013,
+      "avg_stars": 3.6836437036072405
+    },
+    {
+      "year": 2014,
+      "avg_stars": 3.7229639557704273
+    },
+    {
+      "year": 2015,
+      "avg_stars": 3.741978312500454
+    },
+    {
+      "year": 2016,
+      "avg_stars": 3.765536671050308
+    },
+    {
+      "year": 2017,
+      "avg_stars": 3.778583692661893
+    },
+    {
+      "year": 2018,
+      "avg_stars": 3.7810841584267654
+    },
+    {
+      "year": 2019,
+      "avg_stars": 3.7665769483425255
+    },
+    {
+      "year": 2020,
+      "avg_stars": 3.7826409187874286
+    },
+    {
+      "year": 2021,
+      "avg_stars": 3.7047343126454853
+    },
+    {
+      "year": 2022,
+      "avg_stars": 3.7045002368545714
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "api": "df",
+  "strategy": "shuffle_hash",
+  "aqe": "on",
+  "successful_runs": 3,
+  "run1_s": 33.86383274200034,
+  "run2_s": 33.03951003300017,
+  "run3_s": 32.61686042300016,
+  "median_s": 33.03951003300017,
+  "min_s": 32.61686042300016,
+  "max_s": 33.86383274200034,
+  "user_join": "ShuffledHashJoin",
+  "anti_join": "",
+  "eligible_for_selection": true,
+  "errors": ""
+}

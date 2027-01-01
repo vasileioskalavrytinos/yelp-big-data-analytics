@@ -1,0 +1,972 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+27/01/01 00:55:59 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+27/01/01 00:55:59 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+27/01/01 00:56:00 INFO SparkContext: Running Spark version 4.2.1
+27/01/01 00:56:00 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+27/01/01 00:56:00 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+27/01/01 00:56:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+27/01/01 00:56:01 INFO ResourceUtils: ==============================================================
+27/01/01 00:56:01 INFO ResourceUtils: No custom resources configured for spark.driver.
+27/01/01 00:56:01 INFO ResourceUtils: ==============================================================
+27/01/01 00:56:01 INFO SparkContext: Submitted application: Q5-e2_2
+27/01/01 00:56:01 INFO SecurityManager: Changing view acls to: user
+27/01/01 00:56:01 INFO SecurityManager: Changing modify acls to: user
+27/01/01 00:56:01 INFO SecurityManager: Changing view acls groups to: user
+27/01/01 00:56:01 INFO SecurityManager: Changing modify acls groups to: user
+27/01/01 00:56:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+27/01/01 00:56:01 INFO Utils: Successfully started service 'sparkDriver' on port 42521.
+27/01/01 00:56:01 INFO SparkEnv: Registering MapOutputTracker
+27/01/01 00:56:01 INFO SparkEnv: Registering BlockManagerMaster
+27/01/01 00:56:01 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+27/01/01 00:56:01 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+27/01/01 00:56:01 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+27/01/01 00:56:01 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-82e92987-69d2-4e0f-9dba-d8121ed1fbf8
+27/01/01 00:56:01 INFO SparkEnv: Registering OutputCommitCoordinator
+27/01/01 00:56:01 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+27/01/01 00:56:01 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+27/01/01 00:56:01 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 4096, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+27/01/01 00:56:01 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+27/01/01 00:56:01 INFO ResourceProfileManager: Added ResourceProfile id: 0
+27/01/01 00:56:01 INFO SecurityManager: Changing view acls to: user
+27/01/01 00:56:01 INFO SecurityManager: Changing modify acls to: user
+27/01/01 00:56:01 INFO SecurityManager: Changing view acls groups to: user
+27/01/01 00:56:01 INFO SecurityManager: Changing modify acls groups to: user
+27/01/01 00:56:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+27/01/01 00:56:01 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+27/01/01 00:56:01 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 18 ms (0 ms spent in bootstraps)
+27/01/01 00:56:01 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20270101005601-0056
+27/01/01 00:56:01 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20270101005601-0056/0 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 2 core(s)
+27/01/01 00:56:01 INFO StandaloneSchedulerBackend: Granted executor ID app-20270101005601-0056/0 on hostPort 10.255.255.254:40395 with 2 core(s), 4.0 GiB RAM
+27/01/01 00:56:01 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20270101005601-0056/1 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 2 core(s)
+27/01/01 00:56:01 INFO StandaloneSchedulerBackend: Granted executor ID app-20270101005601-0056/1 on hostPort 10.255.255.254:40395 with 2 core(s), 4.0 GiB RAM
+27/01/01 00:56:01 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43315.
+27/01/01 00:56:01 INFO NettyBlockTransferService: Server created on 10.255.255.254:43315
+27/01/01 00:56:01 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+27/01/01 00:56:01 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20270101005601-0056/0 is now RUNNING
+27/01/01 00:56:01 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20270101005601-0056/1 is now RUNNING
+27/01/01 00:56:01 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 43315, None)
+27/01/01 00:56:01 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:43315 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 43315, None)
+27/01/01 00:56:02 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 43315, None)
+27/01/01 00:56:02 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 43315, None)
+27/01/01 00:56:02 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20270101005601-0056/events_1_app-20270101005601-0056.zstd
+27/01/01 00:56:05 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:37016) with ID 1, ResourceProfileId 0
+27/01/01 00:56:05 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:37018) with ID 0, ResourceProfileId 0
+27/01/01 00:56:05 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+27/01/01 00:56:05 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:36649 with 2.2 GiB RAM, BlockManagerId(1, 10.255.255.254, 36649, None)
+27/01/01 00:56:05 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:44963 with 2.2 GiB RAM, BlockManagerId(0, 10.255.255.254, 44963, None)
+27/01/01 00:56:13 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:13 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:13 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:13 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:13 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+=== INITIAL FORMATTED PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (47)
++- Sort (46)
+   +- HashAggregate (45)
+      +- HashAggregate (44)
+         +- Project (43)
+            +- Generate (42)
+               +- Window (41)
+                  +- Sort (40)
+                     +- Window (39)
+                        +- Sort (38)
+                           +- Exchange (37)
+                              +- Project (36)
+                                 +- SortMergeJoin LeftOuter (35)
+                                    :- Sort (21)
+                                    :  +- Exchange (20)
+                                    :     +- BroadcastHashJoin Inner BuildLeft (19)
+                                    :        :- BroadcastExchange (16)
+                                    :        :  +- Filter (15)
+                                    :        :     +- HashAggregate (14)
+                                    :        :        +- Exchange (13)
+                                    :        :           +- HashAggregate (12)
+                                    :        :              +- HashAggregate (11)
+                                    :        :                 +- Exchange (10)
+                                    :        :                    +- HashAggregate (9)
+                                    :        :                       +- Project (8)
+                                    :        :                          +- Project (7)
+                                    :        :                             +- Project (6)
+                                    :        :                                +- Project (5)
+                                    :        :                                   +- Generate (4)
+                                    :        :                                      +- Project (3)
+                                    :        :                                         +- Filter (2)
+                                    :        :                                            +- Scan parquet  (1)
+                                    :        +- Filter (18)
+                                    :           +- Scan parquet  (17)
+                                    +- Sort (34)
+                                       +- HashAggregate (33)
+                                          +- Exchange (32)
+                                             +- HashAggregate (31)
+                                                +- Project (30)
+                                                   +- BroadcastHashJoin Inner BuildRight (29)
+                                                      :- Project (24)
+                                                      :  +- Filter (23)
+                                                      :     +- Scan parquet  (22)
+                                                      +- BroadcastExchange (28)
+                                                         +- Project (27)
+                                                            +- Filter (26)
+                                                               +- Scan parquet  (25)
+
+
+(1) Scan parquet 
+Output [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(is_open), IsNotNull(postal_code), EqualTo(is_open,1)]
+ReadSchema: struct<business_id:string,postal_code:string,is_open:bigint,attributes:struct<0:variant>,categories:string,hours:struct<0:variant>>
+
+(2) Filter
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+Condition : ((((isnotnull(is_open#1385L) AND isnotnull(postal_code#1380)) AND (is_open#1385L = 1)) AND array_contains(transform(split(categories#1387, ,, -1), lambdafunction(trim(lambda x#27, None), lambda x#27, false)), Restaurants)) AND RLIKE(postal_code#1380, ^[0-9]{5}$))
+
+(3) Project
+Output [4]: [business_id#1375, postal_code#1380, attributes#1787.0 AS attributes#1386, hours#1788.0 AS hours#1388]
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+
+(4) Generate
+Input [4]: [business_id#1375, postal_code#1380, attributes#1386, hours#1388]
+Arguments: variant_explode(hours#1388), [business_id#1375, postal_code#1380, attributes#1386], true, [pos#1389, key#1390, value#1391]
+
+(5) Project
+Output [5]: [business_id#1375, postal_code#1380, try_cast(try_variant_get(attributes#1386, $.RestaurantsPriceRange2, StringType, false, Some(UTC)) as int) AS price_raw#1392, key#1390 AS day#1393, try_variant_get(value#1391, $, StringType, false, Some(UTC)) AS interval_text#1394]
+Input [6]: [business_id#1375, postal_code#1380, attributes#1386, pos#1389, key#1390, value#1391]
+
+(6) Project
+Output [9]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394, try_cast(split(split(interval_text#1394, -, -1)[0], :, -1)[0] as int) AS open_h#1404, try_cast(split(split(interval_text#1394, -, -1)[0], :, -1)[1] as int) AS open_m#1405, try_cast(split(split(interval_text#1394, -, -1)[1], :, -1)[0] as int) AS close_h#1406, try_cast(split(split(interval_text#1394, -, -1)[1], :, -1)[1] as int) AS close_m#1407]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394]
+
+(7) Project
+Output [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, CASE WHEN (((day#1393 IN (Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday) AND RLIKE(interval_text#1394, ^[0-9]{1,2}:[0-9]{1,2}-[0-9]{1,2}:[0-9]{1,2}$)) AND ((open_h#1404 >= 0) AND (open_h#1404 <= 23))) AND ((((close_h#1406 >= 0) AND (close_h#1406 <= 23)) AND ((open_m#1405 >= 0) AND (open_m#1405 <= 59))) AND ((close_m#1407 >= 0) AND (close_m#1407 <= 59)))) THEN (((close_h#1406 * 60) + close_m#1407) - ((open_h#1404 * 60) + open_m#1405)) END AS raw_minutes#1418]
+Input [9]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394, open_h#1404, open_m#1405, close_h#1406, close_m#1407]
+
+(8) Project
+Output [5]: [business_id#1375, postal_code#1380, price_raw#1392, raw_minutes#1418, (isnotnull(day#1393) AND isnull(raw_minutes#1418)) AS _common_expr_6#1419]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, raw_minutes#1418]
+
+(9) HashAggregate
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, raw_minutes#1418, _common_expr_6#1419]
+Keys [2]: [business_id#1375, postal_code#1380]
+Functions [4]: [partial_max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END), partial_count(raw_minutes#1418), partial_count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419), partial_sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)]
+Aggregate Attributes [4]: [max#1959, count#1960L, count#1961L, sum#1962L]
+Results [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+
+(10) Exchange
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Arguments: hashpartitioning(business_id#1375, postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=146]
+
+(11) HashAggregate
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Keys [2]: [business_id#1375, postal_code#1380]
+Functions [4]: [max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END), count(raw_minutes#1418), count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419), sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)]
+Aggregate Attributes [4]: [max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END)#128, count(raw_minutes#1418)#129L, count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419)#130L, sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)#131L]
+Results [3]: [postal_code#1380, max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END)#128 AS price#1428, CASE WHEN ((count(raw_minutes#1418)#129L > 0) AND (count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419)#130L = 0)) THEN (cast(sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)#131L as double) / 60.0) END AS weekly_hours#1429]
+
+(12) HashAggregate
+Input [3]: [postal_code#1380, price#1428, weekly_hours#1429]
+Keys [1]: [postal_code#1380]
+Functions [5]: [partial_count(1), partial_avg(price#1428), partial_avg(weekly_hours#1429), partial_count(price#1428), partial_count(weekly_hours#1429)]
+Aggregate Attributes [7]: [count#1945L, sum#1946, count#1947L, sum#1948, count#1949L, count#1950L, count#1951L]
+Results [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+
+(13) Exchange
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Arguments: hashpartitioning(postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=150]
+
+(14) HashAggregate
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Keys [1]: [postal_code#1380]
+Functions [5]: [count(1), avg(price#1428), avg(weekly_hours#1429), count(price#1428), count(weekly_hours#1429)]
+Aggregate Attributes [5]: [count(1)#99L, avg(price#1428)#136, avg(weekly_hours#1429)#137, count(price#1428)#138L, count(weekly_hours#1429)#139L]
+Results [6]: [postal_code#1380, count(1)#99L AS restaurant_count#1430L, avg(price#1428)#136 AS avg_price#1431, avg(weekly_hours#1429)#137 AS avg_weekly_hours#1432, count(price#1428)#138L AS restaurants_with_price#1433L, count(weekly_hours#1429)#139L AS restaurants_with_hours#1434L]
+
+(15) Filter
+Input [6]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L]
+Condition : (restaurant_count#1430L >= 20)
+
+(16) BroadcastExchange
+Input [6]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=154]
+
+(17) Scan parquet 
+Output [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/acs]
+PushedFilters: [IsNotNull(median_household_income), IsNotNull(population), GreaterThanOrEqual(median_household_income,0), GreaterThan(population,0), IsNotNull(zcta)]
+ReadSchema: struct<zcta:string,median_household_income:bigint,population:bigint>
+
+(18) Filter
+Input [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Condition : (((((isnotnull(median_household_income#1442L) AND isnotnull(population#1443L)) AND (median_household_income#1442L >= 0)) AND (population#1443L > 0)) AND RLIKE(zcta#1441, ^[0-9]{5}$)) AND isnotnull(zcta#1441))
+
+(19) BroadcastHashJoin
+Left keys [1]: [postal_code#1380]
+Right keys [1]: [zcta#1441]
+Join type: Inner
+Join condition: None
+
+(20) Exchange
+Input [9]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L]
+Arguments: hashpartitioning(postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=165]
+
+(21) Sort
+Input [9]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L]
+Arguments: [postal_code#1380 ASC NULLS FIRST], false, 0
+
+(22) Scan parquet 
+Output [3]: [business_id#1446, stars#1447, year#1453]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PartitionFilters: [isnotnull(year#1453), (year#1453 >= 2017), (year#1453 <= 2019)]
+PushedFilters: [IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,stars:double>
+
+(23) Filter
+Input [3]: [business_id#1446, stars#1447, year#1453]
+Condition : isnotnull(business_id#1446)
+
+(24) Project
+Output [2]: [business_id#1446, stars#1447]
+Input [3]: [business_id#1446, stars#1447, year#1453]
+
+(25) Scan parquet 
+Output [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(is_open), EqualTo(is_open,1), IsNotNull(business_id), IsNotNull(postal_code)]
+ReadSchema: struct<business_id:string,postal_code:string,is_open:bigint,categories:string>
+
+(26) Filter
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+Condition : (((((isnotnull(is_open#1464L) AND (is_open#1464L = 1)) AND array_contains(transform(split(categories#1466, ,, -1), lambdafunction(trim(lambda x#27, None), lambda x#27, false)), Restaurants)) AND isnotnull(business_id#1454)) AND RLIKE(postal_code#1459, ^[0-9]{5}$)) AND isnotnull(postal_code#1459))
+
+(27) Project
+Output [2]: [business_id#1454, postal_code#1459]
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+
+(28) BroadcastExchange
+Input [2]: [business_id#1454, postal_code#1459]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=156]
+
+(29) BroadcastHashJoin
+Left keys [1]: [business_id#1446]
+Right keys [1]: [business_id#1454]
+Join type: Inner
+Join condition: None
+
+(30) Project
+Output [2]: [stars#1447, postal_code#1459]
+Input [4]: [business_id#1446, stars#1447, business_id#1454, postal_code#1459]
+
+(31) HashAggregate
+Input [2]: [stars#1447, postal_code#1459]
+Keys [1]: [postal_code#1459]
+Functions [2]: [partial_count(1), partial_avg(stars#1447)]
+Aggregate Attributes [3]: [count#1967L, sum#1968, count#1969L]
+Results [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+
+(32) Exchange
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Arguments: hashpartitioning(postal_code#1459, 200), ENSURE_REQUIREMENTS, [plan_id=161]
+
+(33) HashAggregate
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Keys [1]: [postal_code#1459]
+Functions [2]: [count(1), avg(stars#1447)]
+Aggregate Attributes [2]: [count(1)#101L, avg(stars#1447)#108]
+Results [3]: [postal_code#1459, count(1)#101L AS review_count_2017_2019#1468L, avg(stars#1447)#108 AS avg_review_stars#1469]
+
+(34) Sort
+Input [3]: [postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+Arguments: [postal_code#1459 ASC NULLS FIRST], false, 0
+
+(35) SortMergeJoin
+Left keys [1]: [postal_code#1380]
+Right keys [1]: [postal_code#1459]
+Join type: LeftOuter
+Join condition: None
+
+(36) Project
+Output [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, ((1000.0 * cast(restaurant_count#1430L as double)) / cast(population#1443L as double)) AS density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, coalesce(review_count_2017_2019#1468L, 0) AS review_count_2017_2019#1482L]
+Input [12]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L, postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+
+(37) Exchange
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: SinglePartition, ENSURE_REQUIREMENTS, [plan_id=171]
+
+(38) Sort
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: [median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST], false, 0
+
+(39) Window
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: [row_number() windowspecdefinition(median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS high_rank#1483], [median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST]
+
+(40) Sort
+Input [12]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483]
+Arguments: [median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST], false, 0
+
+(41) Window
+Input [12]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483]
+Arguments: [row_number() windowspecdefinition(median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS low_rank#1484], [median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST]
+
+(42) Generate
+Input [13]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484]
+Arguments: explode(filter(array(zip, all, CASE WHEN (high_rank#1483 <= 10) THEN high END, CASE WHEN (low_rank#1484 <= 10) THEN low END), lambdafunction(isnotnull(lambda x#170), lambda x#170, false))), [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484], false, [cohort#1498]
+
+(43) Project
+Output [14]: [median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498, CASE WHEN (cohort#1498 = zip) THEN zcta#1441 END AS _groupingexpression#997]
+Input [14]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498]
+
+(44) HashAggregate
+Input [14]: [median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498, _groupingexpression#997]
+Keys [2]: [cohort#1498, _groupingexpression#997]
+Functions [29]: [partial_count(1), partial_first(median_household_income#1442L, false), partial_first(population#1443L, false), partial_first(restaurant_count#1430L, false), partial_first(density_per_1000#1476, false), partial_first(avg_price#1431, false), partial_first(avg_weekly_hours#1432, false), partial_first(avg_review_stars#1469, false), partial_first(restaurants_with_price#1433L, false), partial_first(restaurants_with_hours#1434L, false), partial_first(review_count_2017_2019#1482L, false), partial_first(high_rank#1483, false), partial_first(low_rank#1484, false), partial_covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476), partial_stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(density_per_1000#1476), partial_count(density_per_1000#1476), partial_covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431), partial_stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_price#1431), partial_count(avg_price#1431), partial_covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432), partial_stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_weekly_hours#1432), partial_count(avg_weekly_hours#1432), partial_covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469), partial_stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_review_stars#1469), partial_count(avg_review_stars#1469)]
+Aggregate Attributes [69]: [count#1887L, first#1888L, valueSet#1889, first#1890L, valueSet#1891, first#1892L, valueSet#1893, first#1894, valueSet#1895, first#1896, valueSet#1897, first#1898, valueSet#1899, first#1900, valueSet#1901, first#1902L, valueSet#1903, first#1904L, valueSet#1905, first#1906L, valueSet#1907, first#1908, valueSet#1909, first#1910, valueSet#1911, n#1723, xAvg#1724, yAvg#1725, ck#1726, n#1731, avg#1732, m2#1733, n#1579, avg#1580, m2#1581, count#1912L, n#1739, xAvg#1740, yAvg#1741, ck#1742, n#1747, avg#1748, m2#1749, n#1603, avg#1604, m2#1605, count#1913L, n#1755, xAvg#1756, yAvg#1757, ck#1758, n#1763, avg#1764, m2#1765, n#1627, avg#1628, m2#1629, count#1914L, n#1771, xAvg#1772, yAvg#1773, ck#1774, n#1779, avg#1780, m2#1781, n#1651, avg#1652, m2#1653, count#1915L]
+Results [71]: [cohort#1498, _groupingexpression#997, count#1916L, first#1917L, valueSet#1918, first#1919L, valueSet#1920, first#1921L, valueSet#1922, first#1923, valueSet#1924, first#1925, valueSet#1926, first#1927, valueSet#1928, first#1929, valueSet#1930, first#1931L, valueSet#1932, first#1933L, valueSet#1934, first#1935L, valueSet#1936, first#1937, valueSet#1938, first#1939, valueSet#1940, n#1727, xAvg#1728, yAvg#1729, ck#1730, n#1736, avg#1737, m2#1738, n#1584, avg#1585, m2#1586, count#1941L, n#1743, xAvg#1744, yAvg#1745, ck#1746, n#1752, avg#1753, m2#1754, n#1608, avg#1609, m2#1610, count#1942L, n#1759, xAvg#1760, yAvg#1761, ck#1762, n#1768, avg#1769, m2#1770, n#1632, avg#1633, m2#1634, count#1943L, n#1775, xAvg#1776, yAvg#1777, ck#1778, n#1784, avg#1785, m2#1786, n#1656, avg#1657, m2#1658, count#1944L]
+
+(45) HashAggregate
+Input [71]: [cohort#1498, _groupingexpression#997, count#1916L, first#1917L, valueSet#1918, first#1919L, valueSet#1920, first#1921L, valueSet#1922, first#1923, valueSet#1924, first#1925, valueSet#1926, first#1927, valueSet#1928, first#1929, valueSet#1930, first#1931L, valueSet#1932, first#1933L, valueSet#1934, first#1935L, valueSet#1936, first#1937, valueSet#1938, first#1939, valueSet#1940, n#1727, xAvg#1728, yAvg#1729, ck#1730, n#1736, avg#1737, m2#1738, n#1584, avg#1585, m2#1586, count#1941L, n#1743, xAvg#1744, yAvg#1745, ck#1746, n#1752, avg#1753, m2#1754, n#1608, avg#1609, m2#1610, count#1942L, n#1759, xAvg#1760, yAvg#1761, ck#1762, n#1768, avg#1769, m2#1770, n#1632, avg#1633, m2#1634, count#1943L, n#1775, xAvg#1776, yAvg#1777, ck#1778, n#1784, avg#1785, m2#1786, n#1656, avg#1657, m2#1658, count#1944L]
+Keys [2]: [cohort#1498, _groupingexpression#997]
+Functions [29]: [count(1), first(median_household_income#1442L, false), first(population#1443L, false), first(restaurant_count#1430L, false), first(density_per_1000#1476, false), first(avg_price#1431, false), first(avg_weekly_hours#1432, false), first(avg_review_stars#1469, false), first(restaurants_with_price#1433L, false), first(restaurants_with_hours#1434L, false), first(review_count_2017_2019#1482L, false), first(high_rank#1483, false), first(low_rank#1484, false), covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476), stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END), stddev_pop(density_per_1000#1476), count(density_per_1000#1476), covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431), stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_price#1431), count(avg_price#1431), covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432), stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_weekly_hours#1432), count(avg_weekly_hours#1432), covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469), stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_review_stars#1469), count(avg_review_stars#1469)]
+Aggregate Attributes [29]: [count(1)#104L, first(median_household_income#1442L)()#30L, first(population#1443L)()#32L, first(restaurant_count#1430L)()#34L, first(density_per_1000#1476)()#36, first(avg_price#1431)()#38, first(avg_weekly_hours#1432)()#40, first(avg_review_stars#1469)()#42, first(restaurants_with_price#1433L)()#44L, first(restaurants_with_hours#1434L)()#46L, first(review_count_2017_2019#1482L)()#48L, first(high_rank#1483)()#50, first(low_rank#1484)()#52, covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476)#194, stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END)#203, stddev_pop(density_per_1000#1476)#212, count(density_per_1000#1476)#213L, covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431)#222, stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END)#231, stddev_pop(avg_price#1431)#240, count(avg_price#1431)#241L, covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432)#250, stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END)#259, stddev_pop(avg_weekly_hours#1432)#268, count(avg_weekly_hours#1432)#269L, covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469)#278, stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END)#287, stddev_pop(avg_review_stars#1469)#296, count(avg_review_stars#1469)#297L]
+Results [23]: [cohort#1498, _groupingexpression#997 AS zip_key#28, count(1)#104L AS n_zip#29L, first(median_household_income#1442L)()#30L AS median_household_income#31L, first(population#1443L)()#32L AS population#33L, first(restaurant_count#1430L)()#34L AS restaurant_count#35L, first(density_per_1000#1476)()#36 AS density_per_1000#37, first(avg_price#1431)()#38 AS avg_price#39, first(avg_weekly_hours#1432)()#40 AS avg_weekly_hours#41, first(avg_review_stars#1469)()#42 AS avg_review_stars#43, first(restaurants_with_price#1433L)()#44L AS restaurants_with_price#45L, first(restaurants_with_hours#1434L)()#46L AS restaurants_with_hours#47L, first(review_count_2017_2019#1482L)()#48L AS review_count_2017_2019#49L, first(high_rank#1483)()#50 AS high_rank#51, first(low_rank#1484)()#52 AS low_rank#53, (covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476)#194 / (stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END)#203 * stddev_pop(density_per_1000#1476)#212)) AS corr_density_per_1000#54, count(density_per_1000#1476)#213L AS n_density_per_1000#55L, (covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431)#222 / (stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END)#231 * stddev_pop(avg_price#1431)#240)) AS corr_avg_price#56, count(avg_price#1431)#241L AS n_avg_price#57L, (covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432)#250 / (stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END)#259 * stddev_pop(avg_weekly_hours#1432)#268)) AS corr_avg_weekly_hours#58, count(avg_weekly_hours#1432)#269L AS n_avg_weekly_hours#59L, (covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469)#278 / (stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END)#287 * stddev_pop(avg_review_stars#1469)#296)) AS corr_avg_review_stars#60, count(avg_review_stars#1469)#297L AS n_avg_review_stars#61L]
+
+(46) Sort
+Input [23]: [cohort#1498, zip_key#28, n_zip#29L, median_household_income#31L, population#33L, restaurant_count#35L, density_per_1000#37, avg_price#39, avg_weekly_hours#41, avg_review_stars#43, restaurants_with_price#45L, restaurants_with_hours#47L, review_count_2017_2019#49L, high_rank#51, low_rank#53, corr_density_per_1000#54, n_density_per_1000#55L, corr_avg_price#56, n_avg_price#57L, corr_avg_weekly_hours#58, n_avg_weekly_hours#59L, corr_avg_review_stars#60, n_avg_review_stars#61L]
+Arguments: [cohort#1498 ASC NULLS FIRST, zip_key#28 ASC NULLS FIRST], true, 0
+
+(47) AdaptiveSparkPlan
+Output [23]: [cohort#1498, zip_key#28, n_zip#29L, median_household_income#31L, population#33L, restaurant_count#35L, density_per_1000#37, avg_price#39, avg_weekly_hours#41, avg_review_stars#43, restaurants_with_price#45L, restaurants_with_hours#47L, review_count_2017_2019#49L, high_rank#51, low_rank#53, corr_density_per_1000#54, n_density_per_1000#55L, corr_avg_price#56, n_avg_price#57L, corr_avg_weekly_hours#58, n_avg_weekly_hours#59L, corr_avg_review_stars#60, n_avg_review_stars#61L]
+Arguments: isFinalPlan=false
+
+
+27/01/01 00:56:17 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:17 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:17 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:17 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:22 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+27/01/01 00:56:23 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+=== FINAL FORMATTED PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (103)
++- == Final Plan ==
+   ResultQueryStage (59)
+   +- * Sort (58)
+      +- * HashAggregate (57)
+         +- * HashAggregate (56)
+            +- * Project (55)
+               +- Generate (54)
+                  +- Window (53)
+                     +- * Sort (52)
+                        +- Window (51)
+                           +- * Sort (50)
+                              +- ShuffleQueryStage (49), Statistics(sizeInBytes=48.5 KiB, rowCount=478)
+                                 +- Exchange (48)
+                                    +- * Project (47)
+                                       +- * BroadcastHashJoin LeftOuter BuildRight (46)
+                                          :- * BroadcastHashJoin Inner BuildRight (26)
+                                          :  :- * Filter (20)
+                                          :  :  +- * HashAggregate (19)
+                                          :  :     +- AQEShuffleRead (18), coalesced
+                                          :  :        +- ShuffleQueryStage (17), Statistics(sizeInBytes=66.0 KiB, rowCount=845)
+                                          :  :           +- Exchange (16)
+                                          :  :              +- * HashAggregate (15)
+                                          :  :                 +- * HashAggregate (14)
+                                          :  :                    +- AQEShuffleRead (13), coalesced
+                                          :  :                       +- ShuffleQueryStage (12), Statistics(sizeInBytes=2.8 MiB, rowCount=3.33E+4)
+                                          :  :                          +- Exchange (11)
+                                          :  :                             +- * HashAggregate (10)
+                                          :  :                                +- * Project (9)
+                                          :  :                                   +- * Project (8)
+                                          :  :                                      +- * Project (7)
+                                          :  :                                         +- * Project (6)
+                                          :  :                                            +- * Generate (5)
+                                          :  :                                               +- * Project (4)
+                                          :  :                                                  +- Filter (3)
+                                          :  :                                                     +- * ColumnarToRow (2)
+                                          :  :                                                        +- Scan parquet  (1)
+                                          :  +- BroadcastQueryStage (25), Statistics(sizeInBytes=9.0 MiB, rowCount=3.06E+4)
+                                          :     +- BroadcastExchange (24)
+                                          :        +- * Filter (23)
+                                          :           +- * ColumnarToRow (22)
+                                          :              +- Scan parquet  (21)
+                                          +- BroadcastQueryStage (45), Statistics(sizeInBytes=8.0 MiB, rowCount=837)
+                                             +- BroadcastExchange (44)
+                                                +- * HashAggregate (43)
+                                                   +- AQEShuffleRead (42), coalesced
+                                                      +- ShuffleQueryStage (41), Statistics(sizeInBytes=429.8 KiB, rowCount=9.17E+3)
+                                                         +- Exchange (40)
+                                                            +- * HashAggregate (39)
+                                                               +- * Project (38)
+                                                                  +- * BroadcastHashJoin Inner BuildRight (37)
+                                                                     :- * Project (30)
+                                                                     :  +- * Filter (29)
+                                                                     :     +- * ColumnarToRow (28)
+                                                                     :        +- Scan parquet  (27)
+                                                                     +- BroadcastQueryStage (36), Statistics(sizeInBytes=10.0 MiB, rowCount=3.33E+4)
+                                                                        +- BroadcastExchange (35)
+                                                                           +- * Project (34)
+                                                                              +- Filter (33)
+                                                                                 +- * ColumnarToRow (32)
+                                                                                    +- Scan parquet  (31)
++- == Initial Plan ==
+   Sort (102)
+   +- HashAggregate (101)
+      +- HashAggregate (100)
+         +- Project (99)
+            +- Generate (98)
+               +- Window (97)
+                  +- Sort (96)
+                     +- Window (95)
+                        +- Sort (94)
+                           +- Exchange (93)
+                              +- Project (92)
+                                 +- SortMergeJoin LeftOuter (91)
+                                    :- Sort (79)
+                                    :  +- Exchange (78)
+                                    :     +- BroadcastHashJoin Inner BuildLeft (77)
+                                    :        :- BroadcastExchange (74)
+                                    :        :  +- Filter (73)
+                                    :        :     +- HashAggregate (72)
+                                    :        :        +- Exchange (71)
+                                    :        :           +- HashAggregate (70)
+                                    :        :              +- HashAggregate (69)
+                                    :        :                 +- Exchange (68)
+                                    :        :                    +- HashAggregate (67)
+                                    :        :                       +- Project (66)
+                                    :        :                          +- Project (65)
+                                    :        :                             +- Project (64)
+                                    :        :                                +- Project (63)
+                                    :        :                                   +- Generate (62)
+                                    :        :                                      +- Project (61)
+                                    :        :                                         +- Filter (60)
+                                    :        :                                            +- Scan parquet  (1)
+                                    :        +- Filter (76)
+                                    :           +- Scan parquet  (75)
+                                    +- Sort (90)
+                                       +- HashAggregate (89)
+                                          +- Exchange (88)
+                                             +- HashAggregate (87)
+                                                +- Project (86)
+                                                   +- BroadcastHashJoin Inner BuildRight (85)
+                                                      :- Project (81)
+                                                      :  +- Filter (80)
+                                                      :     +- Scan parquet  (27)
+                                                      +- BroadcastExchange (84)
+                                                         +- Project (83)
+                                                            +- Filter (82)
+                                                               +- Scan parquet  (31)
+
+
+(1) Scan parquet 
+Output [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(is_open), IsNotNull(postal_code), EqualTo(is_open,1)]
+ReadSchema: struct<business_id:string,postal_code:string,is_open:bigint,attributes:struct<0:variant>,categories:string,hours:struct<0:variant>>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+
+(3) Filter
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+Condition : ((((isnotnull(is_open#1385L) AND isnotnull(postal_code#1380)) AND (is_open#1385L = 1)) AND array_contains(transform(split(categories#1387, ,, -1), lambdafunction(trim(lambda x#27, None), lambda x#27, false)), Restaurants)) AND RLIKE(postal_code#1380, ^[0-9]{5}$))
+
+(4) Project [codegen id : 2]
+Output [4]: [business_id#1375, postal_code#1380, attributes#1787.0 AS attributes#1386, hours#1788.0 AS hours#1388]
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+
+(5) Generate [codegen id : 2]
+Input [4]: [business_id#1375, postal_code#1380, attributes#1386, hours#1388]
+Arguments: variant_explode(hours#1388), [business_id#1375, postal_code#1380, attributes#1386], true, [pos#1389, key#1390, value#1391]
+
+(6) Project [codegen id : 2]
+Output [5]: [business_id#1375, postal_code#1380, try_cast(try_variant_get(attributes#1386, $.RestaurantsPriceRange2, StringType, false, Some(UTC)) as int) AS price_raw#1392, key#1390 AS day#1393, try_variant_get(value#1391, $, StringType, false, Some(UTC)) AS interval_text#1394]
+Input [6]: [business_id#1375, postal_code#1380, attributes#1386, pos#1389, key#1390, value#1391]
+
+(7) Project [codegen id : 2]
+Output [9]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394, try_cast(split(split(interval_text#1394, -, -1)[0], :, -1)[0] as int) AS open_h#1404, try_cast(split(split(interval_text#1394, -, -1)[0], :, -1)[1] as int) AS open_m#1405, try_cast(split(split(interval_text#1394, -, -1)[1], :, -1)[0] as int) AS close_h#1406, try_cast(split(split(interval_text#1394, -, -1)[1], :, -1)[1] as int) AS close_m#1407]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394]
+
+(8) Project [codegen id : 2]
+Output [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, CASE WHEN (((day#1393 IN (Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday) AND RLIKE(interval_text#1394, ^[0-9]{1,2}:[0-9]{1,2}-[0-9]{1,2}:[0-9]{1,2}$)) AND ((open_h#1404 >= 0) AND (open_h#1404 <= 23))) AND ((((close_h#1406 >= 0) AND (close_h#1406 <= 23)) AND ((open_m#1405 >= 0) AND (open_m#1405 <= 59))) AND ((close_m#1407 >= 0) AND (close_m#1407 <= 59)))) THEN (((close_h#1406 * 60) + close_m#1407) - ((open_h#1404 * 60) + open_m#1405)) END AS raw_minutes#1418]
+Input [9]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394, open_h#1404, open_m#1405, close_h#1406, close_m#1407]
+
+(9) Project [codegen id : 2]
+Output [5]: [business_id#1375, postal_code#1380, price_raw#1392, raw_minutes#1418, (isnotnull(day#1393) AND isnull(raw_minutes#1418)) AS _common_expr_6#1419]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, raw_minutes#1418]
+
+(10) HashAggregate [codegen id : 2]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, raw_minutes#1418, _common_expr_6#1419]
+Keys [2]: [business_id#1375, postal_code#1380]
+Functions [4]: [partial_max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END), partial_count(raw_minutes#1418), partial_count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419), partial_sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)]
+Aggregate Attributes [4]: [max#1959, count#1960L, count#1961L, sum#1962L]
+Results [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+
+(11) Exchange
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Arguments: hashpartitioning(business_id#1375, postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=272]
+
+(12) ShuffleQueryStage
+Output [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Arguments: 0
+
+(13) AQEShuffleRead
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Arguments: coalesced
+
+(14) HashAggregate [codegen id : 7]
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Keys [2]: [business_id#1375, postal_code#1380]
+Functions [4]: [max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END), count(raw_minutes#1418), count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419), sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)]
+Aggregate Attributes [4]: [max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END)#128, count(raw_minutes#1418)#129L, count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419)#130L, sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)#131L]
+Results [3]: [postal_code#1380, max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END)#128 AS price#1428, CASE WHEN ((count(raw_minutes#1418)#129L > 0) AND (count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419)#130L = 0)) THEN (cast(sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)#131L as double) / 60.0) END AS weekly_hours#1429]
+
+(15) HashAggregate [codegen id : 7]
+Input [3]: [postal_code#1380, price#1428, weekly_hours#1429]
+Keys [1]: [postal_code#1380]
+Functions [5]: [partial_count(1), partial_avg(price#1428), partial_avg(weekly_hours#1429), partial_count(price#1428), partial_count(weekly_hours#1429)]
+Aggregate Attributes [7]: [count#1945L, sum#1946, count#1947L, sum#1948, count#1949L, count#1950L, count#1951L]
+Results [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+
+(16) Exchange
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Arguments: hashpartitioning(postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=834]
+
+(17) ShuffleQueryStage
+Output [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Arguments: 4
+
+(18) AQEShuffleRead
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Arguments: coalesced
+
+(19) HashAggregate [codegen id : 9]
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Keys [1]: [postal_code#1380]
+Functions [5]: [count(1), avg(price#1428), avg(weekly_hours#1429), count(price#1428), count(weekly_hours#1429)]
+Aggregate Attributes [5]: [count(1)#99L, avg(price#1428)#136, avg(weekly_hours#1429)#137, count(price#1428)#138L, count(weekly_hours#1429)#139L]
+Results [6]: [postal_code#1380, count(1)#99L AS restaurant_count#1430L, avg(price#1428)#136 AS avg_price#1431, avg(weekly_hours#1429)#137 AS avg_weekly_hours#1432, count(price#1428)#138L AS restaurants_with_price#1433L, count(weekly_hours#1429)#139L AS restaurants_with_hours#1434L]
+
+(20) Filter [codegen id : 9]
+Input [6]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L]
+Condition : (restaurant_count#1430L >= 20)
+
+(21) Scan parquet 
+Output [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/acs]
+PushedFilters: [IsNotNull(median_household_income), IsNotNull(population), GreaterThanOrEqual(median_household_income,0), GreaterThan(population,0), IsNotNull(zcta)]
+ReadSchema: struct<zcta:string,median_household_income:bigint,population:bigint>
+
+(22) ColumnarToRow [codegen id : 8]
+Input [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+
+(23) Filter [codegen id : 8]
+Input [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Condition : (((((isnotnull(median_household_income#1442L) AND isnotnull(population#1443L)) AND (median_household_income#1442L >= 0)) AND (population#1443L > 0)) AND RLIKE(zcta#1441, ^[0-9]{5}$)) AND isnotnull(zcta#1441))
+
+(24) BroadcastExchange
+Input [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=854]
+
+(25) BroadcastQueryStage
+Output [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Arguments: 5
+
+(26) BroadcastHashJoin [codegen id : 9]
+Left keys [1]: [postal_code#1380]
+Right keys [1]: [zcta#1441]
+Join type: Inner
+Join condition: None
+
+(27) Scan parquet 
+Output [3]: [business_id#1446, stars#1447, year#1453]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PartitionFilters: [isnotnull(year#1453), (year#1453 >= 2017), (year#1453 <= 2019)]
+PushedFilters: [IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,stars:double>
+
+(28) ColumnarToRow [codegen id : 5]
+Input [3]: [business_id#1446, stars#1447, year#1453]
+
+(29) Filter [codegen id : 5]
+Input [3]: [business_id#1446, stars#1447, year#1453]
+Condition : isnotnull(business_id#1446)
+
+(30) Project [codegen id : 5]
+Output [2]: [business_id#1446, stars#1447]
+Input [3]: [business_id#1446, stars#1447, year#1453]
+
+(31) Scan parquet 
+Output [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(is_open), EqualTo(is_open,1), IsNotNull(business_id), IsNotNull(postal_code)]
+ReadSchema: struct<business_id:string,postal_code:string,is_open:bigint,categories:string>
+
+(32) ColumnarToRow [codegen id : 3]
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+
+(33) Filter
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+Condition : (((((isnotnull(is_open#1464L) AND (is_open#1464L = 1)) AND array_contains(transform(split(categories#1466, ,, -1), lambdafunction(trim(lambda x#27, None), lambda x#27, false)), Restaurants)) AND isnotnull(business_id#1454)) AND RLIKE(postal_code#1459, ^[0-9]{5}$)) AND isnotnull(postal_code#1459))
+
+(34) Project [codegen id : 4]
+Output [2]: [business_id#1454, postal_code#1459]
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+
+(35) BroadcastExchange
+Input [2]: [business_id#1454, postal_code#1459]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=317]
+
+(36) BroadcastQueryStage
+Output [2]: [business_id#1454, postal_code#1459]
+Arguments: 1
+
+(37) BroadcastHashJoin [codegen id : 5]
+Left keys [1]: [business_id#1446]
+Right keys [1]: [business_id#1454]
+Join type: Inner
+Join condition: None
+
+(38) Project [codegen id : 5]
+Output [2]: [stars#1447, postal_code#1459]
+Input [4]: [business_id#1446, stars#1447, business_id#1454, postal_code#1459]
+
+(39) HashAggregate [codegen id : 5]
+Input [2]: [stars#1447, postal_code#1459]
+Keys [1]: [postal_code#1459]
+Functions [2]: [partial_count(1), partial_avg(stars#1447)]
+Aggregate Attributes [3]: [count#1967L, sum#1968, count#1969L]
+Results [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+
+(40) Exchange
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Arguments: hashpartitioning(postal_code#1459, 200), ENSURE_REQUIREMENTS, [plan_id=495]
+
+(41) ShuffleQueryStage
+Output [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Arguments: 2
+
+(42) AQEShuffleRead
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Arguments: coalesced
+
+(43) HashAggregate [codegen id : 6]
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Keys [1]: [postal_code#1459]
+Functions [2]: [count(1), avg(stars#1447)]
+Aggregate Attributes [2]: [count(1)#101L, avg(stars#1447)#108]
+Results [3]: [postal_code#1459, count(1)#101L AS review_count_2017_2019#1468L, avg(stars#1447)#108 AS avg_review_stars#1469]
+
+(44) BroadcastExchange
+Input [3]: [postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=632]
+
+(45) BroadcastQueryStage
+Output [3]: [postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+Arguments: 3
+
+(46) BroadcastHashJoin [codegen id : 9]
+Left keys [1]: [postal_code#1380]
+Right keys [1]: [postal_code#1459]
+Join type: LeftOuter
+Join condition: None
+
+(47) Project [codegen id : 9]
+Output [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, ((1000.0 * cast(restaurant_count#1430L as double)) / cast(population#1443L as double)) AS density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, coalesce(review_count_2017_2019#1468L, 0) AS review_count_2017_2019#1482L]
+Input [12]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L, postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+
+(48) Exchange
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: SinglePartition, ENSURE_REQUIREMENTS, [plan_id=998]
+
+(49) ShuffleQueryStage
+Output [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: 6
+
+(50) Sort [codegen id : 10]
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: [median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST], false, 0
+
+(51) Window
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: [row_number() windowspecdefinition(median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS high_rank#1483], [median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST]
+
+(52) Sort [codegen id : 11]
+Input [12]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483]
+Arguments: [median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST], false, 0
+
+(53) Window
+Input [12]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483]
+Arguments: [row_number() windowspecdefinition(median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS low_rank#1484], [median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST]
+
+(54) Generate
+Input [13]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484]
+Arguments: explode(filter(array(zip, all, CASE WHEN (high_rank#1483 <= 10) THEN high END, CASE WHEN (low_rank#1484 <= 10) THEN low END), lambdafunction(isnotnull(lambda x#170), lambda x#170, false))), [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484], false, [cohort#1498]
+
+(55) Project [codegen id : 12]
+Output [14]: [median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498, CASE WHEN (cohort#1498 = zip) THEN zcta#1441 END AS _groupingexpression#997]
+Input [14]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498]
+
+(56) HashAggregate [codegen id : 12]
+Input [14]: [median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498, _groupingexpression#997]
+Keys [2]: [cohort#1498, _groupingexpression#997]
+Functions [29]: [partial_count(1), partial_first(median_household_income#1442L, false), partial_first(population#1443L, false), partial_first(restaurant_count#1430L, false), partial_first(density_per_1000#1476, false), partial_first(avg_price#1431, false), partial_first(avg_weekly_hours#1432, false), partial_first(avg_review_stars#1469, false), partial_first(restaurants_with_price#1433L, false), partial_first(restaurants_with_hours#1434L, false), partial_first(review_count_2017_2019#1482L, false), partial_first(high_rank#1483, false), partial_first(low_rank#1484, false), partial_covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476), partial_stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(density_per_1000#1476), partial_count(density_per_1000#1476), partial_covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431), partial_stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_price#1431), partial_count(avg_price#1431), partial_covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432), partial_stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_weekly_hours#1432), partial_count(avg_weekly_hours#1432), partial_covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469), partial_stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_review_stars#1469), partial_count(avg_review_stars#1469)]
+Aggregate Attributes [69]: [count#1887L, first#1888L, valueSet#1889, first#1890L, valueSet#1891, first#1892L, valueSet#1893, first#1894, valueSet#1895, first#1896, valueSet#1897, first#1898, valueSet#1899, first#1900, valueSet#1901, first#1902L, valueSet#1903, first#1904L, valueSet#1905, first#1906L, valueSet#1907, first#1908, valueSet#1909, first#1910, valueSet#1911, n#1723, xAvg#1724, yAvg#1725, ck#1726, n#1731, avg#1732, m2#1733, n#1579, avg#1580, m2#1581, count#1912L, n#1739, xAvg#1740, yAvg#1741, ck#1742, n#1747, avg#1748, m2#1749, n#1603, avg#1604, m2#1605, count#1913L, n#1755, xAvg#1756, yAvg#1757, ck#1758, n#1763, avg#1764, m2#1765, n#1627, avg#1628, m2#1629, count#1914L, n#1771, xAvg#1772, yAvg#1773, ck#1774, n#1779, avg#1780, m2#1781, n#1651, avg#1652, m2#1653, count#1915L]
+Results [71]: [cohort#1498, _groupingexpression#997, count#1916L, first#1917L, valueSet#1918, first#1919L, valueSet#1920, first#1921L, valueSet#1922, first#1923, valueSet#1924, first#1925, valueSet#1926, first#1927, valueSet#1928, first#1929, valueSet#1930, first#1931L, valueSet#1932, first#1933L, valueSet#1934, first#1935L, valueSet#1936, first#1937, valueSet#1938, first#1939, valueSet#1940, n#1727, xAvg#1728, yAvg#1729, ck#1730, n#1736, avg#1737, m2#1738, n#1584, avg#1585, m2#1586, count#1941L, n#1743, xAvg#1744, yAvg#1745, ck#1746, n#1752, avg#1753, m2#1754, n#1608, avg#1609, m2#1610, count#1942L, n#1759, xAvg#1760, yAvg#1761, ck#1762, n#1768, avg#1769, m2#1770, n#1632, avg#1633, m2#1634, count#1943L, n#1775, xAvg#1776, yAvg#1777, ck#1778, n#1784, avg#1785, m2#1786, n#1656, avg#1657, m2#1658, count#1944L]
+
+(57) HashAggregate [codegen id : 12]
+Input [71]: [cohort#1498, _groupingexpression#997, count#1916L, first#1917L, valueSet#1918, first#1919L, valueSet#1920, first#1921L, valueSet#1922, first#1923, valueSet#1924, first#1925, valueSet#1926, first#1927, valueSet#1928, first#1929, valueSet#1930, first#1931L, valueSet#1932, first#1933L, valueSet#1934, first#1935L, valueSet#1936, first#1937, valueSet#1938, first#1939, valueSet#1940, n#1727, xAvg#1728, yAvg#1729, ck#1730, n#1736, avg#1737, m2#1738, n#1584, avg#1585, m2#1586, count#1941L, n#1743, xAvg#1744, yAvg#1745, ck#1746, n#1752, avg#1753, m2#1754, n#1608, avg#1609, m2#1610, count#1942L, n#1759, xAvg#1760, yAvg#1761, ck#1762, n#1768, avg#1769, m2#1770, n#1632, avg#1633, m2#1634, count#1943L, n#1775, xAvg#1776, yAvg#1777, ck#1778, n#1784, avg#1785, m2#1786, n#1656, avg#1657, m2#1658, count#1944L]
+Keys [2]: [cohort#1498, _groupingexpression#997]
+Functions [29]: [count(1), first(median_household_income#1442L, false), first(population#1443L, false), first(restaurant_count#1430L, false), first(density_per_1000#1476, false), first(avg_price#1431, false), first(avg_weekly_hours#1432, false), first(avg_review_stars#1469, false), first(restaurants_with_price#1433L, false), first(restaurants_with_hours#1434L, false), first(review_count_2017_2019#1482L, false), first(high_rank#1483, false), first(low_rank#1484, false), covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476), stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END), stddev_pop(density_per_1000#1476), count(density_per_1000#1476), covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431), stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_price#1431), count(avg_price#1431), covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432), stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_weekly_hours#1432), count(avg_weekly_hours#1432), covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469), stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_review_stars#1469), count(avg_review_stars#1469)]
+Aggregate Attributes [29]: [count(1)#104L, first(median_household_income#1442L)()#30L, first(population#1443L)()#32L, first(restaurant_count#1430L)()#34L, first(density_per_1000#1476)()#36, first(avg_price#1431)()#38, first(avg_weekly_hours#1432)()#40, first(avg_review_stars#1469)()#42, first(restaurants_with_price#1433L)()#44L, first(restaurants_with_hours#1434L)()#46L, first(review_count_2017_2019#1482L)()#48L, first(high_rank#1483)()#50, first(low_rank#1484)()#52, covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476)#194, stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END)#203, stddev_pop(density_per_1000#1476)#212, count(density_per_1000#1476)#213L, covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431)#222, stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END)#231, stddev_pop(avg_price#1431)#240, count(avg_price#1431)#241L, covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432)#250, stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END)#259, stddev_pop(avg_weekly_hours#1432)#268, count(avg_weekly_hours#1432)#269L, covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469)#278, stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END)#287, stddev_pop(avg_review_stars#1469)#296, count(avg_review_stars#1469)#297L]
+Results [23]: [cohort#1498, _groupingexpression#997 AS zip_key#28, count(1)#104L AS n_zip#29L, first(median_household_income#1442L)()#30L AS median_household_income#31L, first(population#1443L)()#32L AS population#33L, first(restaurant_count#1430L)()#34L AS restaurant_count#35L, first(density_per_1000#1476)()#36 AS density_per_1000#37, first(avg_price#1431)()#38 AS avg_price#39, first(avg_weekly_hours#1432)()#40 AS avg_weekly_hours#41, first(avg_review_stars#1469)()#42 AS avg_review_stars#43, first(restaurants_with_price#1433L)()#44L AS restaurants_with_price#45L, first(restaurants_with_hours#1434L)()#46L AS restaurants_with_hours#47L, first(review_count_2017_2019#1482L)()#48L AS review_count_2017_2019#49L, first(high_rank#1483)()#50 AS high_rank#51, first(low_rank#1484)()#52 AS low_rank#53, (covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476)#194 / (stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END)#203 * stddev_pop(density_per_1000#1476)#212)) AS corr_density_per_1000#54, count(density_per_1000#1476)#213L AS n_density_per_1000#55L, (covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431)#222 / (stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END)#231 * stddev_pop(avg_price#1431)#240)) AS corr_avg_price#56, count(avg_price#1431)#241L AS n_avg_price#57L, (covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432)#250 / (stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END)#259 * stddev_pop(avg_weekly_hours#1432)#268)) AS corr_avg_weekly_hours#58, count(avg_weekly_hours#1432)#269L AS n_avg_weekly_hours#59L, (covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469)#278 / (stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END)#287 * stddev_pop(avg_review_stars#1469)#296)) AS corr_avg_review_stars#60, count(avg_review_stars#1469)#297L AS n_avg_review_stars#61L]
+
+(58) Sort [codegen id : 12]
+Input [23]: [cohort#1498, zip_key#28, n_zip#29L, median_household_income#31L, population#33L, restaurant_count#35L, density_per_1000#37, avg_price#39, avg_weekly_hours#41, avg_review_stars#43, restaurants_with_price#45L, restaurants_with_hours#47L, review_count_2017_2019#49L, high_rank#51, low_rank#53, corr_density_per_1000#54, n_density_per_1000#55L, corr_avg_price#56, n_avg_price#57L, corr_avg_weekly_hours#58, n_avg_weekly_hours#59L, corr_avg_review_stars#60, n_avg_review_stars#61L]
+Arguments: [cohort#1498 ASC NULLS FIRST, zip_key#28 ASC NULLS FIRST], true, 0
+
+(59) ResultQueryStage
+Output [23]: [cohort#1498, zip_key#28, n_zip#29L, median_household_income#31L, population#33L, restaurant_count#35L, density_per_1000#37, avg_price#39, avg_weekly_hours#41, avg_review_stars#43, restaurants_with_price#45L, restaurants_with_hours#47L, review_count_2017_2019#49L, high_rank#51, low_rank#53, corr_density_per_1000#54, n_density_per_1000#55L, corr_avg_price#56, n_avg_price#57L, corr_avg_weekly_hours#58, n_avg_weekly_hours#59L, corr_avg_review_stars#60, n_avg_review_stars#61L]
+Arguments: 7
+
+(60) Filter
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+Condition : ((((isnotnull(is_open#1385L) AND isnotnull(postal_code#1380)) AND (is_open#1385L = 1)) AND array_contains(transform(split(categories#1387, ,, -1), lambdafunction(trim(lambda x#27, None), lambda x#27, false)), Restaurants)) AND RLIKE(postal_code#1380, ^[0-9]{5}$))
+
+(61) Project
+Output [4]: [business_id#1375, postal_code#1380, attributes#1787.0 AS attributes#1386, hours#1788.0 AS hours#1388]
+Input [6]: [business_id#1375, postal_code#1380, is_open#1385L, attributes#1787, categories#1387, hours#1788]
+
+(62) Generate
+Input [4]: [business_id#1375, postal_code#1380, attributes#1386, hours#1388]
+Arguments: variant_explode(hours#1388), [business_id#1375, postal_code#1380, attributes#1386], true, [pos#1389, key#1390, value#1391]
+
+(63) Project
+Output [5]: [business_id#1375, postal_code#1380, try_cast(try_variant_get(attributes#1386, $.RestaurantsPriceRange2, StringType, false, Some(UTC)) as int) AS price_raw#1392, key#1390 AS day#1393, try_variant_get(value#1391, $, StringType, false, Some(UTC)) AS interval_text#1394]
+Input [6]: [business_id#1375, postal_code#1380, attributes#1386, pos#1389, key#1390, value#1391]
+
+(64) Project
+Output [9]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394, try_cast(split(split(interval_text#1394, -, -1)[0], :, -1)[0] as int) AS open_h#1404, try_cast(split(split(interval_text#1394, -, -1)[0], :, -1)[1] as int) AS open_m#1405, try_cast(split(split(interval_text#1394, -, -1)[1], :, -1)[0] as int) AS close_h#1406, try_cast(split(split(interval_text#1394, -, -1)[1], :, -1)[1] as int) AS close_m#1407]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394]
+
+(65) Project
+Output [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, CASE WHEN (((day#1393 IN (Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday) AND RLIKE(interval_text#1394, ^[0-9]{1,2}:[0-9]{1,2}-[0-9]{1,2}:[0-9]{1,2}$)) AND ((open_h#1404 >= 0) AND (open_h#1404 <= 23))) AND ((((close_h#1406 >= 0) AND (close_h#1406 <= 23)) AND ((open_m#1405 >= 0) AND (open_m#1405 <= 59))) AND ((close_m#1407 >= 0) AND (close_m#1407 <= 59)))) THEN (((close_h#1406 * 60) + close_m#1407) - ((open_h#1404 * 60) + open_m#1405)) END AS raw_minutes#1418]
+Input [9]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, interval_text#1394, open_h#1404, open_m#1405, close_h#1406, close_m#1407]
+
+(66) Project
+Output [5]: [business_id#1375, postal_code#1380, price_raw#1392, raw_minutes#1418, (isnotnull(day#1393) AND isnull(raw_minutes#1418)) AS _common_expr_6#1419]
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, day#1393, raw_minutes#1418]
+
+(67) HashAggregate
+Input [5]: [business_id#1375, postal_code#1380, price_raw#1392, raw_minutes#1418, _common_expr_6#1419]
+Keys [2]: [business_id#1375, postal_code#1380]
+Functions [4]: [partial_max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END), partial_count(raw_minutes#1418), partial_count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419), partial_sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)]
+Aggregate Attributes [4]: [max#1959, count#1960L, count#1961L, sum#1962L]
+Results [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+
+(68) Exchange
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Arguments: hashpartitioning(business_id#1375, postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=146]
+
+(69) HashAggregate
+Input [6]: [business_id#1375, postal_code#1380, max#1963, count#1964L, count#1965L, sum#1966L]
+Keys [2]: [business_id#1375, postal_code#1380]
+Functions [4]: [max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END), count(raw_minutes#1418), count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419), sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)]
+Aggregate Attributes [4]: [max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END)#128, count(raw_minutes#1418)#129L, count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419)#130L, sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)#131L]
+Results [3]: [postal_code#1380, max(CASE WHEN ((price_raw#1392 >= 1) AND (price_raw#1392 <= 4)) THEN price_raw#1392 END)#128 AS price#1428, CASE WHEN ((count(raw_minutes#1418)#129L > 0) AND (count(if (NOT _common_expr_6#1419) null else _common_expr_6#1419)#130L = 0)) THEN (cast(sum(CASE WHEN (raw_minutes#1418 <= 0) THEN (raw_minutes#1418 + 1440) ELSE raw_minutes#1418 END)#131L as double) / 60.0) END AS weekly_hours#1429]
+
+(70) HashAggregate
+Input [3]: [postal_code#1380, price#1428, weekly_hours#1429]
+Keys [1]: [postal_code#1380]
+Functions [5]: [partial_count(1), partial_avg(price#1428), partial_avg(weekly_hours#1429), partial_count(price#1428), partial_count(weekly_hours#1429)]
+Aggregate Attributes [7]: [count#1945L, sum#1946, count#1947L, sum#1948, count#1949L, count#1950L, count#1951L]
+Results [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+
+(71) Exchange
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Arguments: hashpartitioning(postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=150]
+
+(72) HashAggregate
+Input [8]: [postal_code#1380, count#1952L, sum#1953, count#1954L, sum#1955, count#1956L, count#1957L, count#1958L]
+Keys [1]: [postal_code#1380]
+Functions [5]: [count(1), avg(price#1428), avg(weekly_hours#1429), count(price#1428), count(weekly_hours#1429)]
+Aggregate Attributes [5]: [count(1)#99L, avg(price#1428)#136, avg(weekly_hours#1429)#137, count(price#1428)#138L, count(weekly_hours#1429)#139L]
+Results [6]: [postal_code#1380, count(1)#99L AS restaurant_count#1430L, avg(price#1428)#136 AS avg_price#1431, avg(weekly_hours#1429)#137 AS avg_weekly_hours#1432, count(price#1428)#138L AS restaurants_with_price#1433L, count(weekly_hours#1429)#139L AS restaurants_with_hours#1434L]
+
+(73) Filter
+Input [6]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L]
+Condition : (restaurant_count#1430L >= 20)
+
+(74) BroadcastExchange
+Input [6]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=154]
+
+(75) Scan parquet 
+Output [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/acs]
+PushedFilters: [IsNotNull(median_household_income), IsNotNull(population), GreaterThanOrEqual(median_household_income,0), GreaterThan(population,0), IsNotNull(zcta)]
+ReadSchema: struct<zcta:string,median_household_income:bigint,population:bigint>
+
+(76) Filter
+Input [3]: [zcta#1441, median_household_income#1442L, population#1443L]
+Condition : (((((isnotnull(median_household_income#1442L) AND isnotnull(population#1443L)) AND (median_household_income#1442L >= 0)) AND (population#1443L > 0)) AND RLIKE(zcta#1441, ^[0-9]{5}$)) AND isnotnull(zcta#1441))
+
+(77) BroadcastHashJoin
+Left keys [1]: [postal_code#1380]
+Right keys [1]: [zcta#1441]
+Join type: Inner
+Join condition: None
+
+(78) Exchange
+Input [9]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L]
+Arguments: hashpartitioning(postal_code#1380, 200), ENSURE_REQUIREMENTS, [plan_id=165]
+
+(79) Sort
+Input [9]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L]
+Arguments: [postal_code#1380 ASC NULLS FIRST], false, 0
+
+(80) Filter
+Input [3]: [business_id#1446, stars#1447, year#1453]
+Condition : isnotnull(business_id#1446)
+
+(81) Project
+Output [2]: [business_id#1446, stars#1447]
+Input [3]: [business_id#1446, stars#1447, year#1453]
+
+(82) Filter
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+Condition : (((((isnotnull(is_open#1464L) AND (is_open#1464L = 1)) AND array_contains(transform(split(categories#1466, ,, -1), lambdafunction(trim(lambda x#27, None), lambda x#27, false)), Restaurants)) AND isnotnull(business_id#1454)) AND RLIKE(postal_code#1459, ^[0-9]{5}$)) AND isnotnull(postal_code#1459))
+
+(83) Project
+Output [2]: [business_id#1454, postal_code#1459]
+Input [4]: [business_id#1454, postal_code#1459, is_open#1464L, categories#1466]
+
+(84) BroadcastExchange
+Input [2]: [business_id#1454, postal_code#1459]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=156]
+
+(85) BroadcastHashJoin
+Left keys [1]: [business_id#1446]
+Right keys [1]: [business_id#1454]
+Join type: Inner
+Join condition: None
+
+(86) Project
+Output [2]: [stars#1447, postal_code#1459]
+Input [4]: [business_id#1446, stars#1447, business_id#1454, postal_code#1459]
+
+(87) HashAggregate
+Input [2]: [stars#1447, postal_code#1459]
+Keys [1]: [postal_code#1459]
+Functions [2]: [partial_count(1), partial_avg(stars#1447)]
+Aggregate Attributes [3]: [count#1967L, sum#1968, count#1969L]
+Results [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+
+(88) Exchange
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Arguments: hashpartitioning(postal_code#1459, 200), ENSURE_REQUIREMENTS, [plan_id=161]
+
+(89) HashAggregate
+Input [4]: [postal_code#1459, count#1970L, sum#1971, count#1972L]
+Keys [1]: [postal_code#1459]
+Functions [2]: [count(1), avg(stars#1447)]
+Aggregate Attributes [2]: [count(1)#101L, avg(stars#1447)#108]
+Results [3]: [postal_code#1459, count(1)#101L AS review_count_2017_2019#1468L, avg(stars#1447)#108 AS avg_review_stars#1469]
+
+(90) Sort
+Input [3]: [postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+Arguments: [postal_code#1459 ASC NULLS FIRST], false, 0
+
+(91) SortMergeJoin
+Left keys [1]: [postal_code#1380]
+Right keys [1]: [postal_code#1459]
+Join type: LeftOuter
+Join condition: None
+
+(92) Project
+Output [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, ((1000.0 * cast(restaurant_count#1430L as double)) / cast(population#1443L as double)) AS density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, coalesce(review_count_2017_2019#1468L, 0) AS review_count_2017_2019#1482L]
+Input [12]: [postal_code#1380, restaurant_count#1430L, avg_price#1431, avg_weekly_hours#1432, restaurants_with_price#1433L, restaurants_with_hours#1434L, zcta#1441, median_household_income#1442L, population#1443L, postal_code#1459, review_count_2017_2019#1468L, avg_review_stars#1469]
+
+(93) Exchange
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: SinglePartition, ENSURE_REQUIREMENTS, [plan_id=171]
+
+(94) Sort
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: [median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST], false, 0
+
+(95) Window
+Input [11]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L]
+Arguments: [row_number() windowspecdefinition(median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS high_rank#1483], [median_household_income#1442L DESC NULLS LAST, zcta#1441 ASC NULLS FIRST]
+
+(96) Sort
+Input [12]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483]
+Arguments: [median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST], false, 0
+
+(97) Window
+Input [12]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483]
+Arguments: [row_number() windowspecdefinition(median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS low_rank#1484], [median_household_income#1442L ASC NULLS FIRST, zcta#1441 ASC NULLS FIRST]
+
+(98) Generate
+Input [13]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484]
+Arguments: explode(filter(array(zip, all, CASE WHEN (high_rank#1483 <= 10) THEN high END, CASE WHEN (low_rank#1484 <= 10) THEN low END), lambdafunction(isnotnull(lambda x#170), lambda x#170, false))), [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484], false, [cohort#1498]
+
+(99) Project
+Output [14]: [median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498, CASE WHEN (cohort#1498 = zip) THEN zcta#1441 END AS _groupingexpression#997]
+Input [14]: [zcta#1441, median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498]
+
+(100) HashAggregate
+Input [14]: [median_household_income#1442L, population#1443L, restaurant_count#1430L, density_per_1000#1476, avg_price#1431, avg_weekly_hours#1432, avg_review_stars#1469, restaurants_with_price#1433L, restaurants_with_hours#1434L, review_count_2017_2019#1482L, high_rank#1483, low_rank#1484, cohort#1498, _groupingexpression#997]
+Keys [2]: [cohort#1498, _groupingexpression#997]
+Functions [29]: [partial_count(1), partial_first(median_household_income#1442L, false), partial_first(population#1443L, false), partial_first(restaurant_count#1430L, false), partial_first(density_per_1000#1476, false), partial_first(avg_price#1431, false), partial_first(avg_weekly_hours#1432, false), partial_first(avg_review_stars#1469, false), partial_first(restaurants_with_price#1433L, false), partial_first(restaurants_with_hours#1434L, false), partial_first(review_count_2017_2019#1482L, false), partial_first(high_rank#1483, false), partial_first(low_rank#1484, false), partial_covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476), partial_stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(density_per_1000#1476), partial_count(density_per_1000#1476), partial_covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431), partial_stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_price#1431), partial_count(avg_price#1431), partial_covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432), partial_stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_weekly_hours#1432), partial_count(avg_weekly_hours#1432), partial_covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469), partial_stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END), partial_stddev_pop(avg_review_stars#1469), partial_count(avg_review_stars#1469)]
+Aggregate Attributes [69]: [count#1887L, first#1888L, valueSet#1889, first#1890L, valueSet#1891, first#1892L, valueSet#1893, first#1894, valueSet#1895, first#1896, valueSet#1897, first#1898, valueSet#1899, first#1900, valueSet#1901, first#1902L, valueSet#1903, first#1904L, valueSet#1905, first#1906L, valueSet#1907, first#1908, valueSet#1909, first#1910, valueSet#1911, n#1723, xAvg#1724, yAvg#1725, ck#1726, n#1731, avg#1732, m2#1733, n#1579, avg#1580, m2#1581, count#1912L, n#1739, xAvg#1740, yAvg#1741, ck#1742, n#1747, avg#1748, m2#1749, n#1603, avg#1604, m2#1605, count#1913L, n#1755, xAvg#1756, yAvg#1757, ck#1758, n#1763, avg#1764, m2#1765, n#1627, avg#1628, m2#1629, count#1914L, n#1771, xAvg#1772, yAvg#1773, ck#1774, n#1779, avg#1780, m2#1781, n#1651, avg#1652, m2#1653, count#1915L]
+Results [71]: [cohort#1498, _groupingexpression#997, count#1916L, first#1917L, valueSet#1918, first#1919L, valueSet#1920, first#1921L, valueSet#1922, first#1923, valueSet#1924, first#1925, valueSet#1926, first#1927, valueSet#1928, first#1929, valueSet#1930, first#1931L, valueSet#1932, first#1933L, valueSet#1934, first#1935L, valueSet#1936, first#1937, valueSet#1938, first#1939, valueSet#1940, n#1727, xAvg#1728, yAvg#1729, ck#1730, n#1736, avg#1737, m2#1738, n#1584, avg#1585, m2#1586, count#1941L, n#1743, xAvg#1744, yAvg#1745, ck#1746, n#1752, avg#1753, m2#1754, n#1608, avg#1609, m2#1610, count#1942L, n#1759, xAvg#1760, yAvg#1761, ck#1762, n#1768, avg#1769, m2#1770, n#1632, avg#1633, m2#1634, count#1943L, n#1775, xAvg#1776, yAvg#1777, ck#1778, n#1784, avg#1785, m2#1786, n#1656, avg#1657, m2#1658, count#1944L]
+
+(101) HashAggregate
+Input [71]: [cohort#1498, _groupingexpression#997, count#1916L, first#1917L, valueSet#1918, first#1919L, valueSet#1920, first#1921L, valueSet#1922, first#1923, valueSet#1924, first#1925, valueSet#1926, first#1927, valueSet#1928, first#1929, valueSet#1930, first#1931L, valueSet#1932, first#1933L, valueSet#1934, first#1935L, valueSet#1936, first#1937, valueSet#1938, first#1939, valueSet#1940, n#1727, xAvg#1728, yAvg#1729, ck#1730, n#1736, avg#1737, m2#1738, n#1584, avg#1585, m2#1586, count#1941L, n#1743, xAvg#1744, yAvg#1745, ck#1746, n#1752, avg#1753, m2#1754, n#1608, avg#1609, m2#1610, count#1942L, n#1759, xAvg#1760, yAvg#1761, ck#1762, n#1768, avg#1769, m2#1770, n#1632, avg#1633, m2#1634, count#1943L, n#1775, xAvg#1776, yAvg#1777, ck#1778, n#1784, avg#1785, m2#1786, n#1656, avg#1657, m2#1658, count#1944L]
+Keys [2]: [cohort#1498, _groupingexpression#997]
+Functions [29]: [count(1), first(median_household_income#1442L, false), first(population#1443L, false), first(restaurant_count#1430L, false), first(density_per_1000#1476, false), first(avg_price#1431, false), first(avg_weekly_hours#1432, false), first(avg_review_stars#1469, false), first(restaurants_with_price#1433L, false), first(restaurants_with_hours#1434L, false), first(review_count_2017_2019#1482L, false), first(high_rank#1483, false), first(low_rank#1484, false), covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476), stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END), stddev_pop(density_per_1000#1476), count(density_per_1000#1476), covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431), stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_price#1431), count(avg_price#1431), covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432), stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_weekly_hours#1432), count(avg_weekly_hours#1432), covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469), stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END), stddev_pop(avg_review_stars#1469), count(avg_review_stars#1469)]
+Aggregate Attributes [29]: [count(1)#104L, first(median_household_income#1442L)()#30L, first(population#1443L)()#32L, first(restaurant_count#1430L)()#34L, first(density_per_1000#1476)()#36, first(avg_price#1431)()#38, first(avg_weekly_hours#1432)()#40, first(avg_review_stars#1469)()#42, first(restaurants_with_price#1433L)()#44L, first(restaurants_with_hours#1434L)()#46L, first(review_count_2017_2019#1482L)()#48L, first(high_rank#1483)()#50, first(low_rank#1484)()#52, covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476)#194, stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END)#203, stddev_pop(density_per_1000#1476)#212, count(density_per_1000#1476)#213L, covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431)#222, stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END)#231, stddev_pop(avg_price#1431)#240, count(avg_price#1431)#241L, covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432)#250, stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END)#259, stddev_pop(avg_weekly_hours#1432)#268, count(avg_weekly_hours#1432)#269L, covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469)#278, stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END)#287, stddev_pop(avg_review_stars#1469)#296, count(avg_review_stars#1469)#297L]
+Results [23]: [cohort#1498, _groupingexpression#997 AS zip_key#28, count(1)#104L AS n_zip#29L, first(median_household_income#1442L)()#30L AS median_household_income#31L, first(population#1443L)()#32L AS population#33L, first(restaurant_count#1430L)()#34L AS restaurant_count#35L, first(density_per_1000#1476)()#36 AS density_per_1000#37, first(avg_price#1431)()#38 AS avg_price#39, first(avg_weekly_hours#1432)()#40 AS avg_weekly_hours#41, first(avg_review_stars#1469)()#42 AS avg_review_stars#43, first(restaurants_with_price#1433L)()#44L AS restaurants_with_price#45L, first(restaurants_with_hours#1434L)()#46L AS restaurants_with_hours#47L, first(review_count_2017_2019#1482L)()#48L AS review_count_2017_2019#49L, first(high_rank#1483)()#50 AS high_rank#51, first(low_rank#1484)()#52 AS low_rank#53, (covar_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END, density_per_1000#1476)#194 / (stddev_pop(CASE WHEN isnotnull(density_per_1000#1476) THEN cast(median_household_income#1442L as double) END)#203 * stddev_pop(density_per_1000#1476)#212)) AS corr_density_per_1000#54, count(density_per_1000#1476)#213L AS n_density_per_1000#55L, (covar_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END, avg_price#1431)#222 / (stddev_pop(CASE WHEN isnotnull(avg_price#1431) THEN cast(median_household_income#1442L as double) END)#231 * stddev_pop(avg_price#1431)#240)) AS corr_avg_price#56, count(avg_price#1431)#241L AS n_avg_price#57L, (covar_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END, avg_weekly_hours#1432)#250 / (stddev_pop(CASE WHEN isnotnull(avg_weekly_hours#1432) THEN cast(median_household_income#1442L as double) END)#259 * stddev_pop(avg_weekly_hours#1432)#268)) AS corr_avg_weekly_hours#58, count(avg_weekly_hours#1432)#269L AS n_avg_weekly_hours#59L, (covar_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END, avg_review_stars#1469)#278 / (stddev_pop(CASE WHEN isnotnull(avg_review_stars#1469) THEN cast(median_household_income#1442L as double) END)#287 * stddev_pop(avg_review_stars#1469)#296)) AS corr_avg_review_stars#60, count(avg_review_stars#1469)#297L AS n_avg_review_stars#61L]
+
+(102) Sort
+Input [23]: [cohort#1498, zip_key#28, n_zip#29L, median_household_income#31L, population#33L, restaurant_count#35L, density_per_1000#37, avg_price#39, avg_weekly_hours#41, avg_review_stars#43, restaurants_with_price#45L, restaurants_with_hours#47L, review_count_2017_2019#49L, high_rank#51, low_rank#53, corr_density_per_1000#54, n_density_per_1000#55L, corr_avg_price#56, n_avg_price#57L, corr_avg_weekly_hours#58, n_avg_weekly_hours#59L, corr_avg_review_stars#60, n_avg_review_stars#61L]
+Arguments: [cohort#1498 ASC NULLS FIRST, zip_key#28 ASC NULLS FIRST], true, 0
+
+(103) AdaptiveSparkPlan
+Output [23]: [cohort#1498, zip_key#28, n_zip#29L, median_household_income#31L, population#33L, restaurant_count#35L, density_per_1000#37, avg_price#39, avg_weekly_hours#41, avg_review_stars#43, restaurants_with_price#45L, restaurants_with_hours#47L, review_count_2017_2019#49L, high_rank#51, low_rank#53, corr_density_per_1000#54, n_density_per_1000#55L, corr_avg_price#56, n_avg_price#57L, corr_avg_weekly_hours#58, n_avg_weekly_hours#59L, corr_avg_review_stars#60, n_avg_review_stars#61L]
+Arguments: isFinalPlan=true
+
+
+Q5 e2_2: 11.528s; 478 ZIPs

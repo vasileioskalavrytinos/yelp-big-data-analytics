@@ -1,0 +1,387 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 19:28:01 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/31 19:28:01 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 19:28:03 INFO SparkContext: Running Spark version 4.2.1
+26/12/31 19:28:03 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/31 19:28:03 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+26/12/31 19:28:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 19:28:03 INFO ResourceUtils: ==============================================================
+26/12/31 19:28:03 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/31 19:28:03 INFO ResourceUtils: ==============================================================
+26/12/31 19:28:03 INFO SparkContext: Submitted application: Q1-sql_off_2
+26/12/31 19:28:03 INFO SecurityManager: Changing view acls to: user
+26/12/31 19:28:03 INFO SecurityManager: Changing modify acls to: user
+26/12/31 19:28:03 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 19:28:03 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 19:28:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 19:28:03 INFO Utils: Successfully started service 'sparkDriver' on port 44221.
+26/12/31 19:28:03 INFO SparkEnv: Registering MapOutputTracker
+26/12/31 19:28:03 INFO SparkEnv: Registering BlockManagerMaster
+26/12/31 19:28:03 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/31 19:28:03 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/31 19:28:03 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/31 19:28:03 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-2843c9d8-f29b-4414-8d68-e7aa631303f6
+26/12/31 19:28:03 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/31 19:28:04 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/31 19:28:04 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/31 19:28:04 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/31 19:28:04 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/31 19:28:04 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/31 19:28:04 INFO SecurityManager: Changing view acls to: user
+26/12/31 19:28:04 INFO SecurityManager: Changing modify acls to: user
+26/12/31 19:28:04 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 19:28:04 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 19:28:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 19:28:04 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/31 19:28:04 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 30 ms (0 ms spent in bootstraps)
+26/12/31 19:28:04 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261231192804-0004
+26/12/31 19:28:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231192804-0004/0 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:28:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231192804-0004/0 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:28:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231192804-0004/1 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:28:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231192804-0004/1 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:28:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231192804-0004/2 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:28:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231192804-0004/2 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:28:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231192804-0004/3 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 19:28:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231192804-0004/3 on hostPort 10.255.255.254:40395 with 1 core(s), 2.0 GiB RAM
+26/12/31 19:28:04 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42495.
+26/12/31 19:28:04 INFO NettyBlockTransferService: Server created on 10.255.255.254:42495
+26/12/31 19:28:04 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/31 19:28:05 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 42495, None)
+26/12/31 19:28:05 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:42495 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 42495, None)
+26/12/31 19:28:05 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 42495, None)
+26/12/31 19:28:05 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 42495, None)
+26/12/31 19:28:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231192804-0004/1 is now RUNNING
+26/12/31 19:28:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231192804-0004/2 is now RUNNING
+26/12/31 19:28:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231192804-0004/0 is now RUNNING
+26/12/31 19:28:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231192804-0004/3 is now RUNNING
+26/12/31 19:28:05 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20261231192804-0004/events_1_app-20261231192804-0004.zstd
+26/12/31 19:28:12 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:36548) with ID 3, ResourceProfileId 0
+26/12/31 19:28:12 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:36572) with ID 1, ResourceProfileId 0
+26/12/31 19:28:12 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:36558) with ID 0, ResourceProfileId 0
+26/12/31 19:28:12 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:36586) with ID 2, ResourceProfileId 0
+26/12/31 19:28:13 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/31 19:28:13 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:35929 with 1048.8 MiB RAM, BlockManagerId(3, 10.255.255.254, 35929, None)
+26/12/31 19:28:13 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:41897 with 1048.8 MiB RAM, BlockManagerId(2, 10.255.255.254, 41897, None)
+26/12/31 19:28:13 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:33345 with 1048.8 MiB RAM, BlockManagerId(1, 10.255.255.254, 33345, None)
+26/12/31 19:28:13 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:36763 with 1048.8 MiB RAM, BlockManagerId(0, 10.255.255.254, 36763, None)
+
+=== Q1a final physical plan ===
+== Physical Plan ==
+AdaptiveSparkPlan (22)
++- == Final Plan ==
+   ResultQueryStage (14)
+   +- * Sort (13)
+      +- AQEShuffleRead (12), coalesced
+         +- ShuffleQueryStage (11), Statistics(sizeInBytes=200.0 B, rowCount=4)
+            +- Exchange (10)
+               +- * HashAggregate (9)
+                  +- AQEShuffleRead (8), coalesced
+                     +- ShuffleQueryStage (7), Statistics(sizeInBytes=6.4 KiB, rowCount=100)
+                        +- Exchange (6)
+                           +- * HashAggregate (5)
+                              +- * Project (4)
+                                 +- * Filter (3)
+                                    +- * ColumnarToRow (2)
+                                       +- Scan parquet  (1)
++- == Initial Plan ==
+   Sort (21)
+   +- Exchange (20)
+      +- HashAggregate (19)
+         +- Exchange (18)
+            +- HashAggregate (17)
+               +- Project (16)
+                  +- Filter (15)
+                     +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [4]: [stars#3, useful#4L, text#7, year#9]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PartitionFilters: [isnotnull(year#9), (year#9 >= 2015), (year#9 <= 2021)]
+PushedFilters: [IsNotNull(useful), GreaterThanOrEqual(useful,1)]
+ReadSchema: struct<stars:double,useful:bigint,text:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [4]: [stars#3, useful#4L, text#7, year#9]
+
+(3) Filter [codegen id : 1]
+Input [4]: [stars#3, useful#4L, text#7, year#9]
+Condition : (isnotnull(useful#4L) AND (useful#4L >= 1))
+
+(4) Project [codegen id : 1]
+Output [3]: [stars#3, useful#4L, CASE WHEN isnull(text#7) THEN null WHEN (length(text#7) < 250) THEN short WHEN (length(text#7) < 750) THEN medium WHEN (length(text#7) < 2000) THEN long ELSE very_long END AS length_category#13]
+Input [4]: [stars#3, useful#4L, text#7, year#9]
+
+(5) HashAggregate [codegen id : 1]
+Input [3]: [stars#3, useful#4L, length_category#13]
+Keys [1]: [length_category#13]
+Functions [3]: [partial_count(1), partial_avg(stars#3), partial_avg(useful#4L)]
+Aggregate Attributes [5]: [count#58L, sum#59, count#60L, sum#61, count#62L]
+Results [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+
+(6) Exchange
+Input [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+Arguments: hashpartitioning(length_category#13, 200), ENSURE_REQUIREMENTS, [plan_id=54]
+
+(7) ShuffleQueryStage
+Output [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+Arguments: 0
+
+(8) AQEShuffleRead
+Input [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+Arguments: coalesced
+
+(9) HashAggregate [codegen id : 2]
+Input [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+Keys [1]: [length_category#13]
+Functions [3]: [count(1), avg(stars#3), avg(useful#4L)]
+Aggregate Attributes [3]: [count(1)#14L, avg(stars#3)#15, avg(useful#4L)#16]
+Results [4]: [length_category#13, count(1)#14L AS review_count#10L, avg(stars#3)#15 AS avg_stars#11, avg(useful#4L)#16 AS avg_useful#12]
+
+(10) Exchange
+Input [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: rangepartitioning(avg_useful#12 DESC NULLS LAST, length_category#13 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=86]
+
+(11) ShuffleQueryStage
+Output [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: 1
+
+(12) AQEShuffleRead
+Input [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: coalesced
+
+(13) Sort [codegen id : 3]
+Input [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: [avg_useful#12 DESC NULLS LAST, length_category#13 ASC NULLS FIRST], true, 0
+
+(14) ResultQueryStage
+Output [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: 2
+
+(15) Filter
+Input [4]: [stars#3, useful#4L, text#7, year#9]
+Condition : (isnotnull(useful#4L) AND (useful#4L >= 1))
+
+(16) Project
+Output [3]: [stars#3, useful#4L, CASE WHEN isnull(text#7) THEN null WHEN (length(text#7) < 250) THEN short WHEN (length(text#7) < 750) THEN medium WHEN (length(text#7) < 2000) THEN long ELSE very_long END AS length_category#13]
+Input [4]: [stars#3, useful#4L, text#7, year#9]
+
+(17) HashAggregate
+Input [3]: [stars#3, useful#4L, length_category#13]
+Keys [1]: [length_category#13]
+Functions [3]: [partial_count(1), partial_avg(stars#3), partial_avg(useful#4L)]
+Aggregate Attributes [5]: [count#58L, sum#59, count#60L, sum#61, count#62L]
+Results [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+
+(18) Exchange
+Input [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+Arguments: hashpartitioning(length_category#13, 200), ENSURE_REQUIREMENTS, [plan_id=25]
+
+(19) HashAggregate
+Input [6]: [length_category#13, count#63L, sum#64, count#65L, sum#66, count#67L]
+Keys [1]: [length_category#13]
+Functions [3]: [count(1), avg(stars#3), avg(useful#4L)]
+Aggregate Attributes [3]: [count(1)#14L, avg(stars#3)#15, avg(useful#4L)#16]
+Results [4]: [length_category#13, count(1)#14L AS review_count#10L, avg(stars#3)#15 AS avg_stars#11, avg(useful#4L)#16 AS avg_useful#12]
+
+(20) Exchange
+Input [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: rangepartitioning(avg_useful#12 DESC NULLS LAST, length_category#13 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=28]
+
+(21) Sort
+Input [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: [avg_useful#12 DESC NULLS LAST, length_category#13 ASC NULLS FIRST], true, 0
+
+(22) AdaptiveSparkPlan
+Output [4]: [length_category#13, review_count#10L, avg_stars#11, avg_useful#12]
+Arguments: isFinalPlan=true
+
+
+
+=== Q1b final physical plan ===
+== Physical Plan ==
+AdaptiveSparkPlan (32)
++- == Final Plan ==
+   ResultQueryStage (20)
+   +- * Sort (19)
+      +- AQEShuffleRead (18), coalesced
+         +- ShuffleQueryStage (17), Statistics(sizeInBytes=1624.0 B, rowCount=28)
+            +- Exchange (16)
+               +- * Project (15)
+                  +- Window (14)
+                     +- * Sort (13)
+                        +- AQEShuffleRead (12), coalesced
+                           +- ShuffleQueryStage (11), Statistics(sizeInBytes=1176.0 B, rowCount=28)
+                              +- Exchange (10)
+                                 +- * HashAggregate (9)
+                                    +- AQEShuffleRead (8), coalesced
+                                       +- ShuffleQueryStage (7), Statistics(sizeInBytes=16.5 KiB, rowCount=403)
+                                          +- Exchange (6)
+                                             +- * HashAggregate (5)
+                                                +- * Project (4)
+                                                   +- * Filter (3)
+                                                      +- * ColumnarToRow (2)
+                                                         +- Scan parquet  (1)
++- == Initial Plan ==
+   Sort (31)
+   +- Exchange (30)
+      +- Project (29)
+         +- Window (28)
+            +- Sort (27)
+               +- Exchange (26)
+                  +- HashAggregate (25)
+                     +- Exchange (24)
+                        +- HashAggregate (23)
+                           +- Project (22)
+                              +- Filter (21)
+                                 +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [3]: [useful#100L, text#103, year#105]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/review]
+PartitionFilters: [isnotnull(year#105), (year#105 >= 2015), (year#105 <= 2021)]
+PushedFilters: [IsNotNull(useful), GreaterThanOrEqual(useful,1)]
+ReadSchema: struct<useful:bigint,text:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [3]: [useful#100L, text#103, year#105]
+
+(3) Filter [codegen id : 1]
+Input [3]: [useful#100L, text#103, year#105]
+Condition : (isnotnull(useful#100L) AND (useful#100L >= 1))
+
+(4) Project [codegen id : 1]
+Output [2]: [year#105, CASE WHEN isnull(text#103) THEN null WHEN (length(text#103) < 250) THEN short WHEN (length(text#103) < 750) THEN medium WHEN (length(text#103) < 2000) THEN long ELSE very_long END AS length_category#106]
+Input [3]: [useful#100L, text#103, year#105]
+
+(5) HashAggregate [codegen id : 1]
+Input [2]: [year#105, length_category#106]
+Keys [2]: [year#105, length_category#106]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#112L]
+Results [3]: [year#105, length_category#106, count#113L]
+
+(6) Exchange
+Input [3]: [year#105, length_category#106, count#113L]
+Arguments: hashpartitioning(year#105, length_category#106, 200), ENSURE_REQUIREMENTS, [plan_id=175]
+
+(7) ShuffleQueryStage
+Output [3]: [year#105, length_category#106, count#113L]
+Arguments: 0
+
+(8) AQEShuffleRead
+Input [3]: [year#105, length_category#106, count#113L]
+Arguments: coalesced
+
+(9) HashAggregate [codegen id : 2]
+Input [3]: [year#105, length_category#106, count#113L]
+Keys [2]: [year#105, length_category#106]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#21L]
+Results [3]: [year#105, length_category#106, count(1)#21L AS review_count#110L]
+
+(10) Exchange
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: hashpartitioning(year#105, 200), ENSURE_REQUIREMENTS, [plan_id=230]
+
+(11) ShuffleQueryStage
+Output [3]: [year#105, length_category#106, review_count#110L]
+Arguments: 1
+
+(12) AQEShuffleRead
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: coalesced
+
+(13) Sort [codegen id : 3]
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: [year#105 ASC NULLS FIRST], false, 0
+
+(14) Window
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: [sum(review_count#110L) windowspecdefinition(year#105, specifiedwindowframe(RowFrame, unboundedpreceding$(), unboundedfollowing$())) AS year_total#111L], [year#105]
+
+(15) Project [codegen id : 4]
+Output [5]: [year#105, length_category#106, review_count#110L, year_total#111L, ((100.0 * cast(review_count#110L as double)) / cast(year_total#111L as double)) AS percentage#17]
+Input [4]: [year#105, length_category#106, review_count#110L, year_total#111L]
+
+(16) Exchange
+Input [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: rangepartitioning(year#105 ASC NULLS FIRST, length_category#106 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=280]
+
+(17) ShuffleQueryStage
+Output [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: 2
+
+(18) AQEShuffleRead
+Input [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: coalesced
+
+(19) Sort [codegen id : 5]
+Input [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: [year#105 ASC NULLS FIRST, length_category#106 ASC NULLS FIRST], true, 0
+
+(20) ResultQueryStage
+Output [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: 3
+
+(21) Filter
+Input [3]: [useful#100L, text#103, year#105]
+Condition : (isnotnull(useful#100L) AND (useful#100L >= 1))
+
+(22) Project
+Output [2]: [year#105, CASE WHEN isnull(text#103) THEN null WHEN (length(text#103) < 250) THEN short WHEN (length(text#103) < 750) THEN medium WHEN (length(text#103) < 2000) THEN long ELSE very_long END AS length_category#106]
+Input [3]: [useful#100L, text#103, year#105]
+
+(23) HashAggregate
+Input [2]: [year#105, length_category#106]
+Keys [2]: [year#105, length_category#106]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#112L]
+Results [3]: [year#105, length_category#106, count#113L]
+
+(24) Exchange
+Input [3]: [year#105, length_category#106, count#113L]
+Arguments: hashpartitioning(year#105, length_category#106, 200), ENSURE_REQUIREMENTS, [plan_id=133]
+
+(25) HashAggregate
+Input [3]: [year#105, length_category#106, count#113L]
+Keys [2]: [year#105, length_category#106]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#21L]
+Results [3]: [year#105, length_category#106, count(1)#21L AS review_count#110L]
+
+(26) Exchange
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: hashpartitioning(year#105, 200), ENSURE_REQUIREMENTS, [plan_id=136]
+
+(27) Sort
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: [year#105 ASC NULLS FIRST], false, 0
+
+(28) Window
+Input [3]: [year#105, length_category#106, review_count#110L]
+Arguments: [sum(review_count#110L) windowspecdefinition(year#105, specifiedwindowframe(RowFrame, unboundedpreceding$(), unboundedfollowing$())) AS year_total#111L], [year#105]
+
+(29) Project
+Output [5]: [year#105, length_category#106, review_count#110L, year_total#111L, ((100.0 * cast(review_count#110L as double)) / cast(year_total#111L as double)) AS percentage#17]
+Input [4]: [year#105, length_category#106, review_count#110L, year_total#111L]
+
+(30) Exchange
+Input [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: rangepartitioning(year#105 ASC NULLS FIRST, length_category#106 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=141]
+
+(31) Sort
+Input [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: [year#105 ASC NULLS FIRST, length_category#106 ASC NULLS FIRST], true, 0
+
+(32) AdaptiveSparkPlan
+Output [5]: [year#105, length_category#106, review_count#110L, year_total#111L, percentage#17]
+Arguments: isFinalPlan=true
+
+
+Q1_RESULT {"api": "sql", "cache": "off", "repeat": 2, "application_id": "app-20261231192804-0004", "executors": [{"id": "3", "hostPort": "10.255.255.254:35929", "isActive": true, "rddBlocks": 0, "memoryUsed": 0, "diskUsed": 0, "totalCores": 1, "maxTasks": 1, "activeTasks": 0, "failedTasks": 0, "completedTasks": 0, "totalTasks": 0, "totalDuration": 0, "totalGCTime": 0, "totalInputBytes": 0, "totalShuffleRead": 0, "totalShuffleWrite": 0, "isBlacklisted": false, "maxMemory": 1099746508, "addTime": "2026-12-31T17:28:12.914GMT", "executorLogs": {"stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=3&logType=stdout", "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=3&logType=stderr"}, "memoryMetrics": {"usedOnHeapStorageMemory": 0, "usedOffHeapStorageMemory": 0, "totalOnHeapStorageMemory": 1099746508, "totalOffHeapStorageMemory": 0}, "blacklistedInStages": [], "attributes": {}, "resources": {}, "resourceProfileId": 0, "isExcluded": false, "excludedInStages": []}, {"id": "2", "hostPort": "10.255.255.254:41897", "isActive": true, "rddBlocks": 0, "memoryUsed": 0, "diskUsed": 0, "totalCores": 1, "maxTasks": 1, "activeTasks": 0, "failedTasks": 0, "completedTasks": 0, "totalTasks": 0, "totalDuration": 0, "totalGCTime": 0, "totalInputBytes": 0, "totalShuffleRead": 0, "totalShuffleWrite": 0, "isBlacklisted": false, "maxMemory": 1099746508, "addTime": "2026-12-31T17:28:12.985GMT", "executorLogs": {"stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=2&logType=stdout", "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=2&logType=stderr"}, "memoryMetrics": {"usedOnHeapStorageMemory": 0, "usedOffHeapStorageMemory": 0, "totalOnHeapStorageMemory": 1099746508, "totalOffHeapStorageMemory": 0}, "blacklistedInStages": [], "attributes": {}, "resources": {}, "resourceProfileId": 0, "isExcluded": false, "excludedInStages": []}, {"id": "1", "hostPort": "10.255.255.254:33345", "isActive": true, "rddBlocks": 0, "memoryUsed": 0, "diskUsed": 0, "totalCores": 1, "maxTasks": 1, "activeTasks": 0, "failedTasks": 0, "completedTasks": 0, "totalTasks": 0, "totalDuration": 0, "totalGCTime": 0, "totalInputBytes": 0, "totalShuffleRead": 0, "totalShuffleWrite": 0, "isBlacklisted": false, "maxMemory": 1099746508, "addTime": "2026-12-31T17:28:12.943GMT", "executorLogs": {"stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=1&logType=stdout", "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=1&logType=stderr"}, "memoryMetrics": {"usedOnHeapStorageMemory": 0, "usedOffHeapStorageMemory": 0, "totalOnHeapStorageMemory": 1099746508, "totalOffHeapStorageMemory": 0}, "blacklistedInStages": [], "attributes": {}, "resources": {}, "resourceProfileId": 0, "isExcluded": false, "excludedInStages": []}, {"id": "0", "hostPort": "10.255.255.254:36763", "isActive": true, "rddBlocks": 0, "memoryUsed": 0, "diskUsed": 0, "totalCores": 1, "maxTasks": 1, "activeTasks": 0, "failedTasks": 0, "completedTasks": 0, "totalTasks": 0, "totalDuration": 0, "totalGCTime": 0, "totalInputBytes": 0, "totalShuffleRead": 0, "totalShuffleWrite": 0, "isBlacklisted": false, "maxMemory": 1099746508, "addTime": "2026-12-31T17:28:12.964GMT", "executorLogs": {"stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=0&logType=stdout", "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231192804-0004&executorId=0&logType=stderr"}, "memoryMetrics": {"usedOnHeapStorageMemory": 0, "usedOffHeapStorageMemory": 0, "totalOnHeapStorageMemory": 1099746508, "totalOffHeapStorageMemory": 0}, "blacklistedInStages": [], "attributes": {}, "resources": {}, "resourceProfileId": 0, "isExcluded": false, "excludedInStages": []}], "all_parquet_bytes": 3004075029, "selected_year_parquet_bytes": 2141916716, "a": [{"length_category": "very_long", "review_count": 83489, "avg_stars": 2.8480039286612606, "avg_useful": 5.093904586232917}, {"length_category": "long", "review_count": 611265, "avg_stars": 3.354425658266055, "avg_useful": 3.3743008351533295}, {"length_category": "medium", "review_count": 1069445, "avg_stars": 3.643748860390202, "avg_useful": 2.1634913436408603}, {"length_category": "short", "review_count": 412217, "avg_stars": 3.863076971595058, "avg_useful": 1.6437677242811433}], "b": [{"year": 2015, "length_category": "long", "review_count": 96338, "year_total": 332274, "percentage": 28.993541474806936}, {"year": 2015, "length_category": "medium", "review_count": 158736, "year_total": 332274, "percentage": 47.772621390779896}, {"year": 2015, "length_category": "short", "review_count": 62461, "year_total": 332274, "percentage": 18.79804017166555}, {"year": 2015, "length_category": "very_long", "review_count": 14739, "year_total": 332274, "percentage": 4.435796962747612}, {"year": 2016, "length_category": "long", "review_count": 97621, "year_total": 339902, "percentage": 28.72033703832281}, {"year": 2016, "length_category": "medium", "review_count": 164958, "year_total": 339902, "percentage": 48.53104718418838}, {"year": 2016, "length_category": "short", "review_count": 62808, "year_total": 339902, "percentage": 18.478267265270578}, {"year": 2016, "length_category": "very_long", "review_count": 14515, "year_total": 339902, "percentage": 4.270348512218227}, {"year": 2017, "length_category": "long", "review_count": 97304, "year_total": 337482, "percentage": 28.83235254028363}, {"year": 2017, "length_category": "medium", "review_count": 163927, "year_total": 337482, "percentage": 48.57355355248576}, {"year": 2017, "length_category": "short", "review_count": 62611, "year_total": 337482, "percentage": 18.55239686857373}, {"year": 2017, "length_category": "very_long", "review_count": 13640, "year_total": 337482, "percentage": 4.041697038656877}, {"year": 2018, "length_category": "long", "review_count": 104085, "year_total": 364323, "percentage": 28.569428776113504}, {"year": 2018, "length_category": "medium", "review_count": 179314, "year_total": 364323, "percentage": 49.21841333102768}, {"year": 2018, "length_category": "short", "review_count": 67113, "year_total": 364323, "percentage": 18.421290997274397}, {"year": 2018, "length_category": "very_long", "review_count": 13811, "year_total": 364323, "percentage": 3.7908668955844127}, {"year": 2019, "length_category": "long", "review_count": 100363, "year_total": 357279, "percentage": 28.090931736821922}, {"year": 2019, "length_category": "medium", "review_count": 177833, "year_total": 357279, "percentage": 49.77426604978182}, {"year": 2019, "length_category": "short", "review_count": 66427, "year_total": 357279, "percentage": 18.592472549464144}, {"year": 2019, "length_category": "very_long", "review_count": 12656, "year_total": 357279, "percentage": 3.542329663932109}, {"year": 2020, "length_category": "long", "review_count": 58965, "year_total": 224598, "percentage": 26.253573050516923}, {"year": 2020, "length_category": "medium", "review_count": 113991, "year_total": 224598, "percentage": 50.75334597814762}, {"year": 2020, "length_category": "short", "review_count": 44589, "year_total": 224598, "percentage": 19.852803675900944}, {"year": 2020, "length_category": "very_long", "review_count": 7053, "year_total": 224598, "percentage": 3.1402772954345095}, {"year": 2021, "length_category": "long", "review_count": 56589, "year_total": 220558, "percentage": 25.657196746434046}, {"year": 2021, "length_category": "medium", "review_count": 110686, "year_total": 220558, "percentage": 50.1845319598473}, {"year": 2021, "length_category": "short", "review_count": 46208, "year_total": 220558, "percentage": 20.950498281631134}, {"year": 2021, "length_category": "very_long", "review_count": 7075, "year_total": 220558, "percentage": 3.2077730120875234}], "a_s": 18.209882257000004, "b_s": 11.115426169999978, "total_s": 29.32530842699998, "stages": [{"stageId": 21, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 2651, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 20, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 19, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 18, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 17, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 1078, "shuffleWriteBytes": 2651, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 16, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 15, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 14, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 1078, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 13, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 12, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 11, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 30896, "shuffleWriteBytes": 1078, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 10, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 9, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 25, "numFailedTasks": 0, "inputBytes": 21859833, "shuffleReadBytes": 0, "shuffleWriteBytes": 30896, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 8, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 368, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 7, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 6, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 5, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 8994, "shuffleWriteBytes": 368, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 4, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 3, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 8994, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 2, "attemptId": 0, "status": "SKIPPED", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 0, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 1, "attemptId": 0, "status": "COMPLETE", "name": "collect at /home/user/query1/query1.py:108", "numTasks": 25, "numCompleteTasks": 25, "numFailedTasks": 0, "inputBytes": 21865509, "shuffleReadBytes": 0, "shuffleWriteBytes": 8994, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}, {"stageId": 0, "attemptId": 0, "status": "COMPLETE", "name": "parquet at NativeMethodAccessorImpl.java:0", "numTasks": 1, "numCompleteTasks": 1, "numFailedTasks": 0, "inputBytes": 0, "shuffleReadBytes": 0, "shuffleWriteBytes": 0, "memoryBytesSpilled": 0, "diskBytesSpilled": 0}], "status": "ok"}

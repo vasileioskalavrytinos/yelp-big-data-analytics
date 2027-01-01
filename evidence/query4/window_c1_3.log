@@ -1,0 +1,509 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 21:04:02 WARN Utils: Your hostname, LAPTOP-9NDF5KQ0, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/31 21:04:02 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/31 21:04:03 INFO SparkContext: Running Spark version 4.2.1
+26/12/31 21:04:03 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/31 21:04:03 INFO SparkContext: Java version 17.0.21.0.3+1-1-26.04.1-Ubuntu
+26/12/31 21:04:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 21:04:03 INFO ResourceUtils: ==============================================================
+26/12/31 21:04:03 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/31 21:04:03 INFO ResourceUtils: ==============================================================
+26/12/31 21:04:03 INFO SparkContext: Submitted application: Q4-window_c1_3
+26/12/31 21:04:03 INFO SecurityManager: Changing view acls to: user
+26/12/31 21:04:03 INFO SecurityManager: Changing modify acls to: user
+26/12/31 21:04:03 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 21:04:03 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 21:04:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 21:04:03 INFO Utils: Successfully started service 'sparkDriver' on port 38511.
+26/12/31 21:04:03 INFO SparkEnv: Registering MapOutputTracker
+26/12/31 21:04:03 INFO SparkEnv: Registering BlockManagerMaster
+26/12/31 21:04:03 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/31 21:04:03 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/31 21:04:03 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/31 21:04:03 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-6b13d3eb-3988-4ac0-bb5b-e86fe0414f43
+26/12/31 21:04:03 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/31 21:04:04 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/31 21:04:04 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/31 21:04:04 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 3072, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/31 21:04:04 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/31 21:04:04 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/31 21:04:04 INFO SecurityManager: Changing view acls to: user
+26/12/31 21:04:04 INFO SecurityManager: Changing modify acls to: user
+26/12/31 21:04:04 INFO SecurityManager: Changing view acls groups to: user
+26/12/31 21:04:04 INFO SecurityManager: Changing modify acls groups to: user
+26/12/31 21:04:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: user groups with view permissions: EMPTY; users with modify permissions: user; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/31 21:04:04 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://127.0.0.1:7077...
+26/12/31 21:04:04 INFO TransportClientFactory: Successfully created connection to /127.0.0.1:7077 after 23 ms (0 ms spent in bootstraps)
+26/12/31 21:04:04 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261231210404-0049
+26/12/31 21:04:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231210404-0049/0 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 21:04:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231210404-0049/0 on hostPort 10.255.255.254:40395 with 1 core(s), 3.0 GiB RAM
+26/12/31 21:04:04 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261231210404-0049/1 on worker-20261231192342-10.255.255.254-40395 (10.255.255.254:40395) with 1 core(s)
+26/12/31 21:04:04 INFO StandaloneSchedulerBackend: Granted executor ID app-20261231210404-0049/1 on hostPort 10.255.255.254:40395 with 1 core(s), 3.0 GiB RAM
+26/12/31 21:04:04 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46755.
+26/12/31 21:04:04 INFO NettyBlockTransferService: Server created on 10.255.255.254:46755
+26/12/31 21:04:04 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/31 21:04:04 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231210404-0049/1 is now RUNNING
+26/12/31 21:04:04 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261231210404-0049/0 is now RUNNING
+26/12/31 21:04:04 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 46755, None)
+26/12/31 21:04:04 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:46755 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 46755, None)
+26/12/31 21:04:04 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 46755, None)
+26/12/31 21:04:04 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 46755, None)
+26/12/31 21:04:05 INFO RollingEventLogFilesWriter: Logging events to file:/home/user/spark-events/eventlog_v2_app-20261231210404-0049/events_1_app-20261231210404-0049.zstd
+26/12/31 21:04:08 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:42100) with ID 0, ResourceProfileId 0
+26/12/31 21:04:08 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:42096) with ID 1, ResourceProfileId 0
+26/12/31 21:04:08 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/31 21:04:08 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:44609 with 1663.2 MiB RAM, BlockManagerId(1, 10.255.255.254, 44609, None)
+26/12/31 21:04:08 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:44047 with 1663.2 MiB RAM, BlockManagerId(0, 10.255.255.254, 44047, None)
+=== INITIAL FORMATTED PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (24)
++- Sort (23)
+   +- Exchange (22)
+      +- HashAggregate (21)
+         +- Exchange (20)
+            +- HashAggregate (19)
+               +- Expand (18)
+                  +- HashAggregate (17)
+                     +- HashAggregate (16)
+                        +- Project (15)
+                           +- Filter (14)
+                              +- Window (13)
+                                 +- WindowGroupLimit (12)
+                                    +- Sort (11)
+                                       +- Project (10)
+                                          +- BroadcastNestedLoopJoin Cross BuildRight (9)
+                                             :- Exchange (4)
+                                             :  +- Project (3)
+                                             :     +- Filter (2)
+                                             :        +- Scan parquet  (1)
+                                             +- BroadcastExchange (8)
+                                                +- Project (7)
+                                                   +- Filter (6)
+                                                      +- Scan parquet  (5)
+
+
+(1) Scan parquet 
+Output [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(state), IsNotNull(is_open), EqualTo(state,PA), EqualTo(is_open,1), IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,state:string,postal_code:string,latitude:double,longitude:double,stars:double,is_open:bigint,categories:string>
+
+(2) Filter
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+Condition : (((((isnotnull(state#365) AND isnotnull(is_open#371L)) AND (state#365 = PA)) AND (is_open#371L = 1)) AND array_contains(transform(split(categories#373, ,, -1), lambdafunction(trim(lambda x#16, None), lambda x#16, false)), Restaurants)) AND isnotnull(business_id#361))
+
+(3) Project
+Output [5]: [business_id#361, postal_code#366, stars#369, RADIANS(latitude#367) AS lat_rad#375, RADIANS(longitude#368) AS lon_rad#376]
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+
+(4) Exchange
+Input [5]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376]
+Arguments: hashpartitioning(business_id#361, 32), REPARTITION_BY_NUM, [plan_id=57]
+
+(5) Scan parquet 
+Output [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(state), IsNotNull(is_open), EqualTo(state,PA), EqualTo(is_open,1), IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,state:string,latitude:double,longitude:double,stars:double,is_open:bigint,categories:string>
+
+(6) Filter
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+Condition : (((((isnotnull(state#381) AND isnotnull(is_open#387L)) AND (state#381 = PA)) AND (is_open#387L = 1)) AND array_contains(transform(split(categories#389, ,, -1), lambdafunction(trim(lambda x#16, None), lambda x#16, false)), Restaurants)) AND isnotnull(business_id#377))
+
+(7) Project
+Output [4]: [business_id#377, stars#385, RADIANS(latitude#383) AS lat_rad#391, RADIANS(longitude#384) AS lon_rad#392]
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+
+(8) BroadcastExchange
+Input [4]: [business_id#377, stars#385, lat_rad#391, lon_rad#392]
+Arguments: IdentityBroadcastMode, [plan_id=75]
+
+(9) BroadcastNestedLoopJoin
+Join type: Cross
+Join condition: NOT (business_id#361 = business_id#377)
+
+(10) Project
+Output [8]: [business_id#361 AS q_id#393, postal_code#366, stars#369 AS q_stars#394, stars#385 AS t_stars#396, (12742.0 * ASIN(SQRT(least(1.0, greatest(0.0, (pow(SIN(((lat_rad#391 - lat_rad#375) / 2.0)), 2.0) + ((COS(lat_rad#375) * COS(lat_rad#391)) * pow(SIN(((lon_rad#392 - lon_rad#376) / 2.0)), 2.0)))))))) AS distance_km#397, business_id#361, (12742.0 * ASIN(SQRT(least(1.0, greatest(0.0, (pow(SIN(((lat_rad#391 - lat_rad#375) / 2.0)), 2.0) + ((COS(lat_rad#375) * COS(lat_rad#391)) * pow(SIN(((lon_rad#392 - lon_rad#376) / 2.0)), 2.0)))))))) AS _w1#398, business_id#377]
+Input [9]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376, business_id#377, stars#385, lat_rad#391, lon_rad#392]
+
+(11) Sort
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [business_id#361 ASC NULLS FIRST, _w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST], false, 0
+
+(12) WindowGroupLimit
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [business_id#361], [_w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST], row_number(), 5, Final
+
+(13) Window
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [row_number() windowspecdefinition(business_id#361, _w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rn#399], [business_id#361], [_w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST]
+
+(14) Filter
+Input [9]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377, rn#399]
+Condition : (rn#399 <= 5)
+
+(15) Project
+Output [5]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397]
+Input [9]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377, rn#399]
+
+(16) HashAggregate
+Input [5]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397]
+Keys [3]: [q_id#393, postal_code#366, knownfloatingpointnormalized(normalizenanandzero(q_stars#394)) AS q_stars#394]
+Functions [3]: [partial_avg(distance_km#397), partial_avg(t_stars#396), partial_count(1)]
+Aggregate Attributes [5]: [sum#470, count#471L, sum#472, count#473L, count#474L]
+Results [8]: [q_id#393, postal_code#366, q_stars#394, sum#475, count#476L, sum#477, count#478L, count#479L]
+
+(17) HashAggregate
+Input [8]: [q_id#393, postal_code#366, q_stars#394, sum#475, count#476L, sum#477, count#478L, count#479L]
+Keys [3]: [q_id#393, postal_code#366, q_stars#394]
+Functions [3]: [avg(distance_km#397), avg(t_stars#396), count(1)]
+Aggregate Attributes [3]: [avg(distance_km#397)#67, avg(t_stars#396)#68, count(1)#51L]
+Results [5]: [q_stars#394, avg(distance_km#397)#67 AS nn_distance_km#72, avg(t_stars#396)#68 AS nn_stars#73, count(1)#51L AS neighbor_count#74L, postal_code#366]
+
+(18) Expand
+Input [5]: [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#366]
+Arguments: [[q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#366, 0], [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, null, 1]], [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#109, spark_grouping_id#108L]
+
+(19) HashAggregate
+Input [6]: [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#109, spark_grouping_id#108L]
+Keys [2]: [postal_code#109, spark_grouping_id#108L]
+Functions [9]: [partial_count(1), partial_avg(nn_distance_km#72), partial_avg(q_stars#394), partial_avg(nn_stars#73), partial_covar_pop(q_stars#394, nn_stars#73), partial_stddev_pop(q_stars#394), partial_stddev_pop(nn_stars#73), partial_min(neighbor_count#74L), partial_max(neighbor_count#74L)]
+Aggregate Attributes [19]: [count#452L, sum#453, count#454L, sum#455, count#456L, sum#457, count#458L, n#416, xAvg#417, yAvg#418, ck#419, n#424, avg#425, m2#426, n#96, avg#97, m2#98, min#459L, max#460L]
+Results [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+
+(20) Exchange
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Arguments: hashpartitioning(postal_code#109, spark_grouping_id#108L, 200), ENSURE_REQUIREMENTS, [plan_id=103]
+
+(21) HashAggregate
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Keys [2]: [postal_code#109, spark_grouping_id#108L]
+Functions [9]: [count(1), avg(nn_distance_km#72), avg(q_stars#394), avg(nn_stars#73), covar_pop(q_stars#394, nn_stars#73), stddev_pop(q_stars#394), stddev_pop(nn_stars#73), min(neighbor_count#74L), max(neighbor_count#74L)]
+Aggregate Attributes [9]: [count(1)#52L, avg(nn_distance_km#72)#75, avg(q_stars#394)#76, avg(nn_stars#73)#77, covar_pop(q_stars#394, nn_stars#73)#86, stddev_pop(q_stars#394)#95, stddev_pop(nn_stars#73)#104, min(neighbor_count#74L)#105L, max(neighbor_count#74L)#106L]
+Results [9]: [cast((shiftright(spark_grouping_id#108L, 0) & 1) as tinyint) AS is_total#17, postal_code#109, count(1)#52L AS restaurant_count#18L, avg(nn_distance_km#72)#75 AS avg_nn_distance_km#19, avg(q_stars#394)#76 AS avg_stars#20, avg(nn_stars#73)#77 AS avg_nn_stars#21, CASE WHEN (cast((shiftright(spark_grouping_id#108L, 0) & 1) as tinyint) = 1) THEN (covar_pop(q_stars#394, nn_stars#73)#86 / (stddev_pop(q_stars#394)#95 * stddev_pop(nn_stars#73)#104)) END AS pearson#22, min(neighbor_count#74L)#105L AS min_neighbors#23L, max(neighbor_count#74L)#106L AS max_neighbors#24L]
+
+(22) Exchange
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: rangepartitioning(is_total#17 ASC NULLS FIRST, restaurant_count#18L DESC NULLS LAST, postal_code#109 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=105]
+
+(23) Sort
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: [is_total#17 ASC NULLS FIRST, restaurant_count#18L DESC NULLS LAST, postal_code#109 ASC NULLS FIRST], true, 0
+
+(24) AdaptiveSparkPlan
+Output [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: isFinalPlan=false
+
+
+=== FINAL FORMATTED PLAN ===
+== Physical Plan ==
+AdaptiveSparkPlan (54)
++- == Final Plan ==
+   ResultQueryStage (32)
+   +- * Sort (31)
+      +- AQEShuffleRead (30), coalesced
+         +- ShuffleQueryStage (29), Statistics(sizeInBytes=19.5 KiB, rowCount=227)
+            +- Exchange (28)
+               +- * HashAggregate (27)
+                  +- AQEShuffleRead (26), coalesced
+                     +- ShuffleQueryStage (25), Statistics(sizeInBytes=635.8 KiB, rowCount=3.54E+3)
+                        +- Exchange (24)
+                           +- * HashAggregate (23)
+                              +- * Expand (22)
+                                 +- * HashAggregate (21)
+                                    +- * HashAggregate (20)
+                                       +- * Project (19)
+                                          +- * Filter (18)
+                                             +- Window (17)
+                                                +- WindowGroupLimit (16)
+                                                   +- * Sort (15)
+                                                      +- * Project (14)
+                                                         +- * BroadcastNestedLoopJoin Cross BuildRight (13)
+                                                            :- ShuffleQueryStage (6), Statistics(sizeInBytes=630.4 KiB, rowCount=8.07E+3)
+                                                            :  +- Exchange (5)
+                                                            :     +- * Project (4)
+                                                            :        +- Filter (3)
+                                                            :           +- * ColumnarToRow (2)
+                                                            :              +- Scan parquet  (1)
+                                                            +- BroadcastQueryStage (12), Statistics(sizeInBytes=504.3 KiB, rowCount=8.07E+3)
+                                                               +- BroadcastExchange (11)
+                                                                  +- * Project (10)
+                                                                     +- Filter (9)
+                                                                        +- * ColumnarToRow (8)
+                                                                           +- Scan parquet  (7)
++- == Initial Plan ==
+   Sort (53)
+   +- Exchange (52)
+      +- HashAggregate (51)
+         +- Exchange (50)
+            +- HashAggregate (49)
+               +- Expand (48)
+                  +- HashAggregate (47)
+                     +- HashAggregate (46)
+                        +- Project (45)
+                           +- Filter (44)
+                              +- Window (43)
+                                 +- WindowGroupLimit (42)
+                                    +- Sort (41)
+                                       +- Project (40)
+                                          +- BroadcastNestedLoopJoin Cross BuildRight (39)
+                                             :- Exchange (35)
+                                             :  +- Project (34)
+                                             :     +- Filter (33)
+                                             :        +- Scan parquet  (1)
+                                             +- BroadcastExchange (38)
+                                                +- Project (37)
+                                                   +- Filter (36)
+                                                      +- Scan parquet  (7)
+
+
+(1) Scan parquet 
+Output [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(state), IsNotNull(is_open), EqualTo(state,PA), EqualTo(is_open,1), IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,state:string,postal_code:string,latitude:double,longitude:double,stars:double,is_open:bigint,categories:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+
+(3) Filter
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+Condition : (((((isnotnull(state#365) AND isnotnull(is_open#371L)) AND (state#365 = PA)) AND (is_open#371L = 1)) AND array_contains(transform(split(categories#373, ,, -1), lambdafunction(trim(lambda x#16, None), lambda x#16, false)), Restaurants)) AND isnotnull(business_id#361))
+
+(4) Project [codegen id : 2]
+Output [5]: [business_id#361, postal_code#366, stars#369, RADIANS(latitude#367) AS lat_rad#375, RADIANS(longitude#368) AS lon_rad#376]
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+
+(5) Exchange
+Input [5]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376]
+Arguments: hashpartitioning(business_id#361, 32), REPARTITION_BY_NUM, [plan_id=159]
+
+(6) ShuffleQueryStage
+Output [5]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376]
+Arguments: 0
+
+(7) Scan parquet 
+Output [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+Batched: true
+Location: InMemoryFileIndex [file:/home/user/yelp_data/parquet_explicit/business]
+PushedFilters: [IsNotNull(state), IsNotNull(is_open), EqualTo(state,PA), EqualTo(is_open,1), IsNotNull(business_id)]
+ReadSchema: struct<business_id:string,state:string,latitude:double,longitude:double,stars:double,is_open:bigint,categories:string>
+
+(8) ColumnarToRow [codegen id : 3]
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+
+(9) Filter
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+Condition : (((((isnotnull(state#381) AND isnotnull(is_open#387L)) AND (state#381 = PA)) AND (is_open#387L = 1)) AND array_contains(transform(split(categories#389, ,, -1), lambdafunction(trim(lambda x#16, None), lambda x#16, false)), Restaurants)) AND isnotnull(business_id#377))
+
+(10) Project [codegen id : 4]
+Output [4]: [business_id#377, stars#385, RADIANS(latitude#383) AS lat_rad#391, RADIANS(longitude#384) AS lon_rad#392]
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+
+(11) BroadcastExchange
+Input [4]: [business_id#377, stars#385, lat_rad#391, lon_rad#392]
+Arguments: IdentityBroadcastMode, [plan_id=183]
+
+(12) BroadcastQueryStage
+Output [4]: [business_id#377, stars#385, lat_rad#391, lon_rad#392]
+Arguments: 1
+
+(13) BroadcastNestedLoopJoin [codegen id : 5]
+Join type: Cross
+Join condition: NOT (business_id#361 = business_id#377)
+
+(14) Project [codegen id : 5]
+Output [8]: [business_id#361 AS q_id#393, postal_code#366, stars#369 AS q_stars#394, stars#385 AS t_stars#396, (12742.0 * ASIN(SQRT(least(1.0, greatest(0.0, (pow(SIN(((lat_rad#391 - lat_rad#375) / 2.0)), 2.0) + ((COS(lat_rad#375) * COS(lat_rad#391)) * pow(SIN(((lon_rad#392 - lon_rad#376) / 2.0)), 2.0)))))))) AS distance_km#397, business_id#361, (12742.0 * ASIN(SQRT(least(1.0, greatest(0.0, (pow(SIN(((lat_rad#391 - lat_rad#375) / 2.0)), 2.0) + ((COS(lat_rad#375) * COS(lat_rad#391)) * pow(SIN(((lon_rad#392 - lon_rad#376) / 2.0)), 2.0)))))))) AS _w1#398, business_id#377]
+Input [9]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376, business_id#377, stars#385, lat_rad#391, lon_rad#392]
+
+(15) Sort [codegen id : 5]
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [business_id#361 ASC NULLS FIRST, _w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST], false, 0
+
+(16) WindowGroupLimit
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [business_id#361], [_w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST], row_number(), 5, Final
+
+(17) Window
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [row_number() windowspecdefinition(business_id#361, _w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rn#399], [business_id#361], [_w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST]
+
+(18) Filter [codegen id : 6]
+Input [9]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377, rn#399]
+Condition : (rn#399 <= 5)
+
+(19) Project [codegen id : 6]
+Output [5]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397]
+Input [9]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377, rn#399]
+
+(20) HashAggregate [codegen id : 6]
+Input [5]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397]
+Keys [3]: [q_id#393, postal_code#366, knownfloatingpointnormalized(normalizenanandzero(q_stars#394)) AS q_stars#394]
+Functions [3]: [partial_avg(distance_km#397), partial_avg(t_stars#396), partial_count(1)]
+Aggregate Attributes [5]: [sum#470, count#471L, sum#472, count#473L, count#474L]
+Results [8]: [q_id#393, postal_code#366, q_stars#394, sum#475, count#476L, sum#477, count#478L, count#479L]
+
+(21) HashAggregate [codegen id : 6]
+Input [8]: [q_id#393, postal_code#366, q_stars#394, sum#475, count#476L, sum#477, count#478L, count#479L]
+Keys [3]: [q_id#393, postal_code#366, q_stars#394]
+Functions [3]: [avg(distance_km#397), avg(t_stars#396), count(1)]
+Aggregate Attributes [3]: [avg(distance_km#397)#67, avg(t_stars#396)#68, count(1)#51L]
+Results [5]: [q_stars#394, avg(distance_km#397)#67 AS nn_distance_km#72, avg(t_stars#396)#68 AS nn_stars#73, count(1)#51L AS neighbor_count#74L, postal_code#366]
+
+(22) Expand [codegen id : 6]
+Input [5]: [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#366]
+Arguments: [[q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#366, 0], [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, null, 1]], [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#109, spark_grouping_id#108L]
+
+(23) HashAggregate [codegen id : 6]
+Input [6]: [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#109, spark_grouping_id#108L]
+Keys [2]: [postal_code#109, spark_grouping_id#108L]
+Functions [9]: [partial_count(1), partial_avg(nn_distance_km#72), partial_avg(q_stars#394), partial_avg(nn_stars#73), partial_covar_pop(q_stars#394, nn_stars#73), partial_stddev_pop(q_stars#394), partial_stddev_pop(nn_stars#73), partial_min(neighbor_count#74L), partial_max(neighbor_count#74L)]
+Aggregate Attributes [19]: [count#452L, sum#453, count#454L, sum#455, count#456L, sum#457, count#458L, n#416, xAvg#417, yAvg#418, ck#419, n#424, avg#425, m2#426, n#96, avg#97, m2#98, min#459L, max#460L]
+Results [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+
+(24) Exchange
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Arguments: hashpartitioning(postal_code#109, spark_grouping_id#108L, 200), ENSURE_REQUIREMENTS, [plan_id=388]
+
+(25) ShuffleQueryStage
+Output [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Arguments: 2
+
+(26) AQEShuffleRead
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Arguments: coalesced
+
+(27) HashAggregate [codegen id : 7]
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Keys [2]: [postal_code#109, spark_grouping_id#108L]
+Functions [9]: [count(1), avg(nn_distance_km#72), avg(q_stars#394), avg(nn_stars#73), covar_pop(q_stars#394, nn_stars#73), stddev_pop(q_stars#394), stddev_pop(nn_stars#73), min(neighbor_count#74L), max(neighbor_count#74L)]
+Aggregate Attributes [9]: [count(1)#52L, avg(nn_distance_km#72)#75, avg(q_stars#394)#76, avg(nn_stars#73)#77, covar_pop(q_stars#394, nn_stars#73)#86, stddev_pop(q_stars#394)#95, stddev_pop(nn_stars#73)#104, min(neighbor_count#74L)#105L, max(neighbor_count#74L)#106L]
+Results [9]: [cast((shiftright(spark_grouping_id#108L, 0) & 1) as tinyint) AS is_total#17, postal_code#109, count(1)#52L AS restaurant_count#18L, avg(nn_distance_km#72)#75 AS avg_nn_distance_km#19, avg(q_stars#394)#76 AS avg_stars#20, avg(nn_stars#73)#77 AS avg_nn_stars#21, CASE WHEN (cast((shiftright(spark_grouping_id#108L, 0) & 1) as tinyint) = 1) THEN (covar_pop(q_stars#394, nn_stars#73)#86 / (stddev_pop(q_stars#394)#95 * stddev_pop(nn_stars#73)#104)) END AS pearson#22, min(neighbor_count#74L)#105L AS min_neighbors#23L, max(neighbor_count#74L)#106L AS max_neighbors#24L]
+
+(28) Exchange
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: rangepartitioning(is_total#17 ASC NULLS FIRST, restaurant_count#18L DESC NULLS LAST, postal_code#109 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=438]
+
+(29) ShuffleQueryStage
+Output [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: 3
+
+(30) AQEShuffleRead
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: coalesced
+
+(31) Sort [codegen id : 8]
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: [is_total#17 ASC NULLS FIRST, restaurant_count#18L DESC NULLS LAST, postal_code#109 ASC NULLS FIRST], true, 0
+
+(32) ResultQueryStage
+Output [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: 4
+
+(33) Filter
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+Condition : (((((isnotnull(state#365) AND isnotnull(is_open#371L)) AND (state#365 = PA)) AND (is_open#371L = 1)) AND array_contains(transform(split(categories#373, ,, -1), lambdafunction(trim(lambda x#16, None), lambda x#16, false)), Restaurants)) AND isnotnull(business_id#361))
+
+(34) Project
+Output [5]: [business_id#361, postal_code#366, stars#369, RADIANS(latitude#367) AS lat_rad#375, RADIANS(longitude#368) AS lon_rad#376]
+Input [8]: [business_id#361, state#365, postal_code#366, latitude#367, longitude#368, stars#369, is_open#371L, categories#373]
+
+(35) Exchange
+Input [5]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376]
+Arguments: hashpartitioning(business_id#361, 32), REPARTITION_BY_NUM, [plan_id=57]
+
+(36) Filter
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+Condition : (((((isnotnull(state#381) AND isnotnull(is_open#387L)) AND (state#381 = PA)) AND (is_open#387L = 1)) AND array_contains(transform(split(categories#389, ,, -1), lambdafunction(trim(lambda x#16, None), lambda x#16, false)), Restaurants)) AND isnotnull(business_id#377))
+
+(37) Project
+Output [4]: [business_id#377, stars#385, RADIANS(latitude#383) AS lat_rad#391, RADIANS(longitude#384) AS lon_rad#392]
+Input [7]: [business_id#377, state#381, latitude#383, longitude#384, stars#385, is_open#387L, categories#389]
+
+(38) BroadcastExchange
+Input [4]: [business_id#377, stars#385, lat_rad#391, lon_rad#392]
+Arguments: IdentityBroadcastMode, [plan_id=75]
+
+(39) BroadcastNestedLoopJoin
+Join type: Cross
+Join condition: NOT (business_id#361 = business_id#377)
+
+(40) Project
+Output [8]: [business_id#361 AS q_id#393, postal_code#366, stars#369 AS q_stars#394, stars#385 AS t_stars#396, (12742.0 * ASIN(SQRT(least(1.0, greatest(0.0, (pow(SIN(((lat_rad#391 - lat_rad#375) / 2.0)), 2.0) + ((COS(lat_rad#375) * COS(lat_rad#391)) * pow(SIN(((lon_rad#392 - lon_rad#376) / 2.0)), 2.0)))))))) AS distance_km#397, business_id#361, (12742.0 * ASIN(SQRT(least(1.0, greatest(0.0, (pow(SIN(((lat_rad#391 - lat_rad#375) / 2.0)), 2.0) + ((COS(lat_rad#375) * COS(lat_rad#391)) * pow(SIN(((lon_rad#392 - lon_rad#376) / 2.0)), 2.0)))))))) AS _w1#398, business_id#377]
+Input [9]: [business_id#361, postal_code#366, stars#369, lat_rad#375, lon_rad#376, business_id#377, stars#385, lat_rad#391, lon_rad#392]
+
+(41) Sort
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [business_id#361 ASC NULLS FIRST, _w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST], false, 0
+
+(42) WindowGroupLimit
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [business_id#361], [_w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST], row_number(), 5, Final
+
+(43) Window
+Input [8]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377]
+Arguments: [row_number() windowspecdefinition(business_id#361, _w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rn#399], [business_id#361], [_w1#398 ASC NULLS FIRST, business_id#377 ASC NULLS FIRST]
+
+(44) Filter
+Input [9]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377, rn#399]
+Condition : (rn#399 <= 5)
+
+(45) Project
+Output [5]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397]
+Input [9]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397, business_id#361, _w1#398, business_id#377, rn#399]
+
+(46) HashAggregate
+Input [5]: [q_id#393, postal_code#366, q_stars#394, t_stars#396, distance_km#397]
+Keys [3]: [q_id#393, postal_code#366, knownfloatingpointnormalized(normalizenanandzero(q_stars#394)) AS q_stars#394]
+Functions [3]: [partial_avg(distance_km#397), partial_avg(t_stars#396), partial_count(1)]
+Aggregate Attributes [5]: [sum#470, count#471L, sum#472, count#473L, count#474L]
+Results [8]: [q_id#393, postal_code#366, q_stars#394, sum#475, count#476L, sum#477, count#478L, count#479L]
+
+(47) HashAggregate
+Input [8]: [q_id#393, postal_code#366, q_stars#394, sum#475, count#476L, sum#477, count#478L, count#479L]
+Keys [3]: [q_id#393, postal_code#366, q_stars#394]
+Functions [3]: [avg(distance_km#397), avg(t_stars#396), count(1)]
+Aggregate Attributes [3]: [avg(distance_km#397)#67, avg(t_stars#396)#68, count(1)#51L]
+Results [5]: [q_stars#394, avg(distance_km#397)#67 AS nn_distance_km#72, avg(t_stars#396)#68 AS nn_stars#73, count(1)#51L AS neighbor_count#74L, postal_code#366]
+
+(48) Expand
+Input [5]: [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#366]
+Arguments: [[q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#366, 0], [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, null, 1]], [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#109, spark_grouping_id#108L]
+
+(49) HashAggregate
+Input [6]: [q_stars#394, nn_distance_km#72, nn_stars#73, neighbor_count#74L, postal_code#109, spark_grouping_id#108L]
+Keys [2]: [postal_code#109, spark_grouping_id#108L]
+Functions [9]: [partial_count(1), partial_avg(nn_distance_km#72), partial_avg(q_stars#394), partial_avg(nn_stars#73), partial_covar_pop(q_stars#394, nn_stars#73), partial_stddev_pop(q_stars#394), partial_stddev_pop(nn_stars#73), partial_min(neighbor_count#74L), partial_max(neighbor_count#74L)]
+Aggregate Attributes [19]: [count#452L, sum#453, count#454L, sum#455, count#456L, sum#457, count#458L, n#416, xAvg#417, yAvg#418, ck#419, n#424, avg#425, m2#426, n#96, avg#97, m2#98, min#459L, max#460L]
+Results [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+
+(50) Exchange
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Arguments: hashpartitioning(postal_code#109, spark_grouping_id#108L, 200), ENSURE_REQUIREMENTS, [plan_id=103]
+
+(51) HashAggregate
+Input [21]: [postal_code#109, spark_grouping_id#108L, count#461L, sum#462, count#463L, sum#464, count#465L, sum#466, count#467L, n#420, xAvg#421, yAvg#422, ck#423, n#429, avg#430, m2#431, n#101, avg#102, m2#103, min#468L, max#469L]
+Keys [2]: [postal_code#109, spark_grouping_id#108L]
+Functions [9]: [count(1), avg(nn_distance_km#72), avg(q_stars#394), avg(nn_stars#73), covar_pop(q_stars#394, nn_stars#73), stddev_pop(q_stars#394), stddev_pop(nn_stars#73), min(neighbor_count#74L), max(neighbor_count#74L)]
+Aggregate Attributes [9]: [count(1)#52L, avg(nn_distance_km#72)#75, avg(q_stars#394)#76, avg(nn_stars#73)#77, covar_pop(q_stars#394, nn_stars#73)#86, stddev_pop(q_stars#394)#95, stddev_pop(nn_stars#73)#104, min(neighbor_count#74L)#105L, max(neighbor_count#74L)#106L]
+Results [9]: [cast((shiftright(spark_grouping_id#108L, 0) & 1) as tinyint) AS is_total#17, postal_code#109, count(1)#52L AS restaurant_count#18L, avg(nn_distance_km#72)#75 AS avg_nn_distance_km#19, avg(q_stars#394)#76 AS avg_stars#20, avg(nn_stars#73)#77 AS avg_nn_stars#21, CASE WHEN (cast((shiftright(spark_grouping_id#108L, 0) & 1) as tinyint) = 1) THEN (covar_pop(q_stars#394, nn_stars#73)#86 / (stddev_pop(q_stars#394)#95 * stddev_pop(nn_stars#73)#104)) END AS pearson#22, min(neighbor_count#74L)#105L AS min_neighbors#23L, max(neighbor_count#74L)#106L AS max_neighbors#24L]
+
+(52) Exchange
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: rangepartitioning(is_total#17 ASC NULLS FIRST, restaurant_count#18L DESC NULLS LAST, postal_code#109 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=105]
+
+(53) Sort
+Input [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: [is_total#17 ASC NULLS FIRST, restaurant_count#18L DESC NULLS LAST, postal_code#109 ASC NULLS FIRST], true, 0
+
+(54) AdaptiveSparkPlan
+Output [9]: [is_total#17, postal_code#109, restaurant_count#18L, avg_nn_distance_km#19, avg_stars#20, avg_nn_stars#21, pearson#22, min_neighbors#23L, max_neighbors#24L]
+Arguments: isFinalPlan=true
+
+
+Q4 window_c1_3: 37.640s; 8069 restaurants, Pearson=0.29856196910067784

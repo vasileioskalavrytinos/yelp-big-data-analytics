@@ -1,0 +1,340 @@
+{
+  "mode": "order",
+  "repeat": 1,
+  "application_id": "app-20270101011009-0062",
+  "executor_count": 4,
+  "cores_per_executor": 1,
+  "memory_gib_per_executor": 2,
+  "executors": [
+    {
+      "id": "3",
+      "hostPort": "10.255.255.254:42501",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T23:10:15.690GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=3&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=3&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "2",
+      "hostPort": "10.255.255.254:36961",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T23:10:15.721GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=2&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=2&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "1",
+      "hostPort": "10.255.255.254:37553",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T23:10:16.000GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=1&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=1&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "0",
+      "hostPort": "10.255.255.254:46525",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T23:10:15.984GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=0&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20270101011009-0062&executorId=0&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    }
+  ],
+  "status": "ok",
+  "elapsed_s": 8.679534392000278,
+  "rows": [
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 1,
+      "neighbor": "sandwich",
+      "similarity": 0.7488480806350708,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 2,
+      "neighbor": "sandwiches",
+      "similarity": 0.7221847772598267,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 3,
+      "neighbor": "bread",
+      "similarity": 0.7006676197052002,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 4,
+      "neighbor": "pizzas",
+      "similarity": 0.7004501819610596,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 5,
+      "neighbor": "burger",
+      "similarity": 0.6977595686912537,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 6,
+      "neighbor": "snack",
+      "similarity": 0.6840099096298218,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 7,
+      "neighbor": "taco",
+      "similarity": 0.6788282990455627,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 8,
+      "neighbor": "pie",
+      "similarity": 0.677691638469696,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 9,
+      "neighbor": "chicken",
+      "similarity": 0.671467125415802,
+      "business_count": null
+    },
+    {
+      "kind": "word",
+      "word": "pizza",
+      "rank": 10,
+      "neighbor": "burgers",
+      "similarity": 0.66903156042099,
+      "business_count": null
+    }
+  ],
+  "coverage": null,
+  "stages": [
+    {
+      "stageId": 1,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query6/query6.py:147",
+      "numTasks": 16,
+      "numCompleteTasks": 16,
+      "numFailedTasks": 0,
+      "inputBytes": 335584,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0,
+      "inputRecords": 3200008,
+      "shuffleReadRecords": 0,
+      "shuffleWriteRecords": 0,
+      "executorRunTime": 22589,
+      "executorCpuTime": 15248274730
+    },
+    {
+      "stageId": 0,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0,
+      "inputRecords": 0,
+      "shuffleReadRecords": 0,
+      "shuffleWriteRecords": 0,
+      "executorRunTime": 339,
+      "executorCpuTime": 131864471
+    }
+  ],
+  "jobs": [
+    {
+      "jobId": 1,
+      "name": "collect at /home/user/query6/query6.py:147",
+      "description": "Q6 order: exact cosine top-k",
+      "submissionTime": "2026-12-31T23:10:23.133GMT",
+      "completionTime": "2026-12-31T23:10:31.120GMT",
+      "stageIds": [
+        1
+      ],
+      "jobGroup": "query_6",
+      "jobTags": [
+        "spark-session-ccea4419-76f5-4daa-8e15-a8aabe12fd98",
+        "spark-session-ccea4419-76f5-4daa-8e15-a8aabe12fd98-execution-root-id-3"
+      ],
+      "status": "SUCCEEDED",
+      "numTasks": 16,
+      "numActiveTasks": 0,
+      "numCompletedTasks": 16,
+      "numSkippedTasks": 0,
+      "numFailedTasks": 0,
+      "numKilledTasks": 0,
+      "numCompletedIndices": 16,
+      "numActiveStages": 0,
+      "numCompletedStages": 1,
+      "numSkippedStages": 0,
+      "numFailedStages": 0,
+      "killedTasksSummary": {}
+    },
+    {
+      "jobId": 0,
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+      "submissionTime": "2026-12-31T23:10:20.253GMT",
+      "completionTime": "2026-12-31T23:10:21.180GMT",
+      "stageIds": [
+        0
+      ],
+      "jobTags": [],
+      "status": "SUCCEEDED",
+      "numTasks": 1,
+      "numActiveTasks": 0,
+      "numCompletedTasks": 1,
+      "numSkippedTasks": 0,
+      "numFailedTasks": 0,
+      "numKilledTasks": 0,
+      "numCompletedIndices": 1,
+      "numActiveStages": 0,
+      "numCompletedStages": 1,
+      "numSkippedStages": 0,
+      "numFailedStages": 0,
+      "killedTasksSummary": {}
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "api": "sql",
+  "repeat": 1,
+  "application_id": "app-20261231195106-0014",
+  "executors": [
+    {
+      "id": "3",
+      "hostPort": "10.255.255.254:37985",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:51:11.991GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=3&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=3&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "2",
+      "hostPort": "10.255.255.254:40537",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:51:12.297GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=2&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=2&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "1",
+      "hostPort": "10.255.255.254:35329",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:51:11.986GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=1&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=1&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "0",
+      "hostPort": "10.255.255.254:40327",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:51:12.029GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=0&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231195106-0014&executorId=0&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    }
+  ],
+  "status": "ok",
+  "elapsed_s": 19.02281651699991,
+  "rows": [
+    {
+      "state": "AB",
+      "category": "Patisserie/Cake Shop",
+      "review_count": 808,
+      "avg_stars": 4.4245049504950495,
+      "pct_5_stars": 60.64356435643564,
+      "rank": 1
+    },
+    {
+      "state": "AB",
+      "category": "Performing Arts",
+      "review_count": 513,
+      "avg_stars": 4.220272904483431,
+      "pct_5_stars": 48.53801169590643,
+      "rank": 2
+    },
+    {
+      "state": "AB",
+      "category": "Food Trucks",
+      "review_count": 1088,
+      "avg_stars": 4.153492647058823,
+      "pct_5_stars": 49.54044117647059,
+      "rank": 3
+    },
+    {
+      "state": "AZ",
+      "category": "Landmarks & Historical Buildings",
+      "review_count": 610,
+      "avg_stars": 4.555737704918033,
+      "pct_5_stars": 72.1311475409836,
+      "rank": 1
+    },
+    {
+      "state": "AZ",
+      "category": "Bed & Breakfast",
+      "review_count": 511,
+      "avg_stars": 4.540117416829745,
+      "pct_5_stars": 77.88649706457925,
+      "rank": 2
+    },
+    {
+      "state": "AZ",
+      "category": "Serbo Croatian",
+      "review_count": 503,
+      "avg_stars": 4.536779324055666,
+      "pct_5_stars": 71.76938369781311,
+      "rank": 3
+    },
+    {
+      "state": "CA",
+      "category": "Session Photography",
+      "review_count": 1184,
+      "avg_stars": 4.9425675675675675,
+      "pct_5_stars": 97.88851351351352,
+      "rank": 1
+    },
+    {
+      "state": "CA",
+      "category": "Event Photography",
+      "review_count": 1195,
+      "avg_stars": 4.941422594142259,
+      "pct_5_stars": 97.90794979079497,
+      "rank": 2
+    },
+    {
+      "state": "CA",
+      "category": "Photographers",
+      "review_count": 1487,
+      "avg_stars": 4.926025554808339,
+      "pct_5_stars": 97.31002017484869,
+      "rank": 3
+    },
+    {
+      "state": "DE",
+      "category": "Middle Eastern",
+      "review_count": 522,
+      "avg_stars": 4.25095785440613,
+      "pct_5_stars": 57.279693486590034,
+      "rank": 1
+    },
+    {
+      "state": "DE",
+      "category": "Vietnamese",
+      "review_count": 1025,
+      "avg_stars": 4.133658536585366,
+      "pct_5_stars": 55.024390243902445,
+      "rank": 2
+    },
+    {
+      "state": "DE",
+      "category": "Southern",
+      "review_count": 541,
+      "avg_stars": 4.123844731977819,
+      "pct_5_stars": 51.75600739371534,
+      "rank": 3
+    },
+    {
+      "state": "FL",
+      "category": "Cheese Shops",
+      "review_count": 763,
+      "avg_stars": 4.610747051114023,
+      "pct_5_stars": 78.3748361730013,
+      "rank": 1
+    },
+    {
+      "state": "FL",
+      "category": "Dog Walkers",
+      "review_count": 585,
+      "avg_stars": 4.598290598290598,
+      "pct_5_stars": 87.35042735042735,
+      "rank": 2
+    },
+    {
+      "state": "FL",
+      "category": "Escape Games",
+      "review_count": 1064,
+      "avg_stars": 4.583646616541353,
+      "pct_5_stars": 79.88721804511279,
+      "rank": 3
+    },
+    {
+      "state": "ID",
+      "category": "Empanadas",
+      "review_count": 601,
+      "avg_stars": 4.735440931780366,
+      "pct_5_stars": 79.53410981697171,
+      "rank": 1
+    },
+    {
+      "state": "ID",
+      "category": "Argentine",
+      "review_count": 529,
+      "avg_stars": 4.725897920604915,
+      "pct_5_stars": 78.44990548204159,
+      "rank": 2
+    },
+    {
+      "state": "ID",
+      "category": "Party & Event Planning",
+      "review_count": 612,
+      "avg_stars": 4.519607843137255,
+      "pct_5_stars": 80.22875816993465,
+      "rank": 3
+    },
+    {
+      "state": "IL",
+      "category": "Bakeries",
+      "review_count": 1564,
+      "avg_stars": 4.063299232736573,
+      "pct_5_stars": 57.608695652173914,
+      "rank": 1
+    },
+    {
+      "state": "IL",
+      "category": "Cafes",
+      "review_count": 1192,
+      "avg_stars": 4.046140939597316,
+      "pct_5_stars": 52.60067114093959,
+      "rank": 2
+    },
+    {
+      "state": "IL",
+      "category": "Desserts",
+      "review_count": 1328,
+      "avg_stars": 4.011295180722891,
+      "pct_5_stars": 52.71084337349398,
+      "rank": 3
+    },
+    {
+      "state": "IN",
+      "category": "Pilates",
+      "review_count": 615,
+      "avg_stars": 4.645528455284553,
+      "pct_5_stars": 80.48780487804879,
+      "rank": 1
+    },
+    {
+      "state": "IN",
+      "category": "Ethiopian",
+      "review_count": 847,
+      "avg_stars": 4.6080283353010625,
+      "pct_5_stars": 72.84533648170012,
+      "rank": 2
+    },
+    {
+      "state": "IN",
+      "category": "Jewelry Repair",
+      "review_count": 544,
+      "avg_stars": 4.5974264705882355,
+      "pct_5_stars": 83.08823529411765,
+      "rank": 3
+    },
+    {
+      "state": "LA",
+      "category": "Bike tours",
+      "review_count": 1315,
+      "avg_stars": 4.8463878326996195,
+      "pct_5_stars": 91.4828897338403,
+      "rank": 1
+    },
+    {
+      "state": "LA",
+      "category": "Rafting/Kayaking",
+      "review_count": 570,
+      "avg_stars": 4.757894736842105,
+      "pct_5_stars": 89.29824561403508,
+      "rank": 2
+    },
+    {
+      "state": "LA",
+      "category": "Cooking Schools",
+      "review_count": 826,
+      "avg_stars": 4.757869249394673,
+      "pct_5_stars": 84.26150121065376,
+      "rank": 3
+    },
+    {
+      "state": "MO",
+      "category": "Botanical Gardens",
+      "review_count": 727,
+      "avg_stars": 4.6767537826685,
+      "pct_5_stars": 76.75378266850069,
+      "rank": 1
+    },
+    {
+      "state": "MO",
+      "category": "Tennis",
+      "review_count": 645,
+      "avg_stars": 4.6248062015503875,
+      "pct_5_stars": 73.64341085271317,
+      "rank": 2
+    },
+    {
+      "state": "MO",
+      "category": "Zoos",
+      "review_count": 1511,
+      "avg_stars": 4.616148246194573,
+      "pct_5_stars": 75.90999338186631,
+      "rank": 3
+    },
+    {
+      "state": "NJ",
+      "category": "Botanical Gardens",
+      "review_count": 536,
+      "avg_stars": 4.649253731343284,
+      "pct_5_stars": 76.30597014925374,
+      "rank": 1
+    },
+    {
+      "state": "NJ",
+      "category": "Religious Organizations",
+      "review_count": 606,
+      "avg_stars": 4.481848184818482,
+      "pct_5_stars": 70.29702970297029,
+      "rank": 2
+    },
+    {
+      "state": "NJ",
+      "category": "Food Stands",
+      "review_count": 562,
+      "avg_stars": 4.304270462633452,
+      "pct_5_stars": 62.63345195729537,
+      "rank": 3
+    },
+    {
+      "state": "NV",
+      "category": "Home Window Tinting",
+      "review_count": 856,
+      "avg_stars": 4.696261682242991,
+      "pct_5_stars": 90.65420560747664,
+      "rank": 1
+    },
+    {
+      "state": "NV",
+      "category": "Car Window Tinting",
+      "review_count": 662,
+      "avg_stars": 4.68429003021148,
+      "pct_5_stars": 90.33232628398792,
+      "rank": 2
+    },
+    {
+      "state": "NV",
+      "category": "Keys & Locksmiths",
+      "review_count": 875,
+      "avg_stars": 4.660571428571428,
+      "pct_5_stars": 89.82857142857142,
+      "rank": 3
+    },
+    {
+      "state": "PA",
+      "category": "Sugaring",
+      "review_count": 810,
+      "avg_stars": 4.6419753086419755,
+      "pct_5_stars": 84.93827160493828,
+      "rank": 1
+    },
+    {
+      "state": "PA",
+      "category": "Public Markets",
+      "review_count": 6169,
+      "avg_stars": 4.58015885881018,
+      "pct_5_stars": 68.34170854271356,
+      "rank": 2
+    },
+    {
+      "state": "PA",
+      "category": "Jewelry Repair",
+      "review_count": 1132,
+      "avg_stars": 4.5583038869257955,
+      "pct_5_stars": 84.62897526501767,
+      "rank": 3
+    },
+    {
+      "state": "TN",
+      "category": "Team Building Activities",
+      "review_count": 803,
+      "avg_stars": 4.770859277708593,
+      "pct_5_stars": 87.546699875467,
+      "rank": 1
+    },
+    {
+      "state": "TN",
+      "category": "Escape Games",
+      "review_count": 605,
+      "avg_stars": 4.667768595041323,
+      "pct_5_stars": 81.98347107438016,
+      "rank": 2
+    },
+    {
+      "state": "TN",
+      "category": "Bike Rentals",
+      "review_count": 699,
+      "avg_stars": 4.600858369098712,
+      "pct_5_stars": 81.97424892703863,
+      "rank": 3
+    }
+  ],
+  "stages": [
+    {
+      "stageId": 18,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 5028,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 17,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 1,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 16,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 15,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 44,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 14,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 11821,
+      "shuffleWriteBytes": 5028,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 13,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 12,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 44,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 11,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 11821,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 10,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 9,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 44,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 8,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 4,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 15324796,
+      "shuffleWriteBytes": 11821,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 7,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 44,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 6,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 44,
+      "numCompleteTasks": 44,
+      "numFailedTasks": 0,
+      "inputBytes": 10770925,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 15324796,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 5,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 4,
+      "numFailedTasks": 0,
+      "inputBytes": 239752,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 4,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 2951,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 3,
+      "attemptId": 0,
+      "status": "SKIPPED",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 0,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 2,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "collect at /home/user/query2/query2.py:91",
+      "numTasks": 4,
+      "numCompleteTasks": 4,
+      "numFailedTasks": 0,
+      "inputBytes": 178504,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 2951,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 1,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 0,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 6
+   +- *(9) Sort [state#114 ASC NULLS FIRST, rank#24 ASC NULLS FIRST], true, 0
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 5
+            +- Exchange rangepartitioning(state#114 ASC NULLS FIRST, rank#24 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=856]
+               +- *(8) Filter (rank#24 <= 3)
+                  +- Window [row_number() windowspecdefinition(state#114, avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rank#24], [state#114], [avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST]
+                     +- WindowGroupLimit [state#114], [avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], row_number(), 3, Final
+                        +- *(7) Sort [state#114 ASC NULLS FIRST, avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], false, 0
+                           +- AQEShuffleRead coalesced
+                              +- ShuffleQueryStage 4
+                                 +- Exchange hashpartitioning(state#114, 200), ENSURE_REQUIREMENTS, [plan_id=799]
+                                    +- WindowGroupLimit [state#114], [avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], row_number(), 3, Partial
+                                       +- *(6) Sort [state#114 ASC NULLS FIRST, avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], false, 0
+                                          +- *(6) Filter (review_count#140L >= 500)
+                                             +- *(6) HashAggregate(keys=[state#114, category#139], functions=[count(1), avg(stars#103), avg(CASE WHEN (stars#103 = 5.0) THEN 1.0 ELSE 0.0 END)], output=[state#114, category#139, review_count#140L, avg_stars#141, pct_5_stars#142])
+                                                +- AQEShuffleRead coalesced
+                                                   +- ShuffleQueryStage 3
+                                                      +- Exchange hashpartitioning(state#114, category#139, 200), ENSURE_REQUIREMENTS, [plan_id=709]
+                                                         +- *(5) HashAggregate(keys=[state#114, category#139], functions=[partial_count(1), partial_avg(stars#103), partial_avg(CASE WHEN (stars#103 = 5.0) THEN 1.0 ELSE 0.0 END)], output=[state#114, category#139, count#152L, sum#153, count#154L, sum#155, count#156L])
+                                                            +- *(5) Project [stars#103, state#114, category#139]
+                                                               +- *(5) BroadcastHashJoin [business_id#102], [business_id#110], Inner, BuildRight, false, false
+                                                                  :- *(5) Project [business_id#102, stars#103]
+                                                                  :  +- *(5) Filter isnotnull(business_id#102)
+                                                                  :     +- *(5) ColumnarToRow
+                                                                  :        +- FileScan parquet [business_id#102,stars#103,year#109] Batched: true, DataFilters: [isnotnull(business_id#102)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/review], PartitionFilters: [], PushedFilters: [IsNotNull(business_id)], ReadSchema: struct<business_id:string,stars:double>
+                                                                  +- BroadcastQueryStage 2
+                                                                     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=582]
+                                                                        +- *(4) Filter NOT (category#139 = )
+                                                                           +- Generate explode(array_distinct(transform(split(categories#122, , , -1), lambdafunction(trim(lambda s#48, None), lambda s#48, false)))), [business_id#110, state#114], false, [category#139]
+                                                                              +- *(3) Project [business_id#110, state#114, categories#122]
+                                                                                 +- *(3) BroadcastHashJoin [state#114], [state#128], Inner, BuildRight, false, false
+                                                                                    :- *(3) Filter (isnotnull(state#114) AND isnotnull(business_id#110))
+                                                                                    :  +- *(3) ColumnarToRow
+                                                                                    :     +- FileScan parquet [business_id#110,state#114,categories#122] Batched: true, DataFilters: [isnotnull(state#114), isnotnull(business_id#110)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [IsNotNull(state), IsNotNull(business_id)], ReadSchema: struct<business_id:string,state:string,categories:string>
+                                                                                    +- BroadcastQueryStage 1
+                                                                                       +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=406]
+                                                                                          +- *(2) Project [state#128]
+                                                                                             +- *(2) Filter (count(1)#138L >= 1000)
+                                                                                                +- *(2) HashAggregate(keys=[state#128], functions=[count(1)], output=[state#128, count(1)#138L])
+                                                                                                   +- AQEShuffleRead coalesced
+                                                                                                      +- ShuffleQueryStage 0
+                                                                                                         +- Exchange hashpartitioning(state#128, 200), ENSURE_REQUIREMENTS, [plan_id=216]
+                                                                                                            +- *(1) HashAggregate(keys=[state#128], functions=[partial_count(1)], output=[state#128, count#158L])
+                                                                                                               +- *(1) Filter isnotnull(state#128)
+                                                                                                                  +- *(1) ColumnarToRow
+                                                                                                                     +- FileScan parquet [state#128] Batched: true, DataFilters: [isnotnull(state#128)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [IsNotNull(state)], ReadSchema: struct<state:string>
++- == Initial Plan ==
+   Sort [state#114 ASC NULLS FIRST, rank#24 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(state#114 ASC NULLS FIRST, rank#24 ASC NULLS FIRST, 200), ENSURE_REQUIREMENTS, [plan_id=146]
+      +- Filter (rank#24 <= 3)
+         +- Window [row_number() windowspecdefinition(state#114, avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS rank#24], [state#114], [avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST]
+            +- WindowGroupLimit [state#114], [avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], row_number(), 3, Final
+               +- Sort [state#114 ASC NULLS FIRST, avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], false, 0
+                  +- Exchange hashpartitioning(state#114, 200), ENSURE_REQUIREMENTS, [plan_id=140]
+                     +- WindowGroupLimit [state#114], [avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], row_number(), 3, Partial
+                        +- Sort [state#114 ASC NULLS FIRST, avg_stars#141 DESC NULLS LAST, review_count#140L DESC NULLS LAST, category#139 ASC NULLS FIRST], false, 0
+                           +- Filter (review_count#140L >= 500)
+                              +- HashAggregate(keys=[state#114, category#139], functions=[count(1), avg(stars#103), avg(CASE WHEN (stars#103 = 5.0) THEN 1.0 ELSE 0.0 END)], output=[state#114, category#139, review_count#140L, avg_stars#141, pct_5_stars#142])
+                                 +- Exchange hashpartitioning(state#114, category#139, 200), ENSURE_REQUIREMENTS, [plan_id=133]
+                                    +- HashAggregate(keys=[state#114, category#139], functions=[partial_count(1), partial_avg(stars#103), partial_avg(CASE WHEN (stars#103 = 5.0) THEN 1.0 ELSE 0.0 END)], output=[state#114, category#139, count#152L, sum#153, count#154L, sum#155, count#156L])
+                                       +- Project [stars#103, state#114, category#139]
+                                          +- BroadcastHashJoin [business_id#102], [business_id#110], Inner, BuildRight, false, false
+                                             :- Project [business_id#102, stars#103]
+                                             :  +- Filter isnotnull(business_id#102)
+                                             :     +- FileScan parquet [business_id#102,stars#103,year#109] Batched: true, DataFilters: [isnotnull(business_id#102)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/review], PartitionFilters: [], PushedFilters: [IsNotNull(business_id)], ReadSchema: struct<business_id:string,stars:double>
+                                             +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=128]
+                                                +- Filter NOT (category#139 = )
+                                                   +- Generate explode(array_distinct(transform(split(categories#122, , , -1), lambdafunction(trim(lambda s#48, None), lambda s#48, false)))), [business_id#110, state#114], false, [category#139]
+                                                      +- Project [business_id#110, state#114, categories#122]
+                                                         +- BroadcastHashJoin [state#114], [state#128], Inner, BuildRight, false, false
+                                                            :- Filter (isnotnull(state#114) AND isnotnull(business_id#110))
+                                                            :  +- FileScan parquet [business_id#110,state#114,categories#122] Batched: true, DataFilters: [isnotnull(state#114), isnotnull(business_id#110)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [IsNotNull(state), IsNotNull(business_id)], ReadSchema: struct<business_id:string,state:string,categories:string>
+                                                            +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=122]
+                                                               +- Project [state#128]
+                                                                  +- Filter (count(1)#138L >= 1000)
+                                                                     +- HashAggregate(keys=[state#128], functions=[count(1)], output=[state#128, count(1)#138L])
+                                                                        +- Exchange hashpartitioning(state#128, 200), ENSURE_REQUIREMENTS, [plan_id=117]
+                                                                           +- HashAggregate(keys=[state#128], functions=[partial_count(1)], output=[state#128, count#158L])
+                                                                              +- Filter isnotnull(state#128)
+                                                                                 +- FileScan parquet [state#128] Batched: true, DataFilters: [isnotnull(state#128)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/business], PartitionFilters: [], PushedFilters: [IsNotNull(state)], ReadSchema: struct<state:string>
+

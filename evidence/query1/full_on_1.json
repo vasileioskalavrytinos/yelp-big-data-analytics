@@ -1,0 +1,650 @@
+{
+  "api": "full",
+  "cache": "on",
+  "repeat": 1,
+  "application_id": "app-20261231193415-0012",
+  "executors": [
+    {
+      "id": "3",
+      "hostPort": "10.255.255.254:44109",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:34:22.226GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=3&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=3&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "2",
+      "hostPort": "10.255.255.254:34593",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:34:22.557GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=2&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=2&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "1",
+      "hostPort": "10.255.255.254:43089",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:34:22.206GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=1&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=1&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    },
+    {
+      "id": "0",
+      "hostPort": "10.255.255.254:34979",
+      "isActive": true,
+      "rddBlocks": 0,
+      "memoryUsed": 0,
+      "diskUsed": 0,
+      "totalCores": 1,
+      "maxTasks": 1,
+      "activeTasks": 0,
+      "failedTasks": 0,
+      "completedTasks": 0,
+      "totalTasks": 0,
+      "totalDuration": 0,
+      "totalGCTime": 0,
+      "totalInputBytes": 0,
+      "totalShuffleRead": 0,
+      "totalShuffleWrite": 0,
+      "isBlacklisted": false,
+      "maxMemory": 1099746508,
+      "addTime": "2026-12-31T17:34:22.174GMT",
+      "executorLogs": {
+        "stdout": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=0&logType=stdout",
+        "stderr": "http://10.255.255.254:8081/logPage/?appId=app-20261231193415-0012&executorId=0&logType=stderr"
+      },
+      "memoryMetrics": {
+        "usedOnHeapStorageMemory": 0,
+        "usedOffHeapStorageMemory": 0,
+        "totalOnHeapStorageMemory": 1099746508,
+        "totalOffHeapStorageMemory": 0
+      },
+      "blacklistedInStages": [],
+      "attributes": {},
+      "resources": {},
+      "resourceProfileId": 0,
+      "isExcluded": false,
+      "excludedInStages": []
+    }
+  ],
+  "all_parquet_bytes": 3004075029,
+  "selected_year_parquet_bytes": 2141916716,
+  "storage_level": "Disk Memory Deserialized 1x Replicated",
+  "materialize_s": 41.45508247600003,
+  "storage": {
+    "rdds": [
+      {
+        "id": 6,
+        "name": "*(1) ColumnarToRow\n+- FileScan parquet [review_id#0,user_id#1,business_id#2,stars#3,useful#4L,funny#5L,cool#6L,text#7,date#8,year#9] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/home/user/yelp_data/parquet_explicit/review], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<review_id:string,user_id:string,business_id:string,stars:double,useful:bigint,funny:bigint...\n",
+        "numPartitions": 44,
+        "numCachedPartitions": 44,
+        "storageLevel": "Disk Memory Deserialized 1x Replicated",
+        "memoryUsed": 4338393968,
+        "diskUsed": 251551613,
+        "dataDistribution": [
+          {
+            "address": "10.255.255.254:34979",
+            "memoryUsed": 1076061224,
+            "memoryRemaining": 23633247,
+            "diskUsed": 34933944,
+            "onHeapMemoryUsed": 1076061224,
+            "offHeapMemoryUsed": 0,
+            "onHeapMemoryRemaining": 23633247,
+            "offHeapMemoryRemaining": 0
+          },
+          {
+            "address": "10.255.255.254:43089",
+            "memoryUsed": 1089757888,
+            "memoryRemaining": 9936583,
+            "diskUsed": 61464210,
+            "onHeapMemoryUsed": 1089757888,
+            "offHeapMemoryUsed": 0,
+            "onHeapMemoryRemaining": 9936583,
+            "offHeapMemoryRemaining": 0
+          },
+          {
+            "address": "10.255.255.254:34593",
+            "memoryUsed": 1073572528,
+            "memoryRemaining": 26121943,
+            "diskUsed": 63010526,
+            "onHeapMemoryUsed": 1073572528,
+            "offHeapMemoryUsed": 0,
+            "onHeapMemoryRemaining": 26121943,
+            "offHeapMemoryRemaining": 0
+          },
+          {
+            "address": "10.255.255.254:44109",
+            "memoryUsed": 1099002328,
+            "memoryRemaining": 604931,
+            "diskUsed": 92142933,
+            "onHeapMemoryUsed": 1099002328,
+            "offHeapMemoryUsed": 0,
+            "onHeapMemoryRemaining": 604931,
+            "offHeapMemoryRemaining": 0
+          }
+        ],
+        "partitions": [
+          {
+            "blockName": "rdd_6_1",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 151559136,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_2",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 164872632,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_0",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 173787656,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_3",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 167725680,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_4",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 160504784,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_6",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 146239816,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_7",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 144198968,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_5",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 149306928,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_8",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 141756720,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_10",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 149327984,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_9",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 155708624,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_11",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 145305824,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_12",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 140009424,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_15",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 142306832,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_14",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 146239048,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_13",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 150945016,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_16",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 135122904,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_19",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 128579496,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_17",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 140954496,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_18",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 135485096,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_20",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 135009312,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_21",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 128222600,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_22",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 121540224,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_24",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 123493536,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_23",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 121817296,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_26",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 110563752,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_25",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 117805824,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_27",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 111546512,
+            "diskUsed": 0,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_28",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 110326688,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_30",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 94251728,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_29",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 98721840,
+            "diskUsed": 0,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_32",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 78165136,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_31",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 57840961,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_34",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 39268147,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_33",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 46984122,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_35",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 34933944,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_36",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 29367164,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_39",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 13813984,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_38",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 14480088,
+            "executors": [
+              "1"
+            ]
+          },
+          {
+            "blockName": "rdd_6_40",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 4870704,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_41",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 2580704,
+            "diskUsed": 0,
+            "executors": [
+              "0"
+            ]
+          },
+          {
+            "blockName": "rdd_6_37",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 23742379,
+            "executors": [
+              "2"
+            ]
+          },
+          {
+            "blockName": "rdd_6_43",
+            "storageLevel": "Disk Serialized 1x Replicated",
+            "memoryUsed": 0,
+            "diskUsed": 64104,
+            "executors": [
+              "3"
+            ]
+          },
+          {
+            "blockName": "rdd_6_42",
+            "storageLevel": "Memory Deserialized 1x Replicated",
+            "memoryUsed": 597768,
+            "diskUsed": 0,
+            "executors": [
+              "1"
+            ]
+          }
+        ]
+      }
+    ],
+    "memory_bytes": 4338393968,
+    "disk_bytes": 251551613
+  },
+  "stages": [
+    {
+      "stageId": 1,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "save at NativeMethodAccessorImpl.java:0",
+      "numTasks": 44,
+      "numCompleteTasks": 44,
+      "numFailedTasks": 0,
+      "inputBytes": 4879862,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 0,
+      "attemptId": 0,
+      "status": "COMPLETE",
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+      "numTasks": 1,
+      "numCompleteTasks": 1,
+      "numFailedTasks": 0,
+      "inputBytes": 0,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    }
+  ],
+  "status": "ok"
+}

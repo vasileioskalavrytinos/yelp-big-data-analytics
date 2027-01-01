@@ -1,0 +1,37 @@
+[
+  {
+    "group": "stage0",
+    "applications": 11,
+    "archive_sha256": "f0a50c8e5d79b67ecd96419f53871439fb80b9a382a4cdd032269dc6bc40bcfd"
+  },
+  {
+    "group": "query1",
+    "applications": 13,
+    "archive_sha256": "835556caab6801aebaef6d565ecaaa8466b025923d2352ca7203e1b20dc284ae"
+  },
+  {
+    "group": "query2",
+    "applications": 6,
+    "archive_sha256": "78a01c1404c93eb8901bc6436bc16d68681cbb610fcee905198d86410b031912"
+  },
+  {
+    "group": "query3",
+    "applications": 19,
+    "archive_sha256": "63c802c54c8a154095b5dd1639eebd927da13dcbbd0b0e4fe8439e8d1d860b48"
+  },
+  {
+    "group": "query4",
+    "applications": 12,
+    "archive_sha256": "7e3ad72d446e2c60db50e8e36910835ecab033debefa9dc718346918299b8f2b"
+  },
+  {
+    "group": "query5",
+    "applications": 9,
+    "archive_sha256": "1d1e42673370ee50d6b9bc5a52d926e26d3166f1c17e7c72884a13689d200f5a"
+  },
+  {
+    "group": "query6",
+    "applications": 9,
+    "archive_sha256": "55916ecf0ff0ff91b00c8ed0bc8e91d3f77ca511ee2f4979a214974ce0ea43a7"
+  }
+]

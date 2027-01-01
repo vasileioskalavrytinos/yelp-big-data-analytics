@@ -1,0 +1,7 @@
+{
+  "executor_count": 1,
+  "cores_per_executor": 4,
+  "memory_gib_per_executor": 8,
+  "repeat": 1,
+  "application_id": "app-20270101005434-0053"
+}

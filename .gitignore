@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+**/results/
+*.parquet
+*.jsonl
+*.zip
+*.zip.part
+*.zip.tmp
+glove.6B*.txt
+acs_zcta.csv
+yelp_academic_dataset_*.json
+spark-warehouse/

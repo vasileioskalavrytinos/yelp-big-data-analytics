@@ -1,0 +1,7 @@
+{
+  "api": "diagnostics",
+  "strategy": "auto",
+  "aqe": "on",
+  "repeat": 1,
+  "application_id": "app-20261231203445-0034"
+}

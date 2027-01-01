@@ -1,0 +1,22 @@
+{
+  "method": "window",
+  "cores_per_executor": 2,
+  "total_cores": 4,
+  "successful_runs": 3,
+  "run1_s": 40.753762403999644,
+  "run2_s": 31.82319888999973,
+  "run3_s": 29.417048661999615,
+  "median_s": 31.82319888999973,
+  "min_s": 29.417048661999615,
+  "max_s": 40.753762403999644,
+  "median_tasks": 44,
+  "errors": "",
+  "median_inputBytes": 1036560,
+  "median_shuffleReadBytes": 1390745,
+  "median_shuffleWriteBytes": 901270,
+  "median_memoryBytesSpilled": 0,
+  "median_diskBytesSpilled": 0,
+  "median_shuffleWriteRecords": 11836,
+  "median_executorRunTime": 107806,
+  "median_executorCpuTime": 97796980041
+}

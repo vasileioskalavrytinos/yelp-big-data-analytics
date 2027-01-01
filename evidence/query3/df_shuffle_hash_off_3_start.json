@@ -1,0 +1,7 @@
+{
+  "api": "df",
+  "strategy": "shuffle_hash",
+  "aqe": "off",
+  "repeat": 3,
+  "application_id": "app-20261231203741-0037"
+}

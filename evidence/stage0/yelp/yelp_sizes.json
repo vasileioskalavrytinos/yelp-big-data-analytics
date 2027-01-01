@@ -1,0 +1,29 @@
+[
+  {
+    "dataset": "business",
+    "rows": 150346,
+    "json_bytes": 118863795,
+    "parquet_bytes": 24803168,
+    "json_mib": 113.36,
+    "parquet_mib": 23.65,
+    "reduction_pct": 79.13
+  },
+  {
+    "dataset": "review",
+    "rows": 6990280,
+    "json_bytes": 5341868833,
+    "parquet_bytes": 3004075029,
+    "json_mib": 5094.4,
+    "parquet_mib": 2864.91,
+    "reduction_pct": 43.76
+  },
+  {
+    "dataset": "user",
+    "rows": 1987897,
+    "json_bytes": 3363329011,
+    "parquet_bytes": 2618359116,
+    "json_mib": 3207.52,
+    "parquet_mib": 2497.06,
+    "reduction_pct": 22.15
+  }
+]

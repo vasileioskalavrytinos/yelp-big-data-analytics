@@ -1,0 +1,8 @@
+TIMING_SUMMARY {"method": "json_inferred", "run_1_s": 31.242, "run_2_s": 26.951, "run_3_s": 26.072, "median_total_s": 26.951, "min_total_s": 26.072, "max_total_s": 31.242, "median_collect_s": 11.395}
+TIMING_SUMMARY {"method": "json_explicit", "run_1_s": 17.43, "run_2_s": 15.313, "run_3_s": 15.168, "median_total_s": 15.313, "min_total_s": 15.168, "max_total_s": 17.43, "median_collect_s": 13.395}
+TIMING_SUMMARY {"method": "parquet", "run_1_s": 9.659, "run_2_s": 9.776, "run_3_s": 8.997, "median_total_s": 9.659, "min_total_s": 8.997, "max_total_s": 9.776, "median_collect_s": 6.091}
+All nine query results agree.
+Final explicit-schema sizes:
+business 150346 113.36 23.65 79.13
+review 6990280 5094.4 2864.91 43.76
+user 1987897 3207.52 2497.06 22.15

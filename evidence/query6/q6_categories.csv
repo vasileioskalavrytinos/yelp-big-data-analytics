@@ -1,0 +1,26 @@
+kind,word,rank,neighbor,similarity,business_count
+category,coffee,1,Coffee Roasteries,1.0,278
+category,coffee,2,Coffee & Tea,0.941337525844574,6703
+category,coffee,3,Coffee & Tea Supplies,0.8929654359817505,5
+category,coffee,4,Beer,0.7253385782241821,2413
+category,coffee,5,Wine Bars,0.7196512818336487,1192
+category,museum,1,Art Museums,0.834838330745697,47
+category,museum,2,Art Galleries,0.7900926470756531,786
+category,museum,3,Art Tours,0.7706416845321655,18
+category,museum,4,Art Restoration,0.7636688947677612,10
+category,museum,5,Art Installation,0.7444093227386475,2
+category,pizza,1,Pizza,1.0,7093
+category,pizza,2,Chicken Shop,0.7294608354568481,808
+category,pizza,3,Sandwiches,0.7221847772598267,8366
+category,pizza,4,Patisserie/Cake Shop,0.7197545170783997,117
+category,pizza,5,Pasta Shops,0.7061448693275452,193
+category,sushi,1,Sushi Bars,0.8190006613731384,1717
+category,sushi,2,Seafood,0.6691843271255493,3539
+category,sushi,3,Conveyor Belt Sushi,0.6249064803123474,1
+category,sushi,4,Sandwiches,0.6084704399108887,8366
+category,sushi,5,Diners,0.6013841032981873,1494
+category,vegan,1,Vegan,1.0,856
+category,vegan,2,Vegetarian,0.816290557384491,1158
+category,vegan,3,Halal,0.5197460055351257,362
+category,vegan,4,Kosher,0.4868661165237427,73
+category,vegan,5,Pet Hospice,0.4592985212802887,37

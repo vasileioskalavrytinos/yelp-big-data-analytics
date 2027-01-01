@@ -1,0 +1,45 @@
+{
+  "statuses": [
+    {
+      "status": "negative",
+      "zip_groups": 26,
+      "restaurants": 101,
+      "eligible_zip_groups": 0,
+      "eligible_restaurants": 0,
+      "topcoded_zip_groups": 0,
+      "topcoded_eligible_zip_groups": 0,
+      "null_postal_groups": 0
+    },
+    {
+      "status": "unmatched",
+      "zip_groups": 1101,
+      "restaurants": 1899,
+      "eligible_zip_groups": 1,
+      "eligible_restaurants": 25,
+      "topcoded_zip_groups": 0,
+      "topcoded_eligible_zip_groups": 0,
+      "null_postal_groups": 0
+    },
+    {
+      "status": "valid",
+      "zip_groups": 750,
+      "restaurants": 32987,
+      "eligible_zip_groups": 478,
+      "eligible_restaurants": 30696,
+      "topcoded_zip_groups": 7,
+      "topcoded_eligible_zip_groups": 0,
+      "null_postal_groups": 0
+    }
+  ],
+  "variant_schema": {
+    "attributes_schema": "OBJECT<AcceptsInsurance: STRING, AgesAllowed: STRING, Alcohol: STRING, Ambience: STRING, BYOB: STRING, BYOBCorkage: STRING, BestNights: STRING, BikeParking: STRING, BusinessAcceptsBitcoin: STRING, BusinessAcceptsCreditCards: STRING, BusinessParking: STRING, ByAppointmentOnly: STRING, Caters: STRING, CoatCheck: STRING, Corkage: STRING, DietaryRestrictions: STRING, DogsAllowed: STRING, DriveThru: STRING, GoodForDancing: STRING, GoodForKids: STRING, GoodForMeal: STRING, HairSpecializesIn: STRING, HappyHour: STRING, HasTV: STRING, Music: STRING, NoiseLevel: STRING, Open24Hours: STRING, OutdoorSeating: STRING, RestaurantsAttire: STRING, RestaurantsCounterService: STRING, RestaurantsDelivery: STRING, RestaurantsGoodForGroups: STRING, RestaurantsPriceRange2: STRING, RestaurantsReservations: STRING, RestaurantsTableService: STRING, RestaurantsTakeOut: STRING, Smoking: STRING, WheelchairAccessible: STRING, WiFi: STRING>",
+    "hours_schema": "OBJECT<Friday: STRING, Monday: STRING, Saturday: STRING, Sunday: STRING, Thursday: STRING, Tuesday: STRING, Wednesday: STRING>"
+  },
+  "acs": {
+    "rows": 33774,
+    "unique_zcta": 33774,
+    "negative": 3153,
+    "zero_population": 587,
+    "topcoded": 70
+  }
+}
