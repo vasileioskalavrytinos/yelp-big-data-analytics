@@ -2,6 +2,11 @@
 
 Υλοποίηση Spark SQL / PySpark DataFrame σε standalone cluster. Περιβάλλον και προετοιμασία δεδομένων (Stage 0), Queries 1–6, μετρήσεις και συμπιεσμένα Spark event logs.
 
+## Project Authors
+
+- [@vasileioskalavrytinos](https://github.com/vasileioskalavrytinos)
+- [@Christoskal7](https://github.com/Christoskal7)
+
 ## Δομή
 
 - `stage0_yelp/`, `stage0_finish/`: ρητά schemas, μετατροπές Parquet, προετοιμασία GloVe / ACS, benchmark Stage 0.
